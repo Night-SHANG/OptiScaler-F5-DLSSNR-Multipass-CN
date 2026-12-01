@@ -24,7 +24,7 @@ FILES = {
     'LICENSE': b'GPL-3.0 with linking exception fixture',
     'XeSS_LICENSE.txt': b'Intel licence fixture',
     'zstd_LICENSE.txt': b'zstd licence fixture',
-    'README-KIT.txt': b'Source: https://github.com/janblade/f5low-fg (commit 46af9a0b5167d6a2ad56f350750e84ed34c8070f)',
+    'README-KIT.txt': b'Source: https://github.com/janblade/f5low-fg (commit 411fa03ef32c3db21a2fae7d8db17ca42c5b0c87)',
 }
 FILES['kit_hashes.txt'] = ''.join(f'{hashlib.sha256(data).hexdigest()}  {name}\n' for name, data in FILES.items()).encode()
 MAPPING = {
@@ -80,8 +80,8 @@ class F5LowKitTests(unittest.TestCase):
         with self.fixture_pins(path):
             files, metadata = kit.read_verified_kit(path)
         self.assertEqual(files, FILES)
-        self.assertEqual(metadata['version'], '1.1.0.208')
-        self.assertEqual(metadata['source_commit'], '46af9a0b5167d6a2ad56f350750e84ed34c8070f')
+        self.assertEqual(metadata['version'], '1.1.0.210')
+        self.assertEqual(metadata['source_commit'], '411fa03ef32c3db21a2fae7d8db17ca42c5b0c87')
         self.assertEqual({entry['path'] for entry in metadata['files']}, set(FILES))
 
     def test_archive_hash_is_not_taken_from_its_own_manifest(self):
@@ -216,8 +216,8 @@ class F5LowKitTests(unittest.TestCase):
         if not archive:
             self.skipTest('Optional official-kit integration fixture not supplied')
         files, metadata = kit.read_verified_kit(Path(archive))
-        self.assertEqual(hashlib.sha256(files['f5low.dll']).hexdigest(), '6b09aa568e042e693e7e66b307c088ec86001cb50029abe0f054d2c18db847d1')
-        self.assertEqual(metadata['archive_sha256'], '1463f5d5851f3f82b1b79f6c113a2d9db195cec5b1aa547c85a9f924102839be')
+        self.assertEqual(hashlib.sha256(files['f5low.dll']).hexdigest(), 'a9263d5fe2659f5c540551e071591413c8f0807bb3dc8e33b62b21bfb7384d7e')
+        self.assertEqual(metadata['archive_sha256'], 'd382e42ab71d56b9bb9a23029e7e81e87073e6d8833e399c05c4dd98b3f76d86')
 
 
 if __name__ == '__main__':

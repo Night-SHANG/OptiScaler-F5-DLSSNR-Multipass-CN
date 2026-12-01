@@ -112,10 +112,13 @@ def patch_post_lut_snapshot(root):
         return  # Historical pins do not have a post-LUT stack.
     trans=root/'OptiScaler/dlssnr/DlssNr_LutStatus.h'
     status, status_enc=read_source_text(trans)
+    async_file = root/'OptiScaler/dlssnr/DlssNr_LutChainAsync.h'
+    has_async = async_file.is_file()
+    chain_member = ('std::string chain;                 // DlssNr_DescribeChain' if has_async else
+                    'std::string chain;   // DlssNr_DescribeChain')
     status=exact_display_edits(status, {
         '#include <string>': '#include <string>\n#include <memory>',
-        'std::string chain;   // DlssNr_DescribeChain':
-            'std::string chain;   // DlssNr_DescribeChain\n    std::shared_ptr<const std::string> cnChain;',
+        chain_member: chain_member+'\n    std::shared_ptr<const std::string> cnChain;',
     }, 'Post LUT display snapshot')
     helper = '''
 
@@ -144,10 +147,22 @@ inline std::string DlssNr_DescribeChainCn(const DlssNr_LutChainState& state,
                                          converted ? DlssNr::FrameDecodeName(state.decode) : nullptr);
 }
 '''
+    if has_async:
+        helper = exact_display_edits(helper, {
+            '    return OptiScalerCN::PostLut::Finish': """    if (state.adjust.Loaded())
+    {
+        if (!out.empty()) out += " -> ";
+        out += std::string("调色 (") + DlssNr::DescribeLutSize(state.adjust.lut) + ")";
+        ++shown;
+    }
+    return OptiScalerCN::PostLut::Finish""",
+        }, 'Post LUT adjustments')
+    marker = '    bool wanted = false;\n' + (
+        '    bool preparing = false; // DlssNr_LutChainAsync: a lattice is being made and none is shown yet\n'
+        if has_async else '') + '    int failedLayer'
     header=exact_display_edits(text,{
         '#include "DlssNr_LutSpaces.h"': '#include "DlssNr_LutSpaces.h"\n#include <localization/PostLutText.h>\n#include <memory>',
-        '    bool wanted = false;\n    int failedLayer':
-            '    std::shared_ptr<const std::string> cnDescription;\n    bool wanted = false;\n    int failedLayer',
+        marker: '    std::shared_ptr<const std::string> cnDescription;\n' + marker,
         '// Parses the entries (a path already tried':
             'inline std::string DlssNr_DescribeChainCn(const DlssNr_LutChainState&, const std::vector<DlssNr::ChainEntry>&);\n\n// Parses the entries (a path already tried',
         '        state->description.clear();': '        state->description.clear();\n        state->cnDescription.reset();',
@@ -171,6 +186,16 @@ inline std::string DlssNr_DescribeChainCn(const DlssNr_LutChainState& state,
         indent=' '*(body.index(anchor)-body.rfind('\n',0,body.index(anchor))-1)
         body=exact_display_edits(body,{anchor:anchor+'\n'+indent+f'status.cnChain = {item}.cnDescription;'}, 'Post LUT report')
         edits.append((file,body,encoding))
+    if has_async:
+        body, encoding = read_source_text(async_file)
+        body = exact_display_edits(body, {
+            '        std::string description;': '        std::string description;\n        std::shared_ptr<const std::string> cnDescription;',
+            '        description.clear();': '        description.clear();\n        cnDescription.reset();',
+            '        description = r.description;': '        description = r.description;\n        cnDescription = r.cnDescription;',
+            '        result->description = _work.description;':
+                '        result->description = _work.description;\n        result->cnDescription = _work.cnDescription;',
+        }, 'Post LUT async snapshot')
+        edits.append((async_file, body, encoding))
     for file, body, encoding in [*edits, (entry,header,enc), (trans,status,status_enc)]:
         write_source_text(file,body,encoding)
 

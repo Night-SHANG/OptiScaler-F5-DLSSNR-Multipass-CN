@@ -449,7 +449,7 @@ class ContractTests(unittest.TestCase):
 
     def test_v0139_changes_only_the_audited_dependency_pin_and_keeps_exact_protection(self):
         previous = self.contract_module.load_contract(ROOT / 'audit/2026-11-11/upstream-contract.json')
-        current = self.contract_module.load_contract(ROOT / 'upstream-contract.json')
+        current = self.contract_module.load_contract(ROOT / 'audit/2026-11-22/upstream-contract.json')
         self.assertEqual(current['baseline_commit'], '956bb7198e819da857710f7f9ace223790a7ba55')
         self.assertEqual(set(current['gitlinks']), set(previous['gitlinks']))
         self.assertEqual({key for key in current['gitlinks'] if current['gitlinks'][key] != previous['gitlinks'][key]},

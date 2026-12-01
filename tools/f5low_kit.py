@@ -15,22 +15,22 @@ import re
 import stat
 import zipfile
 
-KIT_VERSION = '1.1.0.208'
-KIT_URL = 'https://github.com/janblade/f5low-fg/releases/download/v1.1.0.208/f5low-kit-1.1.0.208%2B46af9a0.zip'
-KIT_SHA256 = '1463f5d5851f3f82b1b79f6c113a2d9db195cec5b1aa547c85a9f924102839be'
+KIT_VERSION = '1.1.0.210'
+KIT_URL = 'https://github.com/janblade/f5low-fg/releases/download/v1.1.0.210/f5low-kit-1.1.0.210%2B411fa03.zip'
+KIT_SHA256 = 'd382e42ab71d56b9bb9a23029e7e81e87073e6d8833e399c05c4dd98b3f76d86'
 SOURCE_REPOSITORY = 'https://github.com/janblade/f5low-fg'
-SOURCE_COMMIT = '46af9a0b5167d6a2ad56f350750e84ed34c8070f'
+SOURCE_COMMIT = '411fa03ef32c3db21a2fae7d8db17ca42c5b0c87'
 INTEL_VERSION = '1.3.4.95'
 FILE_SHA256 = {
-    'f5low.dll': '6b09aa568e042e693e7e66b307c088ec86001cb50029abe0f054d2c18db847d1',
+    'f5low.dll': 'a9263d5fe2659f5c540551e071591413c8f0807bb3dc8e33b62b21bfb7384d7e',
     'libxess_fg.dll': '752b1491350a29fb2850fa4d0d14f62d79980e0b3cd067d147bb2469c1ec3182',
     'LICENSE': '1ecec4c8ae6cd206ecab7be3457953616a5d497dc438d53bc726287724f77a58',
     'XeSS_LICENSE.txt': '784be42c39a4a4d03cf85d88e15e59d75828fca773ce45b8dbfffbd7eaf208df',
     'zstd_LICENSE.txt': 'd3baadc2e1dd7a7e0b483633e6b39743c16a16f28d696baff507fcd451f3d4ad',
-    'README-KIT.txt': '9bbaa34ce657c345af24df1e7126ea922b374694caac91eeb6fe5f3012ccb6d1',
-    'kit_hashes.txt': '8f2e9153dad7c1f2f82709a14e1d67c179d95c92911ea1895d81e0790033e49c',
+    'README-KIT.txt': '9b6d6327d11484a8e608f0b56d09c330081c9ba5ed5d13be0527de8d29877c06',
+    'kit_hashes.txt': '2ac62b1e971f22bc3cdd17879de5d0fd14a28b3e456d41c57cd11e21ea5692c0',
 }
-FILE_SIZES = {'f5low.dll': 6241280, 'libxess_fg.dll': 22866056, 'LICENSE': 37871,
+FILE_SIZES = {'f5low.dll': 6241792, 'libxess_fg.dll': 22866056, 'LICENSE': 37871,
               'XeSS_LICENSE.txt': 4194, 'zstd_LICENSE.txt': 1579,
               'README-KIT.txt': 1596, 'kit_hashes.txt': 484}
 STAGED_PATHS = {

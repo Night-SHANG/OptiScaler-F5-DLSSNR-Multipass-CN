@@ -1,9 +1,9 @@
 {
-  "calls": 1209,
+  "calls": 1243,
   "files": [
     {
       "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-      "display_calls": 440
+      "display_calls": 457
     },
     {
       "file": "OptiScaler/include/imgui/ImGuiNotify.hpp",
@@ -23,7 +23,7 @@
     },
     {
       "file": "OptiScaler/menu/menu_common.cpp",
-      "display_calls": 576
+      "display_calls": 591
     },
     {
       "file": "OptiScaler/menu/menu_common.h",
@@ -35,7 +35,7 @@
     },
     {
       "file": "OptiScaler/native/NativeDriver.cpp",
-      "display_calls": 58
+      "display_calls": 60
     },
     {
       "file": "OptiScaler/native/NativeDriverDx11.cpp",

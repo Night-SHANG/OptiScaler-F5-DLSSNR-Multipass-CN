@@ -834,10 +834,6 @@
       "text": "Reset##modelpasses",
       "source_hash": "be02460b66c93c19aa011953e659771b2530e97ea437759081a586c12ddaa69d"
     },
-    "ui.auto.7b2c648cdc93": {
-      "text": "How often the model runs per frame. Higher: stronger effect, more GPU time. Default: 1.",
-      "source_hash": "190b5c900ea7e888f51f98333eb687eb833aeb9a914dbb07159e8cdd0482b502"
-    },
     "ui.auto.90875d6406cc": {
       "text": "Pass feedback",
       "source_hash": "fc15ad98e300c284881261535548d262f4f550c500314ed9bfb9a353b6ba35ae"
@@ -849,14 +845,6 @@
     "ui.auto.0e70703c2400": {
       "text": "How much of each extra pass's change reaches the next. Higher (1.0): full effect. Lower: gentler, steadier extra passes. Default: 1.0. No effect with 1 pass.",
       "source_hash": "22851668b1927bcc831d37ad5874c6fd8ff4a0178898a05210c55f04e036d402"
-    },
-    "ui.auto.ca7e7f320c3a": {
-      "text": "Pre-SR Presets",
-      "source_hash": "8e53fe9703f09c1f9d5503da7f955e7280bfe306024ec88886d42b6a90c899b2"
-    },
-    "ui.auto.06cf9c3d3311": {
-      "text": "Post-SR Presets",
-      "source_hash": "6c71c1d90b6b3d1dd08b8a53a45a9355164a80f938a60f56291e43491a281db9"
     },
     "ui.auto.130406b73a17": {
       "text": "NR Exposure",
@@ -2822,10 +2810,6 @@
       "text": "Each render preset has it strengths and weaknesses\nOverride to potentially improve image quality\nPress apply after enable/disable",
       "source_hash": "87d6d1fcdb6cac65937c36c944c29910f13fcf0a0e4439b50563368f0a2adeba"
     },
-    "ui.auto.3ea2dd7fb2be": {
-      "text": "Each render preset has it strengths and weaknesses\nOverride to potentially improve image quality\nPress Apply after enable/disable",
-      "source_hash": "ddc012512895382c6834f9896961cf8906b116bc3bdcdcb2a84bfb692b6e39d9"
-    },
     "ui.auto.362bcdb709cf": {
       "text": "Apply Changes",
       "source_hash": "d80d0faa58963b92ed9852bcaab84b26d34ded47f6abe3ac786e9ad48c983aa2"
@@ -4301,10 +4285,6 @@
     "ui.auto.c4fc37ad99a3": {
       "text": "Contrast",
       "source_hash": "08795ba031bcd121e4e1ce47c1c2828a796ffbf6bb4e93daeee3937017bc7a04"
-    },
-    "ui.auto.4bba4c93c95a": {
-      "text": "Positive values decrease sharpness at high contrast areas.\nNegative values increase sharpness at high contrast areas.",
-      "source_hash": "8af595007cb4b89bcd9148d811b1e44f7ff1bced2f48dc96e9d8788e3c972be9"
     },
     "ui.auto.d610006c7df9": {
       "text": "Motion Adaptive Sharpness##2",
@@ -6317,14 +6297,6 @@
     "ui.auto.5d664cbe7ffe": {
       "text": "%.2f (full, current behaviour)",
       "source_hash": "e7530c93376513ea1d4504fb1b30e78bede68f4375a2be46e968a71a23968499"
-    },
-    "ui.auto.65aafbc683a4": {
-      "text": "pre",
-      "source_hash": "695252f664b93b2375fc1738693a32a19e8c722fe14e81a3d80cc5b85a923da0"
-    },
-    "ui.auto.9b466094ec99": {
-      "text": "post",
-      "source_hash": "72231043bc1807e6f740b235eb7511ecb33255a6a375435631196de8a9750d4b"
     },
     "ui.auto.1d380e814d70": {
       "text": "%.0f nits",
@@ -10518,10 +10490,6 @@
       "text": "more than {} LUTs in the stack",
       "source_hash": "8fff79c082d19c05260b2407d1fd2a9c39ecc11076b2f7cbffa8ae67c8f08395"
     },
-    "ui.auto.90a0e7a177e5": {
-      "text": " LUTs in the stack",
-      "source_hash": "1c84d41830414c632201cd578e61ca795c99fc46f835a931aa3d565ffa4c66f3"
-    },
     "ui.auto.850d0e5c3027": {
       "text": "more than ",
       "source_hash": "048ebcc4f701b9b4687c2aa3e60f8104b3b288d80213076431cc81fe1fb81157"
@@ -11358,10 +11326,6 @@
       "text": "UI premultiplied alpha",
       "source_hash": "c4abb7cf2239b1e71d70746c289876a4c516fdf9d77141676f8ce13dd0407aef"
     },
-    "ui.auto.e5ac1ca022cc": {
-      "text": "Only with Draw UI over. If the UI looks too faint, turn this off",
-      "source_hash": "3e88ea405d246740e7b6f70e3d2b6967092b762a5e6b53448b73c8f6b8ddd7b1"
-    },
     "ui.auto.369f068f925e": {
       "text": "Draw UI over: the FG input sends no UI texture in this game",
       "source_hash": "6a83d4855a92af77709bc2f25720f96f310672ebfcd44fc31e0cbde384cb9029"
@@ -11890,14 +11854,6 @@
       "text": "Puts back the exposure, Highlight guard, Model precision and Lift model pass limit the pass preset replaced (the pass count stays). Gone once you change one of them yourself.",
       "source_hash": "e9ba048ef7b4370c694aed87c64ee34e8465eb7ae1af5eb840ecc027bf716f18"
     },
-    "ui.auto.0b46dad86f13": {
-      "text": "Quality tiers for NR before SR, from High (full resolution, best) to Potato (50%, cheapest). Sets Upscale Mode and Method and Model resolution, and runs composed. The look is the Look presets'. Superior Scaling, if selected, is kept. Green and marked > = in effect; changing those clears it.",
-      "source_hash": "a0fcfa95e843f392852f7fdfc96ff949663ba35b80d95a35aba46643f1203ef5"
-    },
-    "ui.auto.30b2c85f2f9e": {
-      "text": "Quality tiers for NR after SR, from High (full resolution, best) to Potato (50%, cheapest). Sets Upscale Mode and Method and Model resolution, and runs composed. The look is the Look presets'. Superior Scaling, if selected, is kept. Green and marked > = in effect; changing those clears it.",
-      "source_hash": "30309e04471a9840158ea5157edcff19456b91d7412bd0d9ab4b1a4e873a6508"
-    },
     "ui.auto.31c24e4274ec": {
       "text": "Shows NR's result as it is, without OptiScaler's own blending. Runs NR on the finished picture with Replace, and turns off Separate skin / environment controls and Restore Sharpness. Use NR's Intensity for the strength.\nGreen and marked > = on; click again to put your earlier settings back. Changing the placement, the composition or one of those controls, or pressing a quality tier, ends it and keeps your change.\nIt cannot run while the game's own frame generation is on; use OptiScaler's frame generation instead.",
       "source_hash": "008fe242564c1860c3210429938bb400a82e5b320e06f111a5a1c00b582f8689"
@@ -11989,10 +11945,6 @@
     "ui.auto.db4aadd8a64e": {
       "text": "Also at 100% and above",
       "source_hash": "4550fe5423a5ffaeb5cf4fffab8aef6790657977fe1c99fbe77dc7ef11632e77"
-    },
-    "ui.auto.3e77521c99a0": {
-      "text": "Off: the DLSS above steadies NR only while Model resolution is below 100%.\nOn: it also runs at 100% and above. Above 100% NR still works at the larger size; its result is brought back to the screen's size first and the DLSS steadies that. Costs the DLSS's time at full screen size. Not with Compress screen edges, which has its own rule. Like below 100%, Superior's own composition then leaves out Depth fade. On native Vulkan too, in one NR pass.",
-      "source_hash": "6cb3c761ec4ca0afb105a1540e57d494a9f868b5472d457442d66ce3784f0cd0"
     },
     "ui.auto.8dc435f96507": {
       "text": "Colour grades (.cube LUTs) for NR's result:",
@@ -13125,6 +13077,470 @@
     "ui.auto.152256ae49bd": {
       "text": "No DLSS-G dll in custom\\{}\\dlssg",
       "source_hash": "76db26e6291bab4733472731cdcb8d79dfa1df016e6a174ede31e0ed61f716d4"
+    },
+    "ui.auto.d7efdba6e357": {
+      "text": " LUTs and the adjustments in the stack",
+      "source_hash": "5b38bf472d1d5aead781d50a1a4af20d727f6be317985b7bdfb26f63d9062a16"
+    },
+    "ui.auto.adf45bbc5178": {
+      "text": "Motion for the game's upscaler",
+      "source_hash": "421b9608c2e0b6af631e6c5d88a54b9e1adcbe93bfb42f9b66a41e7ec8462394"
+    },
+    "ui.auto.12f2a865128e": {
+      "text": "When the game runs its own DLSS, FSR or XeSS: the motion Neural Rendering and frame generation follow. The game's upscaler keeps the game's own.",
+      "source_hash": "ed6c1dd822caf6e98458002fced09d7455020131ab417c3ecbd66a60fc85a5fc"
+    },
+    "ui.auto.08db86b9199b": {
+      "text": "Optical F5Low motion needs a native DirectX 12 game.",
+      "source_hash": "66fcb2c7470d9f925ab9201aaa7dea0ed9659beaf46db896401c1d7d0f4b4a72"
+    },
+    "ui.auto.016a6aa9823f": {
+      "text": "Optical F5Low motion here is for a game that runs its own upscaler (DLSS, FSR or XeSS on in the game). Without one, use the Mode card above.",
+      "source_hash": "6219f4d865b65762084226577dd01348fc4618d2dd11087f9b1d0764a06e0e11"
+    },
+    "ui.auto.fb6981b1db34": {
+      "text": "Optical F5Low motion for Neural Rendering needs Neural Rendering on at the Finished Picture (NR Options).",
+      "source_hash": "4fa9d23141772aea32a4ea5b0efd20ec71b67fde8d59b5d1208d938c5e6b6ddc"
+    },
+    "ui.auto.d55690888dad": {
+      "text": "Optical F5Low motion for Neural Rendering does not work with \"Run the model before Super Resolution\": the motion is measured on the finished picture.",
+      "source_hash": "057f9ca3bf404291fe1c903e6825f853d68014df378d0c12ed1dc4cbc4a635aa"
+    },
+    "ui.auto.cf6884e1f840": {
+      "text": "Motion for Neural Rendering##nrmotionsource",
+      "source_hash": "6b72e98fa8ba628f9aac29d73a55fabb52ad33067db2c0e4c68a0f2d8b968d8f"
+    },
+    "ui.auto.ee6b4de51a4c": {
+      "text": "The motion Neural Rendering follows from frame to frame.\nGame (default): the game's motion vectors.\nOptical F5Low: measured on the finished picture (about 1 ms of GPU time); the game's upscaler and depth stay. Try it when Neural Rendering smears or ghosts on moving things.",
+      "source_hash": "568f3843604a435a9228388f6df269e78152e57ddc31cce95b1f3c5b05d14482"
+    },
+    "ui.auto.5fee411b78b6": {
+      "text": "Motion for frame generation##fgmotionsource",
+      "source_hash": "52023577f50da3bf76740389f2f4f20fdc932a46024abf90581f5f6690dba525"
+    },
+    "ui.auto.a666debffe8d": {
+      "text": "The motion frame generation follows to make the frames in between.\nGame (default): the game's motion vectors.\nOptical F5Low: measured on the finished picture; can show a halo around fast moving objects where the game's vectors are good. Try it when generated frames tear or smear because the game's motion vectors are wrong.\nFrame generation fed from the game's upscaler (FG Input \"Upscaler\"), XeFG or F5Low output.",
+      "source_hash": "a629b9f5f8dac4aebdabb46237ad452ab3288ef73c80b5767448fce52a80c46e"
+    },
+    "ui.auto.0669255277f1": {
+      "text": "Frames from Optical F5Low motion: %llu, from the game's (no flow for them): %llu",
+      "source_hash": "1efd679a57f1684306af440a9cc7fcee717f145c58d3b7b23258e624746834a0"
+    },
+    "ui.auto.cf36b59ccbf2": {
+      "text": "XeFG was started for Optical F5Low motion: save the settings and restart the game for the game's motion.",
+      "source_hash": "0237c799f7bc1a286de8b5f61a3f07257e757ece79766439cb5ca8e792e05884"
+    },
+    "ui.auto.c1a0ae5fdc17": {
+      "text": "Model passes: %u",
+      "source_hash": "8d2977d647a3cbbd39c4b3c73b0b26bd8ca5dc9549e2202271447269c3375c16"
+    },
+    "ui.auto.0bc104c54eb1": {
+      "text": "Set on Passes & Colour##passcount",
+      "source_hash": "d1e00503e6a98c793d472e8a3bac7d29d1ca5767e6d32b24debe1ab13eef4578"
+    },
+    "ui.auto.b0f419bb408a": {
+      "text": "Quality tiers",
+      "source_hash": "a96bdbed569d917121770c65e1551fba6bfef6ca398aa00e29cf80d086322ca0"
+    },
+    "ui.auto.79168829a42c": {
+      "text": "tiers",
+      "source_hash": "db5c59b93f6cd5ed10e26b490d241c69ea98f854a3d0b8cfdbbda843b6148007"
+    },
+    "ui.auto.c776bedaab65": {
+      "text": "How much of the picture NR works on, from High (full resolution, best) to Potato (50%, cheapest). Sets Upscale Mode and Method and Model resolution, and runs composed; it also puts NR where Runs NR says. The look is the Look presets'. Superior Scaling, if selected, is kept. Green and marked > = in effect; changing those clears it.",
+      "source_hash": "089c48e4e60996a4f8fd4b79c1470f3c92dffc3be1dd462963654c8fa638d761"
+    },
+    "ui.auto.6f091540eed5": {
+      "text": "Runs NR:",
+      "source_hash": "6b383b93184057d28c5316b557c2c6487de98e62b68139fa46f7f281ce732fd3"
+    },
+    "ui.auto.039f9e277809": {
+      "text": "Before Super Resolution##tierplacement",
+      "source_hash": "16640fdb6d6a472d66b529627ff7cfd34eb7786ea3949c9c292ff75dec86e67e"
+    },
+    "ui.auto.06d436e9da2e": {
+      "text": "After Super Resolution##tierplacement",
+      "source_hash": "5649a9b69642a60f80d37602c16a3168b1cf3d2189bdf243ca184f6ea3839de7"
+    },
+    "ui.auto.53c33a019c60": {
+      "text": "Where a tier puts NR. Before Super Resolution: on the smaller picture, cheaper. After: on the upscaled picture. With a tier in effect, picking the other side moves NR there right away; with none, it only sets what the next tier press does. The same choice as NR Pass at on NR Options.",
+      "source_hash": "8d9a680dfb5aaba0ad7cc2428c9a08ff30cd21bb9fc21a4f41f2e9823fe47bc8"
+    },
+    "ui.auto.50e709c4f687": {
+      "text": "NR runs on the finished picture: a tier sets the model's size only.",
+      "source_hash": "5c17ceba4bd0b1321f8ea3ba8da50105a3b50ff0034c8a2da3943829af848b33"
+    },
+    "ui.auto.f8b70a7a0398": {
+      "text": "Motion: the game's (Optical F5Low is not used before Super Resolution)",
+      "source_hash": "6a7e5ea540e4ff6eeb97d8b624683309028696cca0f1b8848dbb36029e8dd8b8"
+    },
+    "ui.auto.3bc12140ba3b": {
+      "text": "Motion: Optical F5Low (set on the Optical F5Low page)",
+      "source_hash": "165c78f9f7c808466320645185e6c63ce464ed630d297141597c3d5c688a40e7"
+    },
+    "ui.auto.ef9fbbbb7cc5": {
+      "text": "Preparing the LUTs...",
+      "source_hash": "f706a397c1e546746b1948551bd965a08fd856877376c363d4f08acfd845952f"
+    },
+    "ui.auto.f9bca8265407": {
+      "text": "Off: the DLSS above steadies NR only while Model resolution is below 100%.\nOn: it also runs at 100% and above. Above 100% NR still works at the larger size; its result is brought back to the screen's size first and the DLSS steadies that. Costs the DLSS's time at full screen size. Above 100% this also works with Compress screen edges; at exactly 100% compression keeps its own rule. Like below 100%, Superior's own composition then leaves out Depth fade. On native Vulkan too, in one NR pass and without Compress screen edges.",
+      "source_hash": "9aeddc0884540ff26a6f59a20a4aecb9282adb5d395d5f1fbfaaaab5da660cd1"
+    },
+    "ui.auto.3f75da4fc378": {
+      "text": "Composed (curve skipped)",
+      "source_hash": "08697bc0c3ce7d5f79a65f2c3bfb84bcbc80f5ed3a9cee970609fb979308f9c4"
+    },
+    "ui.auto.7070812ca1b7": {
+      "text": "Replace (model answer as is)",
+      "source_hash": "dab2488c958c756cf7f76aa0564da7f8dc0200d5b052b37b9d860f1364d9bf5a"
+    },
+    "ui.auto.fa2e22d04ec8": {
+      "text": "Final Image Composition (SDR)",
+      "source_hash": "8831a130469809063d1e008bca12d4d195b528da271015c28715c41fd33b172e"
+    },
+    "ui.auto.5dc5620dbb8f": {
+      "text": "This frame is already tone mapped: the curve is skipped here.",
+      "source_hash": "1a69240e7d7d8229b3c6558589d8f26ac48c84290fe9bd1640b55b49b7796389"
+    },
+    "ui.auto.6d7b8da647c3": {
+      "text": "Neural Rendering gets this picture as it is, so every curve (soft knee, Reversible, Balanced, HLG, PQ, Linear) gives the same composed picture, and the two replace curves give the same replaced picture. Only Composed or Replace changes the result here. Your curve is kept for frames that are linear HDR, where the full list comes back. The Colour decoding card shows the detected format.",
+      "source_hash": "39f5503e19ba69360e63df3b6fbd4bf2f1e27a7e59e9f6003690f86fad7e24d4"
+    },
+    "ui.auto.52e1411b61b3": {
+      "text": "Passes",
+      "source_hash": "d9720c0030b1d3942edbed6468c8949cfaf24ca87cc5bc797748f51f1348f66e"
+    },
+    "ui.auto.f6fc137cabbc": {
+      "text": "How often the model runs per frame. Higher: stronger effect, more GPU time. Default: 1. Up to 3, or 30 with Lift model pass limit below. The pass presets on Status & Presets set it too.",
+      "source_hash": "85671e59a32f41407c9f4e5b79bda56364a101cbf8d8b8aa89c641b3a47f93cd"
+    },
+    "ui.auto.214bb2eaae86": {
+      "text": "One pass: the settings for Pass 2 and up show when Model passes is 2 or more.",
+      "source_hash": "36950a9a93338709d1c9ff99e3022545770538434d5c1ee4e011ae9b088ef3ed"
+    },
+    "ui.auto.1d1e54d70e24": {
+      "text": "%+.2f EV",
+      "source_hash": "6df8e888e4aa84b5bf04328aeb4179874447387379e80cae1e3d77686e2eff82"
+    },
+    "ui.auto.11c135cbfed3": {
+      "text": "Exposure##postadjust",
+      "source_hash": "306cd2514c7c714fd626a719fa0f7924fdd72f42565d0c41d6991b58ee6d69b4"
+    },
+    "ui.auto.42059c4dfbc5": {
+      "text": "Brighter or darker overall, in stops: +1 doubles the light, highlights included. On an SDR picture what goes past white turns white; an HDR picture keeps its brighter highlights apart.",
+      "source_hash": "8804f5d4fd3426a5a7f1b703fe08f67b381bbd4fa0f0f5e31914e050c927dd30"
+    },
+    "ui.auto.7c35b2582325": {
+      "text": "%+.2f",
+      "source_hash": "560430e9e7d639d82ba63284852459adbe892a4a221e94c8636930d4c7c198e8"
+    },
+    "ui.auto.f7c1df5d4d2d": {
+      "text": "Contrast##postadjust",
+      "source_hash": "612256480b353133411f20753f305d5587d27568aef613975b63886d9899b8da"
+    },
+    "ui.auto.dcca3032abaa": {
+      "text": "More or less contrast around mid grey. Black and white stay where they are; on HDR, highlights above paper white are left alone.",
+      "source_hash": "196de7bdf035fec7d4f1d5da8528d04ad47896ce9d2699960a63a199102dfdb0"
+    },
+    "ui.auto.1d3fe5bd9460": {
+      "text": "Gamma##postadjust",
+      "source_hash": "1da02ae71ec3a57f9124239e4c483f2c261a0919fa3b9d379188e8acdd143d68"
+    },
+    "ui.auto.e35b39eb7ceb": {
+      "text": "Brighter (+) or darker (-) midtones. Black and white stay where they are.",
+      "source_hash": "bf40b6b2e936494d71128811ba1b3c60d59939148c618e7aef4cc6898b9b3e3e"
+    },
+    "ui.auto.f9156add43a9": {
+      "text": "Blacks##postadjust",
+      "source_hash": "9bc991b1fa652f423a76cb35c83a735c955151a6598de739d08e27f9d8789301"
+    },
+    "ui.auto.fe7fd285b636": {
+      "text": "Lifts (+) or deepens (-) the dark tones. Pure black stays black.",
+      "source_hash": "a3a343ed91154ac2819c6f0548a5d568e4b6f5f00bdca87bcb7cc23ebc208731"
+    },
+    "ui.auto.1127c00879d1": {
+      "text": "Whites##postadjust",
+      "source_hash": "e852d36b772e6fca225441b04c6ef75e030a1f5c851e6b8887aae3879b9e5396"
+    },
+    "ui.auto.f4a9d2e48015": {
+      "text": "Brightens (+) or dims (-) the bright tones. The brightest white stays where it is.",
+      "source_hash": "7a6dcbbe849f4aafa8cd5a717a1d04be4a2dfa24a5bc9a25325b8222aea94c1c"
+    },
+    "ui.auto.7e6024ffb024": {
+      "text": "Brightness##postadjust",
+      "source_hash": "2edb77647e694e6940dda1eacc373ca287241d371678eafd81d8da64d01f5465"
+    },
+    "ui.auto.1d27e259f529": {
+      "text": "Raises (+) or lowers (-) the black level, like a TV's brightness. White stays where it is; lowered, the darkest shadows turn black.",
+      "source_hash": "db6c1a3bc88eafdd2d9f155a38bcd7e11ab4be87d56b4a42a12a059803583f3f"
+    },
+    "ui.auto.15d774512914": {
+      "text": "Temperature##postadjust",
+      "source_hash": "98418be0df20c991d97b362a55610b05d264a5ebb706ebea519fd9cf5dd293fc"
+    },
+    "ui.auto.ad325e2e1794": {
+      "text": "Warmer (+, more orange) or cooler (-, more blue) white balance. Mid tones keep their brightness; the brightest whites of an SDR picture get a little dimmer, as they cannot go above white.",
+      "source_hash": "4f6fa071e41962cccea8a169b85065e7125ebd5bb96b3067c64980f954166d5b"
+    },
+    "ui.auto.7d1a0c5827b9": {
+      "text": "Saturation##postadjust",
+      "source_hash": "4661fa590809f44476f3a138878d72ae676480f63195a969750bd05fecb5a2c2"
+    },
+    "ui.auto.54c26dd02619": {
+      "text": "More (+) or less (-) colour; -1 is black and white. Colours keep their hue.",
+      "source_hash": "6ec333805f88fb72833129ce77496f3a3ce10097d6a6ed29643fd17ce9e64bf0"
+    },
+    "ui.auto.ade349a36155": {
+      "text": "Switched off with Enable LUTs on the LUT stack card.",
+      "source_hash": "26e5b9d187b66b99749f918dd43a57e2905952df64b7d43e7306205cc067ac01"
+    },
+    "ui.auto.be6bad515251": {
+      "text": "Reset##reset",
+      "source_hash": "02a58aa5a51a3e67aae3a47128099476cae0c7dd3d5bb3976c9a29bf47e5939c"
+    },
+    "ui.auto.97606bd5b104": {
+      "text": "Reset all##postadjust",
+      "source_hash": "de6de0f0440fdfbf4fe9e47bfe18d516d55ec1d5878e1d62a687dec969214da9"
+    },
+    "ui.auto.edf301c565d8": {
+      "text": "Quick picture adjustments, applied after the LUTs above as one more layer (also with no LUT loaded), so they run wherever the LUT stack runs: with Neural Rendering on, on the picture it returns; with it off, on the OptiScaler upscaler's output. At 0 a control does nothing, and with all at 0 nothing extra runs. Enable LUTs on the LUT stack card switches them off and on together with the LUTs.\nOn HDR pictures Contrast, Gamma, Blacks, Whites and Brightness shape the picture up to the game's paper white and leave brighter highlights alone; Exposure moves those too. On HDR10 (PQ) pictures the adjustments, like the LUTs, reach up to paper white; anything brighter is graded as paper white.",
+      "source_hash": "65576d6cc78c0c0bd0b41365d48f0884a197e82f5b43cdf4ad8f87efc5b04091"
+    },
+    "ui.auto.611ff7076576": {
+      "text": "Adjustments##f5lutadjust",
+      "source_hash": "3aed0894336baf82d606db5d01ec60c8af18187fbb1ab6f26cd9fbf9ac653804"
+    },
+    "ui.auto.a1c7080dfaf5": {
+      "text": "FG motion",
+      "source_hash": "36e74c71cc1fe09b9e0bc43e2b57b4f0b8e5401402d67932cab834c2adb69a7f"
+    },
+    "ui.auto.0307df70cc70": {
+      "text": "  Motion",
+      "source_hash": "55dba7a23822406ca4be1487e177e3b220ea619ef6c04510388cf6aa72ac8f6e"
+    },
+    "ui.auto.1e69ed0836a4": {
+      "text": "%.0f C",
+      "source_hash": "399bab078c6fdd57719675e1153f3c29a4d5c0b32d04f7d1bc58fe42397e09d8"
+    },
+    "ui.auto.f3ede5399db5": {
+      "text": "%.0f W",
+      "source_hash": "d8b8bdbd840dd0b88c6ad006eddd663e1538619f630bb3e53b2542ce58195031"
+    },
+    "ui.auto.94cf9ed76f98": {
+      "text": "GPU Power: %s",
+      "source_hash": "40ab0659017a7165621af9b9770bfc2370c423cb9a6ce9e3d5d25512613ac7c5"
+    },
+    "ui.auto.13b23e614c02": {
+      "text": "GPU Usage: %s",
+      "source_hash": "0ac1db3380429a0b6dfcebc35ed89e1dbe524a3f943e68edf77c3821c19939dd"
+    },
+    "ui.auto.caf6c3d81f09": {
+      "text": "GPU: ",
+      "source_hash": "a73eae2a9d20f6c1b95096ef3ee58b2a4f32fc7e4844511162bfd03b12800d33"
+    },
+    "ui.auto.1d306abec1b8": {
+      "text": "GPU Hotspot: %.0f C",
+      "source_hash": "6f794ea4b3f2e26588029786e13dbf6664edc98d9c43d7ee4e151b72a9537d4b"
+    },
+    "ui.auto.65c7a679789f": {
+      "text": "CPU Usage: %s",
+      "source_hash": "f446013b0f120c2782d9289465cd0870e1f2733e039a19425f01a54803212bf0"
+    },
+    "ui.auto.3b23aa61ba14": {
+      "text": "CPU: ",
+      "source_hash": "6efe586c626841bc42a8e7b55baf4778d8a8a854390d6097622c8e4a88298966"
+    },
+    "ui.auto.059b6f4112d5": {
+      "text": "CPU Hotspot: %.0f C",
+      "source_hash": "71017f687033ee58e0aa1d666cb2c740eb5cc44dd7cc93584ee499c8a6eb0ef4"
+    },
+    "ui.auto.f26c60296fd9": {
+      "text": "Each render preset has it strengths and weaknesses\nOverride to potentially improve image quality\nDLSS takes the preset when it starts: press Apply after changing it\n(also with DLSS w/Dx12)",
+      "source_hash": "56e47fd664f0c20dec15922e1adc25624352f7c44b32c7af43112ce578fe9a09"
+    },
+    "ui.auto.d349e04e1f34": {
+      "text": "Preset asked for: none (DLSS picks)",
+      "source_hash": "9cfb2ce8ffa4afee1d5ac414081a1299beb19a08948cdd634bb47cbd2d80f818"
+    },
+    "ui.auto.64c4dd82c260": {
+      "text": "Preset asked for: %c",
+      "source_hash": "1e19c472c00483f53aededbb27631f26ef3d9b4adf956f8cda66a423a888f240"
+    },
+    "ui.auto.a4df4836dcdd": {
+      "text": "The preset OptiScaler or the game requested for this quality level.\nDLSS does not report the one it runs, and it may use another one\nif the requested preset is not in this DLSS version.",
+      "source_hash": "7b667bf0337c3c126db12e7d59a6db0837b020b08923d27b51ad34984b3d04a5"
+    },
+    "ui.auto.837de2a12819": {
+      "text": "Only with Draw UI over. If the UI looks too bright, turn this off",
+      "source_hash": "5a1ff623107d58e708978c631526e8579eb0119d3e163598667ce6a3a565daee"
+    },
+    "ui.auto.19f28b9470cb": {
+      "text": "Lowers sharpness at high contrast areas.",
+      "source_hash": "90ae390b046776ab3bc912a286a447d1adc6dd8d3cb675f6577e2390b117e1e3"
+    },
+    "ui.auto.46e4db569799": {
+      "text": "Hardware (Simple and above)",
+      "source_hash": "2aed94797aa697b413523cb855ea3275c573b300198bd500e848049427c1139c"
+    },
+    "ui.auto.5b5bf377ed53": {
+      "text": "GPU: the driver (temp, hotspot, power), Windows' engine counters (usage). CPU temperature: HWiNFO, MSI Afterburner, Core Temp or an AMD APU's driver. CPU usage: Windows' CPU times.",
+      "source_hash": "7c8a3d33a13c05b76c283d6553ba837cbbff61e93ad4535f69e8d48a89b8784d"
+    },
+    "ui.auto.b0a05d548702": {
+      "text": "GPU Temperature",
+      "source_hash": "aa7e9ade9c01c820275f8890a210cac74e7c1a6e98596a5e16feb28b6d89574a"
+    },
+    "ui.auto.fdae31652bc8": {
+      "text": "GPU temperature (orange at 82 C, red at 90 C)",
+      "source_hash": "d9f9585297795c21767a2545302e2e929838743203e2d125c75645d27075e54f"
+    },
+    "ui.auto.54828ab32bc6": {
+      "text": "GPU Hotspot",
+      "source_hash": "e51624f7c8edf84eff32237c78f7edc018e71376c2921ea4a4fce5a673843689"
+    },
+    "ui.auto.4543a2c70871": {
+      "text": "AMD junction / NVIDIA hot spot (not on RTX 50)",
+      "source_hash": "bec6fa5207c0e976342784acfd23f58047a887beb8b88ed381091b0fb57ec4c4"
+    },
+    "ui.auto.5d45f6ba1d72": {
+      "text": "GPU Power",
+      "source_hash": "2b767a0c04f6d1002325a9d586db57e2b6449beb197f1ac65975d29da01481c9"
+    },
+    "ui.auto.66c67c3baf72": {
+      "text": "GPU board power draw; appended to GPU temp when both are enabled",
+      "source_hash": "9efd0b8ca795a4cb433473e5cdf57fac63df0491c632a0830c3094de954d56c4"
+    },
+    "ui.auto.1c9520e3e144": {
+      "text": "GPU Usage",
+      "source_hash": "9453a8c5d429e13f90bc299b636e2bb18cd23eeb213fb1737706b3a4552c7888"
+    },
+    "ui.auto.fd3bc9c1d70f": {
+      "text": "Busiest GPU engine utilization; appended to GPU temp/power when enabled",
+      "source_hash": "c5c861d356313085a777c2c5e415842bc73fc3557c233974162a324fa7bdc9f2"
+    },
+    "ui.auto.4963ad85b819": {
+      "text": "CPU Temperature",
+      "source_hash": "c262675ca6a262e04b1434e2c5d5b51adb752cd0700e3ac16c0b08055eb25ad1"
+    },
+    "ui.auto.79d499452e17": {
+      "text": "No CPU temperature source: Windows has none without a sensor app. Run HWiNFO (Shared Memory Support on), MSI Afterburner or Core Temp.",
+      "source_hash": "ef8c92e4b3c5629ad9d5d5a129267022a8b20b5af7c4805d6dbf15cc75b16ef1"
+    },
+    "ui.auto.c50f3388818d": {
+      "text": "CPU temperature, same colors as GPU. Needs HWiNFO (Shared Memory Support on), MSI Afterburner or Core Temp running, or an AMD APU.",
+      "source_hash": "ec48faf427951817da4733f6c07ffd820ac20078d8a274e7064b1670b6b7fbd4"
+    },
+    "ui.auto.26daea2fe112": {
+      "text": "(no source)",
+      "source_hash": "9255817a608a31ff2b88bd6bf1eb61095d2430907ce26f5ce5b7d6dbaf53e5ff"
+    },
+    "ui.auto.f3877ee75496": {
+      "text": "CPU Hotspot",
+      "source_hash": "85ed4f366f44618e76e55e5bc2ab77f1c92251399807a6392f8c264986ca9de4"
+    },
+    "ui.auto.8ad3fcfd4520": {
+      "text": "Hottest CPU core or CCD",
+      "source_hash": "b1c306c9e2186e7f9b91a5c6dc8dac0faeb1884e4c088c9bab5dc25191eda90e"
+    },
+    "ui.auto.e06323f6a7c1": {
+      "text": "No CPU hotspot source detected",
+      "source_hash": "618ee23da2a53a8db1de0f058858bd32ff5c347284079b44b956df433cf3e31b"
+    },
+    "ui.auto.42878ce3fab2": {
+      "text": "CPU Usage",
+      "source_hash": "d7d31960da650751820353fc0725ad93303e4443cb5185322082e6aee08769ce"
+    },
+    "ui.auto.ff57e899a2e6": {
+      "text": "Total CPU utilization; appended to CPU temp when enabled",
+      "source_hash": "7eac92d61276dfefc744109cf261c85d9c52f955537ac4d8ae9442b75f8da977"
+    },
+    "ui.auto.b47d4a7f8fc0": {
+      "text": "Global\\HWiNFO_SENS_SM2",
+      "source_hash": "5aa67f1ae881db296c92611ca9dd323b9d9afbbc5a0da87510e2417e33954cb8"
+    },
+    "ui.auto.7624ece4ae1e": {
+      "text": "HWiNFO_SENS_SM2",
+      "source_hash": "2e364e90027448d1a6541dd6fe717481af863f1b02f5dd3916ea4b905ab3e514"
+    },
+    "ui.auto.ec1c557b0548": {
+      "text": "MAHMSharedMemory",
+      "source_hash": "e2ded671b07f87a0bf6d2ebb90a51a7a7d154c3b851651e6c5078caaaf4fae63"
+    },
+    "ui.auto.0800d22588e0": {
+      "text": "Neural Rendering and frame generation",
+      "source_hash": "c014e2c153c91f7a892ed8fc3be4e2d49b083996a2d4e2345c0d109fd0d84be6"
+    },
+    "ui.auto.9d0c08b6693e": {
+      "text": "frame generation",
+      "source_hash": "6a473e0fb294e87752f173cd0b33df4f5bda63d6b813675c380ab2460af21ec6"
+    },
+    "ui.auto.846807ccfde6": {
+      "text": " (motion only, no depth, for ",
+      "source_hash": "ba8599e4b15e9f3161ae9f3dacc34cbb12dc884e3b7a1e92c53189f607e1f676"
+    },
+    "ui.auto.c71f0a2648b8": {
+      "text": " (motion only, with the game's depth, for ",
+      "source_hash": "35885357c8071b7362fe9fa056b60b69e9f3da1ee4115889a1e939440463e38b"
+    },
+    "ui.auto.c4b692b46473": {
+      "text": " beside the game's upscaler)",
+      "source_hash": "88e5f7e1e180504088720e23bb3db98ff24e2e5387a76ad5bac0618b48c38a84"
+    },
+    "ui.auto.ba0ff4450469": {
+      "text": "Optical F5Low motion goes to %s, measured on the finished picture; the game's upscaler keeps running.",
+      "source_hash": "16253eaa1a8023486e3fb77262fa0fbd40a9845a580703b2530e9da7f1f6c78f"
+    },
+    "ui.auto.bc31383a742f": {
+      "text": "Optical F5Low motion for %s waits for the game's upscaler (DLSS, FSR or XeSS on in the game).",
+      "source_hash": "858287cc741b8e40cd19b58359da40b58484a49f3dd11680f0bc6a657651f700"
+    },
+    "ui.auto.b5a2189873aa": {
+      "text": "DLSS-NR finished picture: depth for the Optical F5Low flow",
+      "source_hash": "706d21a049fa6ee529b6e5905b0691cd4d6bd1768b08962ce69c71730243ef74"
+    },
+    "ui.auto.78cd0fc209d0": {
+      "text": "already taken",
+      "source_hash": "944f08c4afa1996e6172f3f62c4fe8fd71c78f9efc72cb32f76cda171b7f28c1"
+    },
+    "ui.auto.15f29b6499e5": {
+      "text": "none offered",
+      "source_hash": "df302cf183d706b5ef372938b6c9ca58d3f46209518b48588088b64edcdaf399"
+    },
+    "ui.auto.e31888d8ab8a": {
+      "text": "other target",
+      "source_hash": "ceef89e08911dae74671286c4a2c90b070a546b496228a404ec14a6bb56b35f7"
+    },
+    "ui.auto.d0941e68da8f": {
+      "text": "other",
+      "source_hash": "d9298a10d1b0735837dc4bd85dac641b0f3cef27a47e5d53a54f2f3f5b2fcffa"
+    },
+    "ui.auto.ff3390557335": {
+      "text": "same",
+      "source_hash": "0967115f2813a3541eaef77de9d9d5773f1c0c04314b0bbfe4ff3b3b1c55b5d5"
+    },
+    "ui.auto.5584b6b02b01": {
+      "text": "Applying Neural Rendering to the finished picture (motion: Optical F5Low).",
+      "source_hash": "459b58826bba4f86b6ebe17f636f7be46733214bb7c6272d18a06467a5ffac89"
+    },
+    "ui.auto.18a615b7fa4e": {
+      "text": "no capture",
+      "source_hash": "cf881c4f70045e8a7f8c24a4d45b706fd6d31e1a15ecfdd79c92cf0b087668ec"
+    },
+    "ui.auto.a70f9839a04e": {
+      "text": "no depth in the call",
+      "source_hash": "ae0b8e0f1846d108f93bcc2ef83ca4d412b4cc74c57e4f1850d31d0f5f1ba3fc"
+    },
+    "ui.auto.fc48c68403e7": {
+      "text": "captured on another queue",
+      "source_hash": "a0526dd538e0f276620177d200b134dbcfb868d81c7f7e6c894d631f7378d1f0"
+    },
+    "ui.auto.4e64f42c0f2d": {
+      "text": "another size",
+      "source_hash": "d842e9f1f680ea0e83114462360b7245f56a817764eab74642bc92d820eb92bd"
+    },
+    "ui.auto.79710f42feaa": {
+      "text": "too old",
+      "source_hash": "cb0e032934a5672cbccf4ca281edb45d7405de99ec73d1eed61492c08e1d26df"
     }
   }
 }

@@ -62,7 +62,10 @@ class V0139Boundaries(unittest.TestCase):
         original = ROOT / '_upstream'
         with tempfile.TemporaryDirectory() as name:
             case = Path(name)
-            for rel in (*POST_LUT_REPORTERS, 'OptiScaler/dlssnr/DlssNr_Lut.h',
+            async_paths = ('OptiScaler/dlssnr/DlssNr_LutChainAsync.h',
+                           'OptiScaler/dlssnr/DlssNr_LutCustom.h')
+            has_async = (original / async_paths[0]).is_file()
+            for rel in (*(async_paths if has_async else ()), *POST_LUT_REPORTERS, 'OptiScaler/dlssnr/DlssNr_Lut.h',
                         'OptiScaler/dlssnr/DlssNr_LutChain.h', 'OptiScaler/dlssnr/DlssNr_LutStatus.h',
                         'OptiScaler/dlssnr/DlssNr_LutSpaces.h', 'OptiScaler/dlssnr/DlssNr_LutFile.h'):
                 dst = case / rel
@@ -73,6 +76,11 @@ class V0139Boundaries(unittest.TestCase):
             subprocess.run([sys.executable, str(ROOT / 'tools/generate_cpp.py'), '--channel', 'master',
                             '--out', str(overlay / 'generated/Strings.generated.h')], check=True, capture_output=True)
             patch_post_lut_snapshot(case)
+            if has_async:
+                bridge = (case / async_paths[0]).read_text(encoding='utf-8')
+                self.assertIn('result->cnDescription = _work.cnDescription;', bridge)
+                self.assertIn('cnDescription = r.cnDescription;', bridge)
+                self.assertIn('cnDescription.reset();', bridge)
             for rel in POST_LUT_REPORTERS:
                 self.assertIn('status.cnChain', (case / rel).read_text(encoding='utf-8-sig'))
             cpp = case / 'fixture.cpp'
@@ -103,10 +111,19 @@ int main()
     assert(zh != en);
 }
 ''', encoding='utf-8')
+            if has_async:
+                source = cpp.read_text(encoding='utf-8')
+                source = source.replace('#include <dlssnr/DlssNr_LutStatus.h>',
+                                        '#include <dlssnr/DlssNr_LutStatus.h>\n#include <dlssnr/DlssNr_LutChainAsync.h>')
+                source = source.replace('    assert(zh != en);', '    assert(zh != en);\n'
+                                        '    state.adjust.loadedPath = "Adjustments";\n'
+                                        '    state.adjust.lut.size = 17;\n'
+                                        '    assert(DlssNr_DescribeChainCn(state, present).find("调色 (") != std::string::npos);')
+                cpp.write_text(source, encoding='utf-8')
             for std in ('c++17', 'c++20'):
                 exe = case / ('probe-' + std)
                 result = subprocess.run(['g++', '-std=' + std, '-I', str(case / 'OptiScaler'),
-                                         str(cpp), '-o', str(exe)], text=True, capture_output=True)
+                                         str(cpp), '-pthread', '-o', str(exe)], text=True, capture_output=True)
                 self.assertEqual(result.returncode, 0, result.stderr)
                 result = subprocess.run([str(exe)], capture_output=True)
                 self.assertEqual(result.returncode, 0, result.stderr.decode(errors='replace'))

@@ -1,6 +1,6 @@
 # OptiScaler F5 DLSSNR Multipass CN
 
-> 2026-11-22：跟进上游 `v0.1.39`（`956bb7198e819da857710f7f9ace223790a7ba55`），新增状态页、模型权重、Vulkan 与 F5Low 动态状态汉化，补查动态 LUT。Windows 编译与打包以对应提交 CI 为准，GPU 实机尚未验证。[本轮审计](docs/UPSTREAM-AUDIT-2026-11-22.md)。
+> 2026-12-01：跟进上游 `v0.1.40`（`257f2030e8e35b20790686aca1d8a1f0e2149694`），补齐 F5LUT 调色、硬件监测、光流运动来源及 NR 状态汉化，适配异步 LUT 结果。Windows 编译与打包以对应提交 CI 为准，GPU 实机尚未验证。[本轮审计](docs/UPSTREAM-AUDIT-2026-12-01.md)。
 
 [janblade/OptiScaler-F5-DLSSNR-Multipass](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass) 的社区简体中文适配层。初始审计基线为 **v0.1.32**，提交 **`fadc3bf67f6c8548e94914baec3f2e551ba8d8a4`**。本项目不是上游官方中文版。
 
@@ -15,9 +15,9 @@
 
 ## 最新维护候选
 
-当前维护分支固定上游 `v0.1.39`（`956bb7198e819da857710f7f9ace223790a7ba55`），通过现有 [草稿 PR #1](https://github.com/Night-SHANG/OptiScaler-F5-DLSSNR-Multipass-CN/pull/1) 验证，不代表已合并 main。
+当前维护分支固定上游 `v0.1.40`（`257f2030e8e35b20790686aca1d8a1f0e2149694`），通过现有 [草稿 PR #1](https://github.com/Night-SHANG/OptiScaler-F5-DLSSNR-Multipass-CN/pull/1) 验证，不代表已合并 main。
 
-**本包包含与上游 0.1.39 主包相同的 F5Low 1.1.0.208 和 Intel XeSS-FG 1.3.4.95**，固定官方来源及逐文件 SHA，保留全部相关许可与源码出处。默认输出/生成器与上游主包一致。NVIDIA Streamline/DLSS-G 等既有可选下载差异见 [组件核验](docs/UPSTREAM-AUDIT-2026-11-22.md)，不能将此说明理解为所有硬件或游戏均已实测。
+**本包包含与上游 0.1.40 主包相同的 F5Low 1.1.0.210 和 Intel XeSS-FG 1.3.4.95**，固定官方来源及逐文件 SHA，保留全部相关许可与源码出处。默认输出/生成器与上游主包一致。NVIDIA Streamline/DLSS-G 等既有可选下载差异见 [组件核验](docs/UPSTREAM-AUDIT-2026-12-01.md)，不能将此说明理解为所有硬件或游戏均已实测。
 
 ## 当前交付边界
 

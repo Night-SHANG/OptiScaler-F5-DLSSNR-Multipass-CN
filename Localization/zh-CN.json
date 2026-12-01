@@ -21485,6 +21485,702 @@
       "state": "machine_translated",
       "source_hash": "76db26e6291bab4733472731cdcb8d79dfa1df016e6a174ede31e0ed61f716d4",
       "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d7efdba6e357": {
+      "text": " LUT 和调色调整",
+      "state": "machine_translated",
+      "source_hash": "5b38bf472d1d5aead781d50a1a4af20d727f6be317985b7bdfb26f63d9062a16",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.adf45bbc5178": {
+      "text": "游戏自带超分的运动设置",
+      "state": "machine_translated",
+      "source_hash": "421b9608c2e0b6af631e6c5d88a54b9e1adcbe93bfb42f9b66a41e7ec8462394",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.12f2a865128e": {
+      "text": "游戏使用原生 DLSS、FSR 或 XeSS 时，此设置决定神经渲染和帧生成使用哪种运动信息，不改变游戏超分本身的运动信息。",
+      "state": "machine_translated",
+      "source_hash": "ed6c1dd822caf6e98458002fced09d7455020131ab417c3ecbd66a60fc85a5fc",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.08db86b9199b": {
+      "text": "Optical F5Low 运动仅适用于原生 DirectX 12 游戏。",
+      "state": "machine_translated",
+      "source_hash": "66fcb2c7470d9f925ab9201aaa7dea0ed9659beaf46db896401c1d7d0f4b4a72",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.016a6aa9823f": {
+      "text": "此处的Optical F5Low 运动仅用于启用了游戏自带 DLSS、FSR 或 XeSS 的情况。未启用时请使用上方的「模式」卡片。",
+      "state": "machine_translated",
+      "source_hash": "6219f4d865b65762084226577dd01348fc4618d2dd11087f9b1d0764a06e0e11",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fb6981b1db34": {
+      "text": "神经渲染要使用Optical F5Low 运动，须在「NR 选项」中启用神经渲染并选「最终画面」。",
+      "state": "machine_translated",
+      "source_hash": "4fa9d23141772aea32a4ea5b0efd20ec71b67fde8d59b5d1208d938c5e6b6ddc",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d55690888dad": {
+      "text": "神经渲染的Optical F5Low 运动不支持「在超分前运行模型」，因为光流在成品画面上计算。",
+      "state": "machine_translated",
+      "source_hash": "057f9ca3bf404291fe1c903e6825f853d68014df378d0c12ed1dc4cbc4a635aa",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cf6884e1f840": {
+      "text": "神经渲染运动来源##nrmotionsource",
+      "state": "machine_translated",
+      "source_hash": "6b72e98fa8ba628f9aac29d73a55fabb52ad33067db2c0e4c68a0f2d8b968d8f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ee6b4de51a4c": {
+      "text": "神经渲染逐帧追踪的运动来源。\n游戏（默认）：游戏提供的运动矢量。\nOptical F5Low：在成品画面上计算，约占用 1 毫秒 GPU 时间，保留游戏超分和深度信息。移动物体出现拖影或重影时可试用。",
+      "state": "machine_translated",
+      "source_hash": "568f3843604a435a9228388f6df269e78152e57ddc31cce95b1f3c5b05d14482",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5fee411b78b6": {
+      "text": "帧生成运动来源##fgmotionsource",
+      "state": "machine_translated",
+      "source_hash": "52023577f50da3bf76740389f2f4f20fdc932a46024abf90581f5f6690dba525",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a666debffe8d": {
+      "text": "生成中间帧时使用的运动来源。\n游戏（默认）：游戏提供的运动矢量。\nOptical F5Low：在成品画面上计算。游戏运动矢量正常时，快速移动的物体周围可能出现光晕。游戏矢量有误，导致生成帧撕裂或拖影时可试用。\n适用于以游戏超分供给帧生成（FG 输入为「超分器」）、输出为 XeFG 或 F5Low 的情况。",
+      "state": "machine_translated",
+      "source_hash": "a629b9f5f8dac4aebdabb46237ad452ab3288ef73c80b5767448fce52a80c46e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0669255277f1": {
+      "text": "使用Optical F5Low 运动的帧数：%llu，使用游戏运动（未计算光流）的帧数：%llu",
+      "state": "machine_translated",
+      "source_hash": "1efd679a57f1684306af440a9cc7fcee717f145c58d3b7b23258e624746834a0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cf36b59ccbf2": {
+      "text": "已为Optical F5Low 运动启动 XeFG。保存设置并重启游戏后，才能改用游戏运动。",
+      "state": "machine_translated",
+      "source_hash": "0237c799f7bc1a286de8b5f61a3f07257e757ece79766439cb5ca8e792e05884",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c1a0ae5fdc17": {
+      "text": "模型运行次数：%u",
+      "state": "machine_translated",
+      "source_hash": "8d2977d647a3cbbd39c4b3c73b0b26bd8ca5dc9549e2202271447269c3375c16",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0bc104c54eb1": {
+      "text": "在「Pass 与色彩」中设置##passcount",
+      "state": "machine_translated",
+      "source_hash": "d1e00503e6a98c793d472e8a3bac7d29d1ca5767e6d32b24debe1ab13eef4578",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b0f419bb408a": {
+      "text": "画质档位",
+      "state": "machine_translated",
+      "source_hash": "a96bdbed569d917121770c65e1551fba6bfef6ca398aa00e29cf80d086322ca0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.79168829a42c": {
+      "text": "档位",
+      "state": "machine_translated",
+      "source_hash": "db5c59b93f6cd5ed10e26b490d241c69ea98f854a3d0b8cfdbbda843b6148007",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c776bedaab65": {
+      "text": "控制神经渲染处理画面的分辨率，从「高」（全分辨率，画质最佳）到「极低」（50%，开销最低）。会设置升频模式和方法、模型分辨率，并采用合成模式。NR 运行位置由下方选项决定。画面风格由外观预设控制，已启用的高级缩放会保留。绿色且标有 > 的档位正在生效；修改相关设置后会取消其生效标记。",
+      "state": "machine_translated",
+      "source_hash": "089c48e4e60996a4f8fd4b79c1470f3c92dffc3be1dd462963654c8fa638d761",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6f091540eed5": {
+      "text": "NR 运行位置：",
+      "state": "machine_translated",
+      "source_hash": "6b383b93184057d28c5316b557c2c6487de98e62b68139fa46f7f281ce732fd3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.039f9e277809": {
+      "text": "超分前##tierplacement",
+      "state": "machine_translated",
+      "source_hash": "16640fdb6d6a472d66b529627ff7cfd34eb7786ea3949c9c292ff75dec86e67e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.06d436e9da2e": {
+      "text": "超分后##tierplacement",
+      "state": "machine_translated",
+      "source_hash": "5649a9b69642a60f80d37602c16a3168b1cf3d2189bdf243ca184f6ea3839de7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.53c33a019c60": {
+      "text": "选择档位让 NR 在哪里运行。超分前：在较小的画面上运行，开销更低。超分后：在升频后的画面上运行。已有档位生效时切换会立即生效，否则只影响下次选择档位。与「NR 选项」中的运行位置一致。",
+      "state": "machine_translated",
+      "source_hash": "8d9a680dfb5aaba0ad7cc2428c9a08ff30cd21bb9fc21a4f41f2e9823fe47bc8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.50e709c4f687": {
+      "text": "NR 在成品画面上运行，档位只调整模型分辨率。",
+      "state": "machine_translated",
+      "source_hash": "5c17ceba4bd0b1321f8ea3ba8da50105a3b50ff0034c8a2da3943829af848b33",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f8b70a7a0398": {
+      "text": "运动：游戏提供（超分前不用Optical F5Low）",
+      "state": "machine_translated",
+      "source_hash": "6a7e5ea540e4ff6eeb97d8b624683309028696cca0f1b8848dbb36029e8dd8b8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3bc12140ba3b": {
+      "text": "运动：Optical F5Low（在「Optical F5Low」页设置）",
+      "state": "machine_translated",
+      "source_hash": "165c78f9f7c808466320645185e6c63ce464ed630d297141597c3d5c688a40e7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ef9fbbbb7cc5": {
+      "text": "正在准备 LUT…",
+      "state": "machine_translated",
+      "source_hash": "f706a397c1e546746b1948551bd965a08fd856877376c363d4f08acfd845952f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f9bca8265407": {
+      "text": "关闭：仅当模型分辨率低于 100% 时，上面的 DLSS 才会稳定 NR 画面。\n开启：在 100% 或以上也会运行。超过 100% 时，NR 仍以较大尺寸运行，结果会先缩回屏幕尺寸，再由 DLSS 稳定画面。需要承担全屏分辨率的 DLSS 开销。超过 100% 时也支持压缩屏幕边缘，恰好 100% 时沿用边缘压缩自身规则。和低于 100% 时一样，高级缩放内置合成会跳过深度淡出。原生 Vulkan 下也支持，但仅限一次 NR、且未启用边缘压缩。",
+      "state": "machine_translated",
+      "source_hash": "9aeddc0884540ff26a6f59a20a4aecb9282adb5d395d5f1fbfaaaab5da660cd1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3f75da4fc378": {
+      "text": "合成（跳过曲线）",
+      "state": "machine_translated",
+      "source_hash": "08697bc0c3ce7d5f79a65f2c3bfb84bcbc80f5ed3a9cee970609fb979308f9c4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7070812ca1b7": {
+      "text": "替换（直接使用模型结果）",
+      "state": "machine_translated",
+      "source_hash": "dab2488c958c756cf7f76aa0564da7f8dc0200d5b052b37b9d860f1364d9bf5a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fa2e22d04ec8": {
+      "text": "最终画面合成（SDR）",
+      "state": "machine_translated",
+      "source_hash": "8831a130469809063d1e008bca12d4d195b528da271015c28715c41fd33b172e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5dc5620dbb8f": {
+      "text": "此帧已进行色调映射，此处跳过曲线。",
+      "state": "machine_translated",
+      "source_hash": "1a69240e7d7d8229b3c6558589d8f26ac48c84290fe9bd1640b55b49b7796389",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6d7b8da647c3": {
+      "text": "神经渲染直接接收当前画面，因此不同合成曲线（柔和拐点、可逆、平衡、HLG、PQ、线性）在这里效果相同，两种替换曲线的结果也一致。此处只有「合成」和「替换」会改变画面。已选曲线会保留，遇到线性 HDR 帧时将恢复完整选项。可在「色彩解码」卡片查看检测到的格式。",
+      "state": "machine_translated",
+      "source_hash": "39f5503e19ba69360e63df3b6fbd4bf2f1e27a7e59e9f6003690f86fad7e24d4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.52e1411b61b3": {
+      "text": "运行次数",
+      "state": "machine_translated",
+      "source_hash": "d9720c0030b1d3942edbed6468c8949cfaf24ca87cc5bc797748f51f1348f66e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f6fc137cabbc": {
+      "text": "每帧运行模型的次数。次数越多，效果越强，GPU 耗时越高。默认 1 次，最多 3 次。开启下方的「解除模型运行次数限制」后最多 30 次。「状态与预设」里的运行次数预设也能设置。",
+      "state": "machine_translated",
+      "source_hash": "85671e59a32f41407c9f4e5b79bda56364a101cbf8d8b8aa89c641b3a47f93cd",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.214bb2eaae86": {
+      "text": "当前仅运行 1 次。设为 2 次或更多后，可调整第 2 次及后续运行的设置。",
+      "state": "machine_translated",
+      "source_hash": "36950a9a93338709d1c9ff99e3022545770538434d5c1ee4e011ae9b088ef3ed",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1d1e54d70e24": {
+      "text": "%+.2f EV",
+      "state": "machine_translated",
+      "source_hash": "6df8e888e4aa84b5bf04328aeb4179874447387379e80cae1e3d77686e2eff82",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.11c135cbfed3": {
+      "text": "曝光##postadjust",
+      "state": "machine_translated",
+      "source_hash": "306cd2514c7c714fd626a719fa0f7924fdd72f42565d0c41d6991b58ee6d69b4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.42059c4dfbc5": {
+      "text": "按曝光档整体提亮或压暗，包括高光。+1 会让光量翻倍。SDR 超过白色的部分会截到纯白，HDR 仍保留高光层次。",
+      "state": "machine_translated",
+      "source_hash": "8804f5d4fd3426a5a7f1b703fe08f67b381bbd4fa0f0f5e31914e050c927dd30",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7c35b2582325": {
+      "text": "%+.2f",
+      "state": "machine_translated",
+      "source_hash": "560430e9e7d639d82ba63284852459adbe892a4a221e94c8636930d4c7c198e8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f7c1df5d4d2d": {
+      "text": "对比度##postadjust",
+      "state": "machine_translated",
+      "source_hash": "612256480b353133411f20753f305d5587d27568aef613975b63886d9899b8da",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.dcca3032abaa": {
+      "text": "以中灰为中心调整对比度，黑白端点不变。HDR 中高于纸白的高光不受影响。",
+      "state": "machine_translated",
+      "source_hash": "196de7bdf035fec7d4f1d5da8528d04ad47896ce9d2699960a63a199102dfdb0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1d3fe5bd9460": {
+      "text": "伽马##postadjust",
+      "state": "machine_translated",
+      "source_hash": "1da02ae71ec3a57f9124239e4c483f2c261a0919fa3b9d379188e8acdd143d68",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e35b39eb7ceb": {
+      "text": "提亮（+）或压暗（−）中间调，黑白端点不变。",
+      "state": "machine_translated",
+      "source_hash": "bf40b6b2e936494d71128811ba1b3c60d59939148c618e7aef4cc6898b9b3e3e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f9156add43a9": {
+      "text": "暗部##postadjust",
+      "state": "machine_translated",
+      "source_hash": "9bc991b1fa652f423a76cb35c83a735c955151a6598de739d08e27f9d8789301",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fe7fd285b636": {
+      "text": "抬升（+）或压深（−）暗部，纯黑保持不变。",
+      "state": "machine_translated",
+      "source_hash": "a3a343ed91154ac2819c6f0548a5d568e4b6f5f00bdca87bcb7cc23ebc208731",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1127c00879d1": {
+      "text": "亮部##postadjust",
+      "state": "machine_translated",
+      "source_hash": "e852d36b772e6fca225441b04c6ef75e030a1f5c851e6b8887aae3879b9e5396",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f4a9d2e48015": {
+      "text": "提亮（+）或压暗（−）亮部，最亮的白色保持不变。",
+      "state": "machine_translated",
+      "source_hash": "7a6dcbbe849f4aafa8cd5a717a1d04be4a2dfa24a5bc9a25325b8222aea94c1c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7e6024ffb024": {
+      "text": "亮度##postadjust",
+      "state": "machine_translated",
+      "source_hash": "2edb77647e694e6940dda1eacc373ca287241d371678eafd81d8da64d01f5465",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1d27e259f529": {
+      "text": "像电视亮度一样抬高（+）或降低（−）黑位。白色不变；调低时最暗的阴影会变成纯黑。",
+      "state": "machine_translated",
+      "source_hash": "db6c1a3bc88eafdd2d9f155a38bcd7e11ab4be87d56b4a42a12a059803583f3f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.15d774512914": {
+      "text": "色温##postadjust",
+      "state": "machine_translated",
+      "source_hash": "98418be0df20c991d97b362a55610b05d264a5ebb706ebea519fd9cf5dd293fc",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ad325e2e1794": {
+      "text": "调整白平衡，正值偏暖（橙），负值偏冷（蓝）。中间调亮度不变；SDR 最亮的白色会略微变暗，因为不能超过白色上限。",
+      "state": "machine_translated",
+      "source_hash": "4f6fa071e41962cccea8a169b85065e7125ebd5bb96b3067c64980f954166d5b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7d1a0c5827b9": {
+      "text": "饱和度##postadjust",
+      "state": "machine_translated",
+      "source_hash": "4661fa590809f44476f3a138878d72ae676480f63195a969750bd05fecb5a2c2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.54c26dd02619": {
+      "text": "增强（+）或降低（−）色彩饱和度，−1 为黑白。色相不变。",
+      "state": "machine_translated",
+      "source_hash": "6ec333805f88fb72833129ce77496f3a3ce10097d6a6ed29643fd17ce9e64bf0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ade349a36155": {
+      "text": "「LUT 堆栈」里的「启用 LUT」关闭时，此项也会关闭。",
+      "state": "machine_translated",
+      "source_hash": "26e5b9d187b66b99749f918dd43a57e2905952df64b7d43e7306205cc067ac01",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.be6bad515251": {
+      "text": "重置##reset",
+      "state": "machine_translated",
+      "source_hash": "02a58aa5a51a3e67aae3a47128099476cae0c7dd3d5bb3976c9a29bf47e5939c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.97606bd5b104": {
+      "text": "全部重置##postadjust",
+      "state": "machine_translated",
+      "source_hash": "de6de0f0440fdfbf4fe9e47bfe18d516d55ec1d5878e1d62a687dec969214da9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.edf301c565d8": {
+      "text": "在上方 LUT 后叠加即时调色，即使没加载 LUT 也可使用。开启神经渲染时作用于其输出，关闭时作用于 OptiScaler 的超分输出。调到 0 时该项不生效，全为 0 时不增加调色处理。「LUT 堆栈」里的「启用 LUT」同时控制 LUT 和这些参数。\n在 HDR 画面中，对比度、伽马、暗部、亮部和亮度影响游戏纸白以内的画面，不改变更亮的高光。曝光也会影响高光。在 HDR10（PQ）中，调色和 LUT 都处理至纸白，超过纸白的部分按纸白调色。",
+      "state": "machine_translated",
+      "source_hash": "65576d6cc78c0c0bd0b41365d48f0884a197e82f5b43cdf4ad8f87efc5b04091",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.611ff7076576": {
+      "text": "调色##f5lutadjust",
+      "state": "machine_translated",
+      "source_hash": "3aed0894336baf82d606db5d01ec60c8af18187fbb1ab6f26cd9fbf9ac653804",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a1c7080dfaf5": {
+      "text": "帧生成运动",
+      "state": "machine_translated",
+      "source_hash": "36e74c71cc1fe09b9e0bc43e2b57b4f0b8e5401402d67932cab834c2adb69a7f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0307df70cc70": {
+      "text": "  运动",
+      "state": "machine_translated",
+      "source_hash": "55dba7a23822406ca4be1487e177e3b220ea619ef6c04510388cf6aa72ac8f6e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1e69ed0836a4": {
+      "text": "%.0f °C",
+      "state": "machine_translated",
+      "source_hash": "399bab078c6fdd57719675e1153f3c29a4d5c0b32d04f7d1bc58fe42397e09d8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f3ede5399db5": {
+      "text": "%.0f W",
+      "state": "machine_translated",
+      "source_hash": "d8b8bdbd840dd0b88c6ad006eddd663e1538619f630bb3e53b2542ce58195031",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.94cf9ed76f98": {
+      "text": "GPU 功耗：%s",
+      "state": "machine_translated",
+      "source_hash": "40ab0659017a7165621af9b9770bfc2370c423cb9a6ce9e3d5d25512613ac7c5",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.13b23e614c02": {
+      "text": "GPU 占用率：%s",
+      "state": "machine_translated",
+      "source_hash": "0ac1db3380429a0b6dfcebc35ed89e1dbe524a3f943e68edf77c3821c19939dd",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.caf6c3d81f09": {
+      "text": "GPU 温度：",
+      "state": "machine_translated",
+      "source_hash": "a73eae2a9d20f6c1b95096ef3ee58b2a4f32fc7e4844511162bfd03b12800d33",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1d306abec1b8": {
+      "text": "GPU 热点：%.0f °C",
+      "state": "machine_translated",
+      "source_hash": "6f794ea4b3f2e26588029786e13dbf6664edc98d9c43d7ee4e151b72a9537d4b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.65c7a679789f": {
+      "text": "CPU 占用率：%s",
+      "state": "machine_translated",
+      "source_hash": "f446013b0f120c2782d9289465cd0870e1f2733e039a19425f01a54803212bf0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3b23aa61ba14": {
+      "text": "CPU 温度：",
+      "state": "machine_translated",
+      "source_hash": "6efe586c626841bc42a8e7b55baf4778d8a8a854390d6097622c8e4a88298966",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.059b6f4112d5": {
+      "text": "CPU 热点：%.0f °C",
+      "state": "machine_translated",
+      "source_hash": "71017f687033ee58e0aa1d666cb2c740eb5cc44dd7cc93584ee499c8a6eb0ef4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f26c60296fd9": {
+      "text": "各渲染预设各有优缺点。\n覆盖预设可能改善画质。\nDLSS 启动时读取预设，更改后请点「应用」。\n同样适用于 DLSS w/Dx12。",
+      "state": "machine_translated",
+      "source_hash": "56e47fd664f0c20dec15922e1adc25624352f7c44b32c7af43112ce578fe9a09",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d349e04e1f34": {
+      "text": "请求的预设：无（由 DLSS 选择）",
+      "state": "machine_translated",
+      "source_hash": "9cfb2ce8ffa4afee1d5ac414081a1299beb19a08948cdd634bb47cbd2d80f818",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.64c4dd82c260": {
+      "text": "请求的预设：%c",
+      "state": "machine_translated",
+      "source_hash": "1e19c472c00483f53aededbb27631f26ef3d9b4adf956f8cda66a423a888f240",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a4df4836dcdd": {
+      "text": "OptiScaler 或游戏为当前画质档位请求的预设。\nDLSS 不报告实际运行的预设。如果当前版本不支持请求的预设，可能改用其他预设。",
+      "state": "machine_translated",
+      "source_hash": "7b667bf0337c3c126db12e7d59a6db0837b020b08923d27b51ad34984b3d04a5",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.837de2a12819": {
+      "text": "仅在「在画面上绘制界面」开启时有效。若界面太亮，请关闭此项。",
+      "state": "machine_translated",
+      "source_hash": "5a1ff623107d58e708978c631526e8579eb0119d3e163598667ce6a3a565daee",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.19f28b9470cb": {
+      "text": "降低高对比度区域的锐化。",
+      "state": "machine_translated",
+      "source_hash": "90ae390b046776ab3bc912a286a447d1adc6dd8d3cb675f6577e2390b117e1e3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.46e4db569799": {
+      "text": "硬件（简洁及以上）",
+      "state": "machine_translated",
+      "source_hash": "2aed94797aa697b413523cb855ea3275c573b300198bd500e848049427c1139c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5b5bf377ed53": {
+      "text": "GPU 温度、热点和功耗来自驱动，占用率来自 Windows 的引擎计数器。CPU 温度来自 HWiNFO、MSI Afterburner、Core Temp 或 AMD APU 驱动，CPU 占用率来自 Windows 的 CPU 时间。",
+      "state": "machine_translated",
+      "source_hash": "7c8a3d33a13c05b76c283d6553ba837cbbff61e93ad4535f69e8d48a89b8784d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b0a05d548702": {
+      "text": "GPU 温度",
+      "state": "machine_translated",
+      "source_hash": "aa7e9ade9c01c820275f8890a210cac74e7c1a6e98596a5e16feb28b6d89574a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fdae31652bc8": {
+      "text": "GPU 温度（82 °C 橙色，90 °C 红色）",
+      "state": "machine_translated",
+      "source_hash": "d9f9585297795c21767a2545302e2e929838743203e2d125c75645d27075e54f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.54828ab32bc6": {
+      "text": "GPU 热点",
+      "state": "machine_translated",
+      "source_hash": "e51624f7c8edf84eff32237c78f7edc018e71376c2921ea4a4fce5a673843689",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4543a2c70871": {
+      "text": "AMD 结温 / NVIDIA 热点（RTX 50 系列不支持）",
+      "state": "machine_translated",
+      "source_hash": "bec6fa5207c0e976342784acfd23f58047a887beb8b88ed381091b0fb57ec4c4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5d45f6ba1d72": {
+      "text": "GPU 功耗",
+      "state": "machine_translated",
+      "source_hash": "2b767a0c04f6d1002325a9d586db57e2b6449beb197f1ac65975d29da01481c9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.66c67c3baf72": {
+      "text": "显卡整板功耗；与 GPU 温度同时开启时显示在温度后。",
+      "state": "machine_translated",
+      "source_hash": "9efd0b8ca795a4cb433473e5cdf57fac63df0491c632a0830c3094de954d56c4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1c9520e3e144": {
+      "text": "GPU 占用率",
+      "state": "machine_translated",
+      "source_hash": "9453a8c5d429e13f90bc299b636e2bb18cd23eeb213fb1737706b3a4552c7888",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fd3bc9c1d70f": {
+      "text": "负载最高的 GPU 引擎占用率；开启时显示在 GPU 温度或功耗后。",
+      "state": "machine_translated",
+      "source_hash": "c5c861d356313085a777c2c5e415842bc73fc3557c233974162a324fa7bdc9f2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4963ad85b819": {
+      "text": "CPU 温度",
+      "state": "machine_translated",
+      "source_hash": "c262675ca6a262e04b1434e2c5d5b51adb752cd0700e3ac16c0b08055eb25ad1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.79d499452e17": {
+      "text": "没有 CPU 温度来源。请运行 HWiNFO（开启共享内存支持）、MSI Afterburner 或 Core Temp。",
+      "state": "machine_translated",
+      "source_hash": "ef8c92e4b3c5629ad9d5d5a129267022a8b20b5af7c4805d6dbf15cc75b16ef1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c50f3388818d": {
+      "text": "CPU 温度，颜色规则与 GPU 相同。需要运行 HWiNFO（开启共享内存支持）、MSI Afterburner、Core Temp，或使用 AMD APU。",
+      "state": "machine_translated",
+      "source_hash": "ec48faf427951817da4733f6c07ffd820ac20078d8a274e7064b1670b6b7fbd4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.26daea2fe112": {
+      "text": "（无数据源）",
+      "state": "machine_translated",
+      "source_hash": "9255817a608a31ff2b88bd6bf1eb61095d2430907ce26f5ce5b7d6dbaf53e5ff",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f3877ee75496": {
+      "text": "CPU 热点",
+      "state": "machine_translated",
+      "source_hash": "85ed4f366f44618e76e55e5bc2ab77f1c92251399807a6392f8c264986ca9de4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.8ad3fcfd4520": {
+      "text": "最热的 CPU 核心或 CCD",
+      "state": "machine_translated",
+      "source_hash": "b1c306c9e2186e7f9b91a5c6dc8dac0faeb1884e4c088c9bab5dc25191eda90e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e06323f6a7c1": {
+      "text": "未检测到 CPU 热点数据源",
+      "state": "machine_translated",
+      "source_hash": "618ee23da2a53a8db1de0f058858bd32ff5c347284079b44b956df433cf3e31b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.42878ce3fab2": {
+      "text": "CPU 占用率",
+      "state": "machine_translated",
+      "source_hash": "d7d31960da650751820353fc0725ad93303e4443cb5185322082e6aee08769ce",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ff57e899a2e6": {
+      "text": "CPU 总占用率；开启时显示在 CPU 温度后。",
+      "state": "machine_translated",
+      "source_hash": "7eac92d61276dfefc744109cf261c85d9c52f955537ac4d8ae9442b75f8da977",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b47d4a7f8fc0": {
+      "text": "Global\\HWiNFO_SENS_SM2",
+      "state": "machine_translated",
+      "source_hash": "5aa67f1ae881db296c92611ca9dd323b9d9afbbc5a0da87510e2417e33954cb8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7624ece4ae1e": {
+      "text": "HWiNFO_SENS_SM2",
+      "state": "machine_translated",
+      "source_hash": "2e364e90027448d1a6541dd6fe717481af863f1b02f5dd3916ea4b905ab3e514",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ec1c557b0548": {
+      "text": "MAHMSharedMemory",
+      "state": "machine_translated",
+      "source_hash": "e2ded671b07f87a0bf6d2ebb90a51a7a7d154c3b851651e6c5078caaaf4fae63",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0800d22588e0": {
+      "text": "神经渲染和帧生成",
+      "state": "machine_translated",
+      "source_hash": "c014e2c153c91f7a892ed8fc3be4e2d49b083996a2d4e2345c0d109fd0d84be6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9d0c08b6693e": {
+      "text": "帧生成",
+      "state": "machine_translated",
+      "source_hash": "6a473e0fb294e87752f173cd0b33df4f5bda63d6b813675c380ab2460af21ec6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.846807ccfde6": {
+      "text": "（仅运动信息，无深度，用于",
+      "state": "machine_translated",
+      "source_hash": "ba8599e4b15e9f3161ae9f3dacc34cbb12dc884e3b7a1e92c53189f607e1f676",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c71f0a2648b8": {
+      "text": "（仅运动信息，保留游戏深度，用于",
+      "state": "machine_translated",
+      "source_hash": "35885357c8071b7362fe9fa056b60b69e9f3da1ee4115889a1e939440463e38b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c4b692b46473": {
+      "text": "，与游戏超分并行）",
+      "state": "machine_translated",
+      "source_hash": "88e5f7e1e180504088720e23bb3db98ff24e2e5387a76ad5bac0618b48c38a84",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ba0ff4450469": {
+      "text": "Optical F5Low 在成品画面上计算运动信息并供给%s，游戏自带超分继续运行。",
+      "state": "machine_translated",
+      "source_hash": "16253eaa1a8023486e3fb77262fa0fbd40a9845a580703b2530e9da7f1f6c78f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.bc31383a742f": {
+      "text": "Optical F5Low 正在等待游戏自带超分，为%s提供运动信息。请在游戏里启用 DLSS、FSR 或 XeSS。",
+      "state": "machine_translated",
+      "source_hash": "858287cc741b8e40cd19b58359da40b58484a49f3dd11680f0bc6a657651f700",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b5a2189873aa": {
+      "text": "DLSS-NR 成品画面：Optical F5Low 使用的深度",
+      "state": "machine_translated",
+      "source_hash": "706d21a049fa6ee529b6e5905b0691cd4d6bd1768b08962ce69c71730243ef74",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.78cd0fc209d0": {
+      "text": "已获取",
+      "state": "machine_translated",
+      "source_hash": "944f08c4afa1996e6172f3f62c4fe8fd71c78f9efc72cb32f76cda171b7f28c1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.15f29b6499e5": {
+      "text": "未提供",
+      "state": "machine_translated",
+      "source_hash": "df302cf183d706b5ef372938b6c9ca58d3f46209518b48588088b64edcdaf399",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e31888d8ab8a": {
+      "text": "其他目标",
+      "state": "machine_translated",
+      "source_hash": "ceef89e08911dae74671286c4a2c90b070a546b496228a404ec14a6bb56b35f7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d0941e68da8f": {
+      "text": "其他",
+      "state": "machine_translated",
+      "source_hash": "d9298a10d1b0735837dc4bd85dac641b0f3cef27a47e5d53a54f2f3f5b2fcffa",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ff3390557335": {
+      "text": "相同",
+      "state": "machine_translated",
+      "source_hash": "0967115f2813a3541eaef77de9d9d5773f1c0c04314b0bbfe4ff3b3b1c55b5d5",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5584b6b02b01": {
+      "text": "正在对成品画面应用神经渲染（运动来源：Optical F5Low）。",
+      "state": "machine_translated",
+      "source_hash": "459b58826bba4f86b6ebe17f636f7be46733214bb7c6272d18a06467a5ffac89",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.18a615b7fa4e": {
+      "text": "未捕获",
+      "state": "machine_translated",
+      "source_hash": "cf881c4f70045e8a7f8c24a4d45b706fd6d31e1a15ecfdd79c92cf0b087668ec",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a70f9839a04e": {
+      "text": "调用未提供深度",
+      "state": "machine_translated",
+      "source_hash": "ae0b8e0f1846d108f93bcc2ef83ca4d412b4cc74c57e4f1850d31d0f5f1ba3fc",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fc48c68403e7": {
+      "text": "由其他队列捕获",
+      "state": "machine_translated",
+      "source_hash": "a0526dd538e0f276620177d200b134dbcfb868d81c7f7e6c894d631f7378d1f0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4e64f42c0f2d": {
+      "text": "尺寸不同",
+      "state": "machine_translated",
+      "source_hash": "d842e9f1f680ea0e83114462360b7245f56a817764eab74642bc92d820eb92bd",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.79710f42feaa": {
+      "text": "已过期",
+      "state": "machine_translated",
+      "source_hash": "cb0e032934a5672cbccf4ca281edb45d7405de99ec73d1eed61492c08e1d26df",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
     }
   }
 }

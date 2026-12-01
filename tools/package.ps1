@@ -9,8 +9,8 @@ $ErrorActionPreference = 'Stop'
 $repo = [IO.Path]::GetFullPath((Split-Path -Parent $PSScriptRoot))
 $hybridArchiveHash = '3e735f825b85872d20c35c0d75404c1a28b7b6e11ca28ef06243a18225191037'
 $hybridArchiveUrl = 'https://github.com/wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass/releases/download/v0.7.5-nr-fixes/OptiScaler-DLSSNR-v0.7.5-nr-fixes.zip'
-$f5lowArchiveHash = '1463f5d5851f3f82b1b79f6c113a2d9db195cec5b1aa547c85a9f924102839be'
-$f5lowArchiveUrl = 'https://github.com/janblade/f5low-fg/releases/download/v1.1.0.208/f5low-kit-1.1.0.208%2B46af9a0.zip'
+$f5lowArchiveHash = 'd382e42ab71d56b9bb9a23029e7e81e87073e6d8833e399c05c4dd98b3f76d86'
+$f5lowArchiveUrl = 'https://github.com/janblade/f5low-fg/releases/download/v1.1.0.210/f5low-kit-1.1.0.210%2B411fa03.zip'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 function Assert-UpstreamConfig($Config) {
@@ -113,7 +113,7 @@ function Assert-NoForbiddenPayload([string]$Stage, [switch]$AllowForwarderBuildI
         # Only this exact final-stage path and these official kit bytes are allowed.
         # The unchanged build stage must still reject every f5low.dll.
         $plugin = [IO.Path]::GetFullPath((Join-Path $Stage 'OptiScaler/plugins/f5low.dll'))
-        Assert-Hash $plugin '6b09aa568e042e693e7e66b307c088ec86001cb50029abe0f054d2c18db847d1'
+        Assert-Hash $plugin 'a9263d5fe2659f5c540551e071591413c8f0807bb3dc8e33b62b21bfb7384d7e'
         $bad = @($bad | Where-Object { $_.FullName -cne $plugin })
     }
     if ($bad.Count) { throw "Forbidden public payload: $($bad.Name -join ', ')" }
@@ -198,9 +198,9 @@ if ($LASTEXITCODE -ne 0 -or -not $submodules -or @($submodules | Where-Object { 
 # Packaging and project staging logic are immutable audited inputs.
 $upstreamPackager = Join-Path $SourceRoot 'package_release.ps1'
 $hybridFetcher = Join-Path $SourceRoot 'get_hybrid_assets.ps1'
-Assert-Hash $upstreamPackager '08eedbba9154b2f09685c7eddbd40b1c6cb3b24156a4bc58f43419de383600c8'
+Assert-Hash $upstreamPackager 'f9fe902074d273bc9f35089581decefceb841172da219df98a1bdfe46a0684cc'
 Assert-Hash $hybridFetcher '5fcd0c8018c1030e63e664d5df56e9a757bdafda77df688354cd4527e90172b1'
-Assert-Hash (Join-Path $SourceRoot 'OptiScaler/OptiScaler.vcxproj') '482c3bffc4f07eb31ac7e769636931aa9dcf67f8e1fe5abfcec3a0fb29dd3cb7'
+Assert-Hash (Join-Path $SourceRoot 'OptiScaler/OptiScaler.vcxproj') 'd233b971a7ff51e770c3c4e78e506feb5b002401f352fa52bc7745e12018e06a'
 $buildEvidencePath = Join-Path $repo 'reports/build-evidence.json'
 Assert-Leaf $buildEvidencePath
 $buildEvidence = Get-Content -LiteralPath $buildEvidencePath -Raw | ConvertFrom-Json
@@ -236,7 +236,7 @@ Invoke-PinnedPowerShellScript $hybridFetcher @('-Destination', $hybridScratch, '
 $hybridManifestPath = Join-Path $hybridScratch 'asset-manifest.json'
 $hybridManifest = Get-Content -LiteralPath $hybridManifestPath -Raw | ConvertFrom-Json
 if (@($hybridManifest.files).Count -ne 15) { throw 'Expected exactly 15 verified hybrid assets' }
-$f5lowArchivePath = Join-Path $work 'f5low-kit-1.1.0.208.zip'
+$f5lowArchivePath = Join-Path $work 'f5low-kit-1.1.0.208.zip' # CI staging filename only; actual kit is pinned above
 Invoke-WebRequest -Uri $f5lowArchiveUrl -OutFile $f5lowArchivePath
 Assert-Hash $f5lowArchivePath $f5lowArchiveHash
 Assert-SafeArchive $f5lowArchivePath
@@ -246,7 +246,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Pinned F5Low kit verification failed before up
 $packageVersion = "$version-cn-$($cnCommit.Substring(0, 12))"
 $packageArguments = @('-Version', $packageVersion, '-SkipBuild', '-F5LowKit', $f5lowArchivePath, '-F5LowKitSha256', $f5lowArchiveHash, '-HybridAssetsDirectory', $hybridScratch)
 # The unchanged audited packager checks Intel's signature/version and both auto
-# defaults before returning. The kit matches the upstream 0.1.39 main package.
+# defaults before returning. The kit matches the upstream 0.1.40 release.
 # No NVIDIA runtime inclusion or license-acceptance switches are forwarded.
 Invoke-PinnedPowerShellScript $upstreamPackager $packageArguments
 $sourceZip = Join-Path $SourceRoot "release/OptiScaler-DLSSNR-F5-$packageVersion.zip"

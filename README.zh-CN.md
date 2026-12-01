@@ -1,6 +1,6 @@
 # OptiScaler F5 中文版使用说明
 
-> 2026-11-22：跟进上游 `v0.1.39`（`956bb7198e819da857710f7f9ace223790a7ba55`），新增状态页、模型权重、Vulkan 与 F5Low 动态状态汉化，补查动态 LUT。Windows 编译与打包以对应提交 CI 为准，GPU 实机尚未验证。[本轮审计](docs/UPSTREAM-AUDIT-2026-11-22.md)。
+> 2026-12-01：跟进上游 `v0.1.40`（`257f2030e8e35b20790686aca1d8a1f0e2149694`），补齐 F5LUT 调色、硬件监测、光流运动来源及 NR 状态汉化，适配异步 LUT 结果。Windows 编译与打包以对应提交 CI 为准，GPU 实机尚未验证。[本轮审计](docs/UPSTREAM-AUDIT-2026-12-01.md)。
 
 本项目为 **OptiScaler F5 DLSSNR Multipass v0.1.32** 建立初始简体中文审计基线，提交为 `fadc3bf67f6c8548e94914baec3f2e551ba8d8a4`。当前构建使用仓库 `upstream.json` 的完整 SHA；安装包以 `BUILD-INFO.CN.json` 为准。它是社区派生项目，不是上游官方发布。
 
@@ -18,7 +18,7 @@
 
 ## 依赖与安装包差异
 
-本次 0.1.39 包含与上游主包相同的 **F5Low 1.1.0.208 + Intel XeSS-FG 1.3.4.95**。元数据中的 **downloader-only** 仅指沿用的 NVIDIA 运行库获取策略，不表示排除 F5Low；下列其他可选组件仍有分发差异。
+本次 0.1.40 包含与上游主包相同的 **F5Low 1.1.0.210 + Intel XeSS-FG 1.3.4.95**。元数据中的 **downloader-only** 仅指沿用的 NVIDIA 运行库获取策略，不表示排除 F5Low；下列其他可选组件仍有分发差异。
 
 - 包含本次源码编译的 `OptiScaler.dll` 和 `nvngx.dll_dlssnr.dll`，以及上游构建阶段要求的后端依赖和许可证。
 - 包含固定来源、校验哈希的 15 个 hybrid 资源及其许可。资源存在不代表已在相应 GPU 上验证。
