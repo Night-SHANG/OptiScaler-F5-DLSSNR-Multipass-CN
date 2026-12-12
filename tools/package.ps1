@@ -215,6 +215,15 @@ foreach ($dll in @('OptiScaler.dll', 'nvngx.dll_dlssnr.dll')) {
     Assert-Pe64 (Join-Path $builtStage $dll)
     Assert-Hash (Join-Path $builtStage $dll) $proof[0].sha256
 }
+# The pinned v0.1.42 Release event omits this tracked license. Stage only its
+# exact bytes before the existing dependency checks and upstream packager.
+$babaLicense = 'Licenses/BaBaNeuralSharpen_LICENSE.txt'
+$babaSource = Join-Path $SourceRoot $babaLicense
+$babaStaged = Join-Path $builtStage $babaLicense
+Assert-Hash $babaSource 'c1b3276bfb95b2e9395345ce0afd86d407915fff9e35b4357ce0735fc120ffdd'
+if (-not (Test-Path -LiteralPath $babaStaged)) {
+    Copy-Item -LiteralPath $babaSource -Destination $babaStaged
+}
 Assert-StagedDependencies $builtStage
 Assert-NoForbiddenPayload $builtStage -AllowForwarderBuildImports
 foreach ($required in @('README.zh-CN.md', 'UPSTREAM.md', 'Localization/OptiScalerCN.ini',
