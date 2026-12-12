@@ -287,8 +287,10 @@ foreach ($dll in @('OptiScaler.dll', 'nvngx.dll_dlssnr.dll')) {
 $engineNames = @('NVFP4 (RTX 50)', 'INT8 (RTX 30+)', 'FP8 (RTX 30+)')
 $engineChecks = Join-Path $SourceRoot 'tools/engine_package_checks.ps1'
 Assert-Hash $engineChecks '0d13efce435b7ff5b37a99de5771cb44b7b3ef08e7a55fb874594fe3dbed8a24'
-. $engineChecks
-Assert-EngineStage -Stage $stage -SetNames $engineNames
+# Run the pinned helper with its original PowerShell semantics in a new process.
+Invoke-PinnedPowerShellScript (Join-Path $PSScriptRoot 'verify_engine_stage.ps1') @(
+    '-Helper', $engineChecks, '-Stage', $stage, '-Sets', ($engineNames -join '|')
+)
 $engineBinary = Join-Path $SourceRoot 'x64/Release/nr_engine/nr_engine.dll'
 foreach ($name in $engineNames) {
     $relative = "OptiScaler/nr_kernels/$name"

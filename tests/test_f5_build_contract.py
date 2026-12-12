@@ -232,7 +232,7 @@ class BuildContractTests(unittest.TestCase):
 
     def test_packager_uses_fixed_downloader_only_upstream_contract(self):
         text = self.text('tools/package.ps1')
-        for token in ['package_release.ps1', 'tools/engine_package_checks.ps1', 'Assert-EngineStage',
+        for token in ['package_release.ps1', 'tools/engine_package_checks.ps1', 'verify_engine_stage.ps1',
                       "'-SkipBuild'", 'nvngx.dll_dlssnr.dll', 'nvngx_dlssnr.dll',
                       'nr_engine.dll', 'set.txt', 'build-metadata.json', 'SHA256SUMS.txt',
                       'Assert-SafeArchive', 'Assert-StagedDependencies', 'OptiScaler/dlssnr/engine_sets/']:
@@ -295,6 +295,14 @@ class BuildContractTests(unittest.TestCase):
             self.assertIn(token, text)
         self.assertNotIn('Set-StrictMode -Off', text)
         self.assertNotIn('& $upstreamPackager @', text)
+        helper_hash = text.index('Assert-Hash $engineChecks')
+        helper_call = text.index("Invoke-PinnedPowerShellScript (Join-Path $PSScriptRoot 'verify_engine_stage.ps1')")
+        self.assertLess(helper_hash, helper_call)
+        helper = self.text('tools/verify_engine_stage.ps1')
+        self.assertIn("$ErrorActionPreference = 'Stop'", helper)
+        self.assertIn('. $Helper', helper)
+        self.assertIn('Assert-EngineStage -Stage $Stage -SetNames', helper)
+        self.assertNotIn('Set-StrictMode -Off', helper)
 
     def test_package_records_cn_upstream_and_binary_hashes(self):
         text = self.text('tools/package.ps1')
