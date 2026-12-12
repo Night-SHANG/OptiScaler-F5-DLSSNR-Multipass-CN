@@ -94,6 +94,18 @@ def patch_status_raw_values(text):
             'OptiScalerCN::UI::TextUnformatted(Join(barriers).c_str());':
             'ImGui::TextUnformatted(Join(barriers).c_str());',
         })
+    if 'NrModelText(config->DlssNrPreset.value_or_default(), setA, setB,' in text:
+        old = next(key for key in substitutions if 'NrModelText' in key)
+        substitutions.pop(old)
+        import re
+        match = re.search(r'Row\("  Model",\s*NrModelText\(config->DlssNrPreset.value_or_default\(\), setA, setB,.*?: ""\)\);', text, re.S)
+        if match is None:
+            raise RuntimeError('Status model outcome display anchor changed')
+        substitutions[match.group()] = (
+            'RowRaw("  Model", OptiScalerCN::UI::StatusWeightsValue('
+            'NrModelText(config->DlssNrPreset.value_or_default(), "", ""), setA, setB, '
+            'DlssNr::WeightsOutcome::NotInUse(kindA) ? DlssNr::WeightsOutcome::ShortText(kindA) : "", '
+            'DlssNr::WeightsOutcome::NotInUse(kindB) ? DlssNr::WeightsOutcome::ShortText(kindB) : ""));')
     return exact_display_edits(text, substitutions, 'Status runtime')
 
 

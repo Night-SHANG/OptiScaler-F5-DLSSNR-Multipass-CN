@@ -1,10 +1,135 @@
 # Localization scan report
 
 - Channel: **master**
-- Upstream commit: `257f2030e8e35b20790686aca1d8a1f0e2149694`
-- Active UI strings: **3385**
-- Added: **0**
-- Removed: **0**
+- Upstream commit: `6a873cca03d57f9887f6ecee9111d338a9d950b6`
+- Active UI strings: **3715**
+- Added: **349**
+- Removed: **19**
 - Source changed / translation stale: **0**
 - Missing zh-CN: **0**
 - Effective zh-CN coverage: **100.00%**
+
+## Added
+
+- `ui.auto.824c696d019f` — 'off with Finished Picture (it keeps its own white point)'
+- `ui.auto.e0fccf64a528` — 'The vendor-neutral DLL does not use weights sets.'
+- `ui.auto.f130c7e27f23` — "These sets need the forwarder from this release (nvngx.dll_dlssnr.dll); both models run the DLL's own weights."
+- `ui.auto.855c81ae213b` — "Not in use: this set needs the forwarder from this release (nvngx.dll_dlssnr.dll). The DLL's own weights run."
+- `ui.auto.ec6fd104d1de` — 'set.txt'
+- `ui.auto.aa2110da385d` — 'NVIDIA '
+- `ui.auto.51d0eb0e18d4` — 'NVIDIA GeForce '
+- `ui.auto.077fe9c54ed5` — 'Base'
+- `ui.auto.782df7780c6a` — 'Parts##card'
+- `ui.auto.3695b533b69f` — 'This set has no list of parts.'
+- `ui.auto.1edf13149e07` — 'What each part of the network runs.'
+- `ui.auto.abfbfd431af9` — 'What each part of the network runs. Registers are the only setting here.'
+- `ui.auto.c2c5055006bb` — 'Registers: fast memory each thread may use. Used and Spills are what the compiler really did; Blocks is how many fit one core of this GPU at once.'
+- `ui.auto.6ecdb9f2d4cf` — 'How to use, and is it safe?'
+- `ui.auto.2ffacecd0d40` — '1. Turn Neural Rendering off.'
+- `ui.auto.91090eb10629` — '2. Type a number in a row and press Enter (64 to 255). It is saved as "My Base"; Base never changes.'
+- `ui.auto.03003f0ff03f` — '2. Pick a Registers preset, or type a number in a row and press Enter (64 to 255). It is saved as "My <set>"; the shipped set never changes.'
+- `ui.auto.4d88e08f0707` — '3. Turn Neural Rendering on and wait for "Edited kernels are running". Used, Spills and Blocks then show the new result.'
+- `ui.auto.5b63beefcdd3` — '4. Compare the GPU time in the same scene. Lower fits more blocks at once but can add spills, which are slow. Higher is the reverse. Reset puts a part back.'
+- `ui.auto.b0d2c84e0cf8` — 'No danger to the GPU: clocks, voltage, power limits and fans are not touched. No file is changed; the model DLL is patched in memory, so do not use this in online games with anti-cheat. A bad value normally only runs slower, and a part rebuilt from close (not exact) source can change the picture a little. "Kept the old value" means that row could not be used (it did not compile or fit) and the previous kernels still run.'
+- `ui.auto.51255bf9bc0e` — 'Worst case is a game crash or driver reset, so save your game first. If that happens right after edited kernels start twice in a row, the next start runs Base. If it happens later, choose Base yourself.'
+- `ui.auto.a6b946ab48b6` — "This GPU's own"
+- `ui.auto.5c887e2756a2` — 'As '
+- `ui.auto.5f74dc0ddee9` — 'Registers'
+- `ui.auto.8d39be8eca14` — 'As RTX 30 / RTX 20 / RTX 50: every kernel of every editable part gets the register limit the same kernel has on that GPU generation, so a part that is mixed there stays mixed. The code is still this GPU\'s own. Writes "My <set>". Typing a number in a row changes that part only.'
+- `ui.auto.88be9d62d71b` — 'Part'
+- `ui.auto.041a5dec481d` — 'Format'
+- `ui.auto.02c0e4a1da64` — 'Used'
+- `ui.auto.ec6a237d2aeb` — 'Spills'
+- `ui.auto.54c45c033f5e` — 'Blocks'
+- `ui.auto.f614b4a88ac1` — 'Rebuilt from close source: the picture can differ slightly from the shipped set.'
+- `ui.auto.88f4a99451ee` — ' (locked)'
+- `ui.auto.c7e853338c25` — "No source for this part's kernels in this set: it cannot be edited."
+- `ui.auto.d639a2b59d97` — '(stored: %s, not applied)'
+- `ui.auto.fbf63c6adba5` — 'own'
+- `ui.auto.b3bde3fa18d9` — 'own, mixed'
+- `ui.auto.e3357bf80695` — 'Turn off Neural Rendering to change the kernel set.'
+- `ui.auto.042c862e4467` — 'Try again'
+- `ui.auto.6d1e86892fad` — 'Edited kernels are running.'
+- `ui.auto.40ae2544b6dc` — 'Kernel set##card'
+- `ui.auto.6b99c48e1f22` — "Base (the DLL's own)"
+- `ui.auto.03dc08a74594` — ' (folder not found)'
+- `ui.auto.250066631306` — 'Kernel set'
+- `ui.auto.ab6a71d821cd` — "Which kernels and weights Neural Rendering runs. Base: the DLL's own. A kernel set is a folder in OptiScaler\\nr_kernels, run in memory on the model DLL (nvngx_dlssnr.dll); the file on disk is never changed. It can only be changed while Neural Rendering is off and is used when it is turned on (a short hitch); every pass uses the same set. The model DLL is patched in memory, so do not use a kernel set in online games with anti-cheat. The NVFP4, INT8 and FP8 sets run wilsjo2's engine: they need the nvfp4 folder from wilsjo2's OptiScaler NR v0.10.3.2 in the OptiScaler folder. No file is opened until you choose one."
+- `ui.auto.7644afe3c22a` — "Preset A runs this set; Preset B and Default run the DLL's own kernels."
+- `ui.auto.0b95b0b33499` — "The set's own"
+- `ui.auto.6194d6d51c51` — ' (not offered by this set)'
+- `ui.auto.813dbd186c4f` — "This set offers its own weights; a name it does not list runs the set's default weights, the first entry of the list."
+- `ui.auto.e11561b10f0d` — 'A weights set is a folder in OptiScaler\\nr_weights. Every pass on that preset uses it: Preset A is the main model, Preset B and Default the small model. Stock: the weights of the DLL or the kernel set. A set needs a file made for this DLL (the 8-digit number in the file name); without one the stock weights run. V7 and V8 can use that file too, or one of their own. Can be changed while Neural Rendering is on (a short hitch).'
+- `ui.auto.5da0f0a1cb0b` — 'no file for this kernel set'
+- `ui.auto.906e3317d1b4` — ' weights set not used with '
+- `ui.auto.7776671ac7e0` — 'Model A'
+- `ui.auto.2d63f458f091` — 'Model B'
+- `ui.auto.e27353afb9fa` — '): its own weights run'
+- `ui.auto.c9355d4f35d4` — 'Test feature: a game that builds its own Neural Rendering at that same instant is not guarded.'
+- `ui.auto.3537c5996f11` — 'Finished Picture is not available on dxvk.'
+- `ui.auto.c04ffe7660e1` — 'Finished Picture needs a native DirectX 12, DirectX 11 or Vulkan game.'
+- `ui.auto.b65313f9e354` — "Restarts NR on camera cuts the game doesn't report, so the old scene doesn't fade through. On a Vulkan game with NR at its DLSS call the detector runs only while this is on (not checked in a game yet)."
+- `ui.auto.6296af91d740` — "Restarts NR on camera cuts the game doesn't report, so the old scene doesn't fade through. Off: cuts are only counted below, to show whether this game needs it. D3D12 and D3D11 games, and Vulkan games with Finished Picture."
+- `ui.auto.797f26f94629` — 'Scene cuts: not looked for on Vulkan until the box is ticked'
+- `ui.auto.250ef1b6c03a` — 'Optical F5Low motion for Neural Rendering needs a native DirectX 12 or Vulkan game.'
+- `ui.auto.46348c286a05` — "Optical F5Low motion for Neural Rendering does not run through the Vulkan frame generation bridge yet: Neural Rendering follows the game's motion there."
+- `ui.auto.ae7d698b85e9` — 'Optical F5Low motion here is for a Vulkan game that runs its own DLSS (on in the game). Without it, use the Mode card above.'
+- `ui.auto.738e4b58579a` — "Where NR runs.\nAfter Super Resolution (default): on the upscaled picture.\nBefore Super Resolution: on the smaller picture; cheaper.\nFinished Picture: after the game's effects; may help green noise, but also changes HUD and menus (DirectX 12, DirectX 11 without OptiScaler's frame generation, and native Vulkan; not on dxvk). On DirectX 12, with native Streamline 2 frame generation and a registered application-picture handoff, NR runs before interpolation; otherwise it pauses. With Optical F5Low's upscaler pass and XeFG or F5Low frame generation, NR runs on the pass's output instead, before frame generation. On Vulkan it needs frame generation off, and does not run through dxvk, the Vulkan frame generation bridge, or a screen in HLG, Display P3 or A2R10G10B10.\nWith Ray Reconstruction, NR always runs after."
+- `ui.auto.6050cf5634b0` — 'Reuse bottleneck##engine'
+- `ui.auto.e65eac8ef142` — "Reuses the model's slowest-changing stage every other frame. It does not apply to the INT8 and FP8 sets: their Preset A passes run in full every frame. Passes on the DLL's own kernels follow it. On by default."
+- `ui.auto.3cccfcde8274` — 'Not available: every pass runs on the %s engine, which computes the whole model every frame.'
+- `ui.auto.5276558e8821` — ' engine (Preset A)'
+- `ui.auto.f5542b1103d0` — 'Bottleneck reuse (%s): %s, %u reused, %u computed'
+- `ui.auto.ee4692425486` — 'every other frame'
+- `ui.auto.7580b19c70c9` — 'Bottleneck reuse (%s): not available, every frame runs in full'
+- `ui.auto.72558d915b89` — 'Smooth curve##edgecompression'
+- `ui.auto.9add2cf32fd7` — 'The squeeze starts gently at the border of the sharp middle, so there is no visible box or step in fog, haze or smooth skies. It squeezes the outer edges harder, so the layouts use a smaller sharp middle with it (Balanced: 50 instead of 80).'
+- `ui.auto.9c76818de1f7` — 'Smaller middle for the smooth curve##edgecompression'
+- `ui.auto.f3f68ae8beed` — 'On: picking a layout uses its smaller sharp middle for the smooth curve. Off: the layouts keep their usual middle.'
+- `ui.auto.ab1fdec46c14` — 'Area packing##edgecompression'
+- `ui.auto.5b88c4527def` — 'Each pixel of the squeezed picture averages all of the frame it covers instead of a few samples. Less shimmer on fine detail near the edges, a little more GPU time there.'
+- `ui.auto.d2c66570e82b` — 'EWA Robidoux'
+- `ui.auto.78e9894a2c60` — 'Mitchell-Netravali'
+- `ui.auto.5ea3dba8d9d1` — 'Faces only (skin mask)##inputstyle'
+- `ui.auto.2b4bdd2ae467` — 'Apply the input styles only on skin, by the same mask as the skin controls (Colour: skin and environment, mask source). By colour, warm materials can match too and coloured light can hide skin; the model\'s mask (Direct3D 12, needs "Read skin from the model" on the Passes & Colour page) follows faces, arms and hands. The model\'s mask here is the one made one frame earlier (it is made whenever Faces only is on, with or without the skin controls); with Compress screen edges on, the styles use the colour test.'
+- `ui.auto.94365a52e5aa` — '%s%s.'
+- `ui.auto.46ae96d51d54` — '%sRestart the game: "Read skin from the model" is on now but was off at start.'
+- `ui.auto.a979345b0916` — 'Not used on this pass while Tone and structure per region is on'
+- `ui.auto.9061e5da04f9` — 'Skin mask'
+- `ui.auto.fd51e9a171ef` — 'Read skin from the model'
+- `ui.auto.783a3bf4ec11` — "Reads skin from inside NVIDIA's Neural Rendering model instead of guessing from colour. The model's skin mask, Tone and structure per region and Skin softening all need it.\nDirect3D 12 only. Needs a restart: press Save Settings and restart the game. While on it runs every frame, even with Mask source on Colour test and the skin features off."
+- `ui.auto.667adfafdf9b` — 'Direct3D 12 only: not available on this API'
+- `ui.auto.e4f8d1dac70c` — 'The model reader stopped after a fault (see the log); restart the game to try again.'
+- `ui.auto.dbb36878d111` — 'Press Save Settings and restart the game to turn this on.'
+- `ui.auto.0899b3100832` — 'Press Save Settings and restart the game to turn this off.'
+- `ui.auto.721a19c38bf1` — 'Colour test'
+- `ui.auto.351be5d5b94c` — "Model's skin mask"
+- `ui.auto.d486a2021add` — 'Mask source'
+- `ui.auto.e9de242853c5` — 'Where the skin / non-skin split comes from, for these controls and the input styles\' Faces only. Colour test: a guess from the colour (warm floors and walls match, dark skin can miss). Model\'s skin mask: read from inside NVIDIA\'s Neural Rendering model, follows faces, arms and hands. It is Direct3D 12 only and needs "Read skin from the model" above, on at game start; without it the colour test is used, said below. Auto: the model\'s mask when it is running, else the colour test.'
+- `ui.auto.f327365ebf2e` — 'Model mask unavailable: the %s engine set runs Preset A (colour test is used)'
+- `ui.auto.4ed048050e47` — 'Model mask unavailable: %s'
+- `ui.auto.93475c9773c5` — 'Direct3D 12 only'
+- `ui.auto.5287fe191cae` — 'Mask in use: colour (model mask: Direct3D 12 only)'
+- `ui.auto.755c59e46d11` — 'Mask in use: %s'
+
+## Removed
+
+- `ui.auto.f2421b3cf48f`
+- `ui.auto.1dffe2794bba`
+- `ui.auto.4a1893c65acc`
+- `ui.auto.6a45637d0db4`
+- `ui.auto.b06cd57c4717`
+- `ui.auto.2dbd51db2e3a`
+- `ui.auto.657eacb22194`
+- `ui.auto.abfc926ee6b2`
+- `ui.auto.e7852702b35a`
+- `ui.auto.9d8fc6c0b56d`
+- `ui.auto.b06ec3ce4db0`
+- `ui.auto.d8109e7e5a13`
+- `ui.auto.9abb5c176510`
+- `ui.auto.70b4aa1752ad`
+- `ui.auto.9f4016fab9bc`
+- `ui.auto.cca18b3216e8`
+- `ui.auto.889fc4546bae`
+- `ui.auto.45e772994e57`
+- `ui.auto.5b5bf377ed53`

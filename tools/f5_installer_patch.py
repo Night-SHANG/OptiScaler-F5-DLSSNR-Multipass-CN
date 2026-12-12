@@ -23,8 +23,8 @@ SCRIPT_NAMES = ('setup_windows.bat', 'setup_linux.sh', 'Streamlined_fetcher_wind
 # Historical reviewed input/output pairs are independent of the advancing pin
 # and catalog metadata. A catalog edit cannot silently authorize new shell code.
 SCRIPT_FINGERPRINTS = {
-    'setup_windows.bat': ('c4575c6e45b28c77bbd25cd0002cc6811b8bd6b20d9d1e6d9e03fc37530598da',
-                          '5e7c74ad829729752548c1e939a05047358aedaf3562b199973793918732d3cd'),
+    'setup_windows.bat': ('6d320074e4652d52c10ce1446faffe1b1cd94b3e1c81249abaeafddbd528ac4f',
+                          '2bfd450468b891e7708aca51251d8dcc9e9bbb1148c504dc0729485085160f86'),
     'setup_linux.sh': ('0571b0ae077d985616acf9f4101e8338fc225b1b22aa7b339100c7ea3f3022be',
                        '398fad45097e9feb10ccb7b908e77bc161da71294249682964c419f38a7c0086'),
     'Streamlined_fetcher_windows.bat': ('95169e64cd4707c0de00abf56fde2e6580516d5f8316ea4ed436048274116531',

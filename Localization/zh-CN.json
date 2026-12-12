@@ -22181,6 +22181,2100 @@
       "state": "machine_translated",
       "source_hash": "cb0e032934a5672cbccf4ca281edb45d7405de99ec73d1eed61492c08e1d26df",
       "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ccf6758ac014": {
+      "text": "调试视图",
+      "state": "machine_translated",
+      "source_hash": "d7f53509d68344b381c8067dade4c1824e5387b8a9ec2cbaf0650573fc28fe7e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.824c696d019f": {
+      "text": "不适用于「最终画面」（保留其自身白点）",
+      "state": "machine_translated",
+      "source_hash": "540a1eecc43eef8d65add72dc64aa9431e603efca4ba94051b80b132d5e66fd4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e0fccf64a528": {
+      "text": "通用厂商版 DLL 不使用权重组。",
+      "state": "machine_translated",
+      "source_hash": "4f7303b4b3973308a7ceab630037ee4ba5e1d49c1174cf84ff09e1b100c22a19",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f130c7e27f23": {
+      "text": "这些权重组需要本版转发器（nvngx.dll_dlssnr.dll）；两个模型当前均使用 DLL 内置权重。",
+      "state": "machine_translated",
+      "source_hash": "30d0ec8817f372702a69f6e9c183c096803fac4c9bdaa2224ff733be7b02f73b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.855c81ae213b": {
+      "text": "未使用：此组需要本版转发器（nvngx.dll_dlssnr.dll）。当前使用 DLL 内置权重。",
+      "state": "machine_translated",
+      "source_hash": "63ab80cb19415ad9f8e0a8fe5abebe6434e7669233d220aaf37c3c641dc7df36",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ec6fd104d1de": {
+      "text": "set.txt",
+      "state": "machine_translated",
+      "source_hash": "f61aacbd457ad8d3e28160b0134aea22a16bc8f75a1ecdcedcb27777ce64f996",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.aa2110da385d": {
+      "text": "NVIDIA ",
+      "state": "machine_translated",
+      "source_hash": "63e9862d6e4cf2cc542b05c14af10f8f5c1d6f9aabbaf3ecb508f6355dc31946",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.51d0eb0e18d4": {
+      "text": "NVIDIA GeForce ",
+      "state": "machine_translated",
+      "source_hash": "437b00e6699cd6a5d7cd7bcae3b2d8555825c811dc037d5be9fef199b2419cbd",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.077fe9c54ed5": {
+      "text": "Base",
+      "state": "machine_translated",
+      "source_hash": "7b47361aad19bb483aeab081a7df0a55f7cb0fdb3327efe6dd016e6353a17880",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.782df7780c6a": {
+      "text": "部件##card",
+      "state": "machine_translated",
+      "source_hash": "87d013a4a9f8e93a78db61ebf60fb9ad908bd42f9c52a778a3a49de18c9850d6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3695b533b69f": {
+      "text": "此组未列出部件。",
+      "state": "machine_translated",
+      "source_hash": "980635e127e7abdfc07d5c574b0bde13342a039cea615fed971f23c0685c7782",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1edf13149e07": {
+      "text": "查看网络各部件的运行情况。",
+      "state": "machine_translated",
+      "source_hash": "80b26568b9c27e06cf132f39407da61d81bab68f3f7e6974f321f28d8f31824a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.abfbfd431af9": {
+      "text": "查看网络各部件的运行情况。这里只能调整寄存器。",
+      "state": "machine_translated",
+      "source_hash": "4e46c12eddb43bcca2c9fde5cafb59cf100288f5340df1f4741ec89e42713524",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c2c5055006bb": {
+      "text": "寄存器是每个线程可用的高速存储。「使用量」和「溢出」显示实际编译结果；「线程块」显示此 GPU 每个核心可同时容纳的数量。",
+      "state": "machine_translated",
+      "source_hash": "4c518e0ca6fc5ec972403b6899fb6724b22d6bc3e664c99e0fe55bdc91749752",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6ecdb9f2d4cf": {
+      "text": "怎么用？安全吗？",
+      "state": "machine_translated",
+      "source_hash": "0cbfce42814e9734621bc32ec8b391d6e75dd9cd9e8aec4c876f75ed5b3fd189",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2ffacecd0d40": {
+      "text": "1. 关闭神经渲染。",
+      "state": "machine_translated",
+      "source_hash": "34df4bfb6d6d83c6354ffcb22f890a2018f2d0aa5d41a48b36d449aa2bd8cb29",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.91090eb10629": {
+      "text": "2. 在一行输入 64 到 255 并按回车。结果另存为“My Base”，不修改基础组。",
+      "state": "machine_translated",
+      "source_hash": "11e846762cf661f2e878a18c74bd4480033a13252f7537d5af5fac922f024195",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.03003f0ff03f": {
+      "text": "2. 选择寄存器预设，或在一行输入 64 到 255 并按回车。结果另存为“My <set>”，不修改原组。",
+      "state": "machine_translated",
+      "source_hash": "672810c8b96e93dae964f84215f6cebecf915fa9c66a78025ae12d275cee63b0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4d88e08f0707": {
+      "text": "3. 开启神经渲染，等待显示「正在运行编辑后的内核」。此时「使用量」「溢出」和「线程块」将显示新结果。",
+      "state": "machine_translated",
+      "source_hash": "44e23679f9ff4a5ba0ac7fb0112ba9d89088e6cd5c9834db779dfb985c50a699",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5b63beefcdd3": {
+      "text": "4. 在同一场景比较 GPU 耗时。较低值可容纳更多线程块，但可能因寄存器溢出变慢；较高值相反。重置可恢复该部件。",
+      "state": "machine_translated",
+      "source_hash": "722a1536b8fe381e44eba1112c2b01a5e5fd5011098a2de15de4711b4c80a52b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b0d2c84e0cf8": {
+      "text": "不会更改 GPU 时钟、电压、功率限制或风扇，也不会修改磁盘文件。此功能会在内存中修改模型 DLL，请勿在带反作弊的网游中使用。不合适的数值通常只会使运行变慢，从相近而非相同源码重建的部件也可能略微改变画面。显示「保留旧值」表示该行未能编译或超出容量，仍运行原内核。",
+      "state": "machine_translated",
+      "source_hash": "c46d86b9f13c834acb8699668ba78086de0ec94d9864a5d82dd71bd0d0c68118",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.51255bf9bc0e": {
+      "text": "最坏情况是游戏崩溃或驱动重置，请先存档。如果编辑后的内核刚启动就连续两次出错，下次将使用基础组；如果稍后才出错，请手动选择基础组。",
+      "state": "machine_translated",
+      "source_hash": "5be6f5cc6899c58a67b86e38dab7f05724ad68de9502d0adfb70e3e6851ef5cb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a6b946ab48b6": {
+      "text": "此 GPU 的原始设置",
+      "state": "machine_translated",
+      "source_hash": "ce82b042a14988c9f49ea014419c904c3d4944f746f3ea2cd73553600259e6c3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5c887e2756a2": {
+      "text": "使用 ",
+      "state": "machine_translated",
+      "source_hash": "fda3f24f1094744ba2a7826dcfaecfd3b9b78657c8da562450a469d76ec4fb6b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5f74dc0ddee9": {
+      "text": "寄存器",
+      "state": "machine_translated",
+      "source_hash": "048713a5001fc80fa6dcd0871998cd44763e05a48d9065c83d2cbdfae3f27bd6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.8d39be8eca14": {
+      "text": "使用 RTX 30 / RTX 20 / RTX 50：让各可编辑部件的每个内核采用相应 GPU 世代同一内核的寄存器上限，保留该世代的混合设置。仍运行本 GPU 的代码，并保存为“My <set>”。在行内输入数值只更改相应部件。",
+      "state": "machine_translated",
+      "source_hash": "7221fd0fe20c9b248cd19b44a6150cba70f44796bd37174cdb42d3abfc0f3690",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.88be9d62d71b": {
+      "text": "部件",
+      "state": "machine_translated",
+      "source_hash": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.041a5dec481d": {
+      "text": "格式",
+      "state": "machine_translated",
+      "source_hash": "2f343666aaa88c44430b12e6ab8a29591a069de76541125e83ff1b5acc367bf2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.02c0e4a1da64": {
+      "text": "使用量",
+      "state": "machine_translated",
+      "source_hash": "ae7d8dfac9ff5e0fc9aee0d70b174a16d556f7759ed94b7a9f7b88c3dd3230a9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ec6a237d2aeb": {
+      "text": "溢出",
+      "state": "machine_translated",
+      "source_hash": "b1b5cc93177b1dd2f4c70ad6298b82588d8fd6428b6b7cf28463f4200bb88cee",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.54c45c033f5e": {
+      "text": "线程块",
+      "state": "machine_translated",
+      "source_hash": "1cd5a6687bb76e3926f8c89a9fb290cd17d893ca944899952322d3fb5c9896d3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f614b4a88ac1": {
+      "text": "从相近源码重建：画面可能与随附版本略有不同。",
+      "state": "machine_translated",
+      "source_hash": "50d5b08890a15309c5ff5b6eadfb61b603cc0fbe56c04e1a529d5319b39adfbe",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.88f4a99451ee": {
+      "text": " （已锁定）",
+      "state": "machine_translated",
+      "source_hash": "d990ae36083de25d936a4736951dd4e23df75d26a83ad5a9c300070678c0fc23",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c7e853338c25": {
+      "text": "此组不包含该部件内核的源码，无法编辑。",
+      "state": "machine_translated",
+      "source_hash": "041db4308a8b7b447383c7fb8369ff5c78e63d90d64b4e8dd33fdca5da5a84a1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d639a2b59d97": {
+      "text": "（已保存：%s，未应用）",
+      "state": "machine_translated",
+      "source_hash": "ba7898a6201a3119d001147054277bfdbfff0b6fe2d38e80778463c254fe91a4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fbf63c6adba5": {
+      "text": "原始",
+      "state": "machine_translated",
+      "source_hash": "5b3975651c3cab92d044c096dc30a1c2d9525497457472de48c51ecb363d1f4a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b3bde3fa18d9": {
+      "text": "原始（混合）",
+      "state": "machine_translated",
+      "source_hash": "fc83711d2af05f9d27fe899c7658ea9efdaabb0c2f66f48dbba37ff362104b8e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e3357bf80695": {
+      "text": "请先关闭神经渲染，再切换内核组。",
+      "state": "machine_translated",
+      "source_hash": "28265b997ad703767d35aa0b18b38dacbe53b4cbc52c7515626ce61e9aaf2b58",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.042c862e4467": {
+      "text": "重试",
+      "state": "machine_translated",
+      "source_hash": "d8b8392e2c542950ca64867168e4ef87d4ad606882d5898f826b51c6d553988f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6d1e86892fad": {
+      "text": "正在运行编辑后的内核。",
+      "state": "machine_translated",
+      "source_hash": "944cb57017e8c7ada8b8800468e31de0debf47e3eacff8aa68680ffaf8980d71",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.40ae2544b6dc": {
+      "text": "内核组##card",
+      "state": "machine_translated",
+      "source_hash": "3e925e79c6fa263656de4f1b08f14f48ad1b7b67dc889e38d1d7b109a6865be4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6b99c48e1f22": {
+      "text": "基础（DLL 内置）",
+      "state": "machine_translated",
+      "source_hash": "eb6272ccd30731396c2c15a7841d4469d232c30adc047f0ff29c348271806d11",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.03dc08a74594": {
+      "text": " （找不到文件夹）",
+      "state": "machine_translated",
+      "source_hash": "241ac7f869fbb8e775a61437f9a647c0fe39638ca0b364de11590d577efec586",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.250066631306": {
+      "text": "内核组",
+      "state": "machine_translated",
+      "source_hash": "38f1eaf60b67c2df223e2c2d0ed3e5281017fef66cfc6df1a62e037eb5e258ac",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ab6a71d821cd": {
+      "text": "选择神经渲染使用的内核和权重。「基础」使用 DLL 内置版本。内核组是 OptiScaler\nr_kernels 下的文件夹，在模型 DLL（nvngx_dlssnr.dll）的内存中运行，不修改磁盘文件。只能在神经渲染关闭时切换，开启后生效并可能短暂卡顿。每个 Pass 使用同一组。由于会在内存中修改 DLL，请勿在有反作弊的网游中使用。NVFP4、INT8 和 FP8 组使用 wilsjo2 的引擎，需把 wilsjo2 OptiScaler NR v0.10.3.2 的 nvfp4 文件夹放进 OptiScaler 文件夹。选中后才会打开文件。",
+      "state": "machine_translated",
+      "source_hash": "9f7aad0ee9929f26a66bfba2b635789f4f198efd09334285d2d836bfa8a28d7f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7644afe3c22a": {
+      "text": "预设 A 运行此组；预设 B 和默认使用 DLL 内置内核。",
+      "state": "machine_translated",
+      "source_hash": "442afc65b085467a3af3c92712f40b6a10f0f2a725827ad68441d9ccab48c8a2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0b95b0b33499": {
+      "text": "此组自带",
+      "state": "machine_translated",
+      "source_hash": "c34a95d41a837039dd8c798e3357e5425b3fe9cc2de867a4d253707901d96212",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6194d6d51c51": {
+      "text": " （此组不提供）",
+      "state": "machine_translated",
+      "source_hash": "d8fb0642a47305e4a44eca77385890320a30fea63df3181abe5a6dc45c74ba1c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.813dbd186c4f": {
+      "text": "此组提供独立权重；选项不在列表中时，使用列表第一项的默认权重。",
+      "state": "machine_translated",
+      "source_hash": "532575870c1e8f268721f810756fcb34c0a92f078408c1434aed26b2839a0e7c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e11561b10f0d": {
+      "text": "权重组是 OptiScaler\nr_weights 下的文件夹。同一预设的每个 Pass 都使用它：预设 A 是主模型，预设 B 和默认是小模型。「原版」使用 DLL 或内核组的权重。权重文件必须匹配当前 DLL（见文件名中的 8 位编号），否则使用原版权重。V7 和 V8 可使用该文件或各自的专用文件。启用神经渲染时也可切换，但可能短暂卡顿。",
+      "state": "machine_translated",
+      "source_hash": "c1c70d26060c51af5aab61558dbdf7a794cf417f65d75fe2c337c8dcdb14d4b3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5da0f0a1cb0b": {
+      "text": "没有匹配此内核组的文件",
+      "state": "machine_translated",
+      "source_hash": "44d413bc5bbf75eff768c3abe31bc2726d4103da6f02f73fce5806bfbb3d0fc8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.906e3317d1b4": {
+      "text": " 权重组不适用于 ",
+      "state": "machine_translated",
+      "source_hash": "a9f07e1f601e3d00a371e68ba78fbb5436e18067ca59b825bd9d7c43fd878dc3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7776671ac7e0": {
+      "text": "模型 A",
+      "state": "machine_translated",
+      "source_hash": "d3f4ae42faffcb3cb2bdb3f5c577c837018b574982cac0dfce0b3def007f3eaa",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2d63f458f091": {
+      "text": "模型 B",
+      "state": "machine_translated",
+      "source_hash": "75653e0977b82cf489b02c4937373ef3b364cf46b5cf7f63be52ddd5978e8823",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e27353afb9fa": {
+      "text": "）：使用其自带权重",
+      "state": "machine_translated",
+      "source_hash": "c9f4dda319c3f44d25e4990e90b22470540f30c504414f8dc03c0cfd1d38d730",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c9355d4f35d4": {
+      "text": "测试功能：无法保护在同一瞬间创建自身神经渲染的游戏。",
+      "state": "machine_translated",
+      "source_hash": "b2eaa1d913913ea8d02837c38ce0d48107f5249b9c847508c5eae2d777ca1d8c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3537c5996f11": {
+      "text": "DXVK 不支持「最终画面」。",
+      "state": "machine_translated",
+      "source_hash": "05ad69362b66a1b6dd4424b7d8ebe1184435e5538bb18db51c63d7fed05a2570",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c04ffe7660e1": {
+      "text": "「最终画面」需要原生 DirectX 12、DirectX 11 或 Vulkan 游戏。",
+      "state": "machine_translated",
+      "source_hash": "fd714025930f5bdffb87c200350939de6c77dc4b6a6a099315792a7ce9b253c6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b65313f9e354": {
+      "text": "在游戏未报告的镜头切换处重启 NR，避免旧画面淡入。Vulkan 游戏若在其 DLSS 调用处运行 NR，只有开启此选项才会检测（尚未在游戏里验证）。",
+      "state": "machine_translated",
+      "source_hash": "e1acd168587c5ffbd12e4437f2b88a14afa97c6891a477ca6bed65e9d645edd9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6296af91d740": {
+      "text": "在游戏未报告的镜头切换处重启 NR，避免旧画面淡入。关闭时仅统计切换次数供判断是否需要开启。适用于 D3D12、D3D11，以及使用「最终画面」的 Vulkan 游戏。",
+      "state": "machine_translated",
+      "source_hash": "f4cfd7fa5caccc83a605fdff8b7431c508232bcab0b7bb47d559be7c60a4ff01",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.797f26f94629": {
+      "text": "镜头切换：Vulkan 下勾选此项后才检测",
+      "state": "machine_translated",
+      "source_hash": "b569f46314ba1b89462a2c0b819f5d933bbd603ed27ea42f74818a6a5518a5eb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.250ef1b6c03a": {
+      "text": "神经渲染的 Optical F5Low 运动需要原生 DirectX 12 或 Vulkan 游戏。",
+      "state": "machine_translated",
+      "source_hash": "dec111762078a35830ea4c3efa19d7e70b800b281eb64b22fb4e37661763f428",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.46348c286a05": {
+      "text": "Vulkan 帧生成桥接尚不支持神经渲染使用 Optical F5Low 运动，此时使用游戏运动。",
+      "state": "machine_translated",
+      "source_hash": "28a41ed6ad90203c9e8f3d965d7986332360cb20f216f5252a05825a54b2a545",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ae7d698b85e9": {
+      "text": "此处的 Optical F5Low 运动适用于开启游戏原生 DLSS 的 Vulkan 游戏。未开启时，请用上方的「模式」卡片。",
+      "state": "machine_translated",
+      "source_hash": "177279094b55afa944e0b2118d53f4dd5167d00accacf8f6c9a13e24555642ba",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.738e4b58579a": {
+      "text": "选择 NR 的运行位置。\n超分后（默认）：在升频画面上运行。\n超分前：在较小画面上运行，开销较低。\n最终画面：在游戏特效之后运行，可能缓解绿色噪点，也会改变 HUD 和菜单。支持 DirectX 12、未启用 OptiScaler 帧生成的 DirectX 11 及原生 Vulkan，不支持 DXVK。DirectX 12 下，原生 Streamline 2 帧生成已注册应用画面交接时，NR 在插帧前运行，否则暂停。用 Optical F5Low 超分 Pass 加 XeFG 或 F5Low 帧生成时，NR 改为在该 Pass 的输出上运行，位于插帧之前。Vulkan 须关闭帧生成，不支持 DXVK、Vulkan 帧生成桥接及 HLG、Display P3 或 A2R10G10B10 输出。\n使用光线重建时，NR 始终在超分后运行。",
+      "state": "machine_translated",
+      "source_hash": "f4c67ced0b89882412e17ea10ed1afd16f36cf23b026d51904ac651241c3bbf2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6050cf5634b0": {
+      "text": "复用瓶颈阶段##engine",
+      "state": "machine_translated",
+      "source_hash": "0f19743fee458dedb7f5b64c4836a5a9913c8c2be350660b7d087ce2f64c321f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e65eac8ef142": {
+      "text": "隔帧复用模型中变化最慢的阶段。INT8 和 FP8 组的预设 A 不适用：它们每帧完整计算。使用 DLL 内置内核的 Pass 仍适用。默认开启。",
+      "state": "machine_translated",
+      "source_hash": "279ea070afd600dd4abd9460e243ccf080c78d471aa40b41d85c8c703b388ab0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3cccfcde8274": {
+      "text": "不可用：所有 Pass 均在 %s 引擎上运行，每帧完整计算。",
+      "state": "machine_translated",
+      "source_hash": "00e517d2908aa8b57562396467234381bc5d89b0191ab2e2012955381d459681",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5276558e8821": {
+      "text": " 引擎（预设 A）",
+      "state": "machine_translated",
+      "source_hash": "baaa8775ca327e7e2f1c02c0cacde8eff6688b7dae39ced4d0e96fb400cd950c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f5542b1103d0": {
+      "text": "瓶颈复用（%s）：%s，复用 %u 次，完整计算 %u 次",
+      "state": "machine_translated",
+      "source_hash": "03f0432ac731f49dd9b3c303a8494524047d3c2cb14917109e33a236a811794d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ee4692425486": {
+      "text": "隔帧",
+      "state": "machine_translated",
+      "source_hash": "3b5cf3c3baf308f3dd72d4c47f83145b2fddc6a5ddcb901972800962f1056c2e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7580b19c70c9": {
+      "text": "瓶颈复用（%s）：不可用，每帧完整计算",
+      "state": "machine_translated",
+      "source_hash": "9d7318fff76b433875373a3e44e6f0455ac235f2bd1408bb4fe3d0dd3cb5cb5c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.72558d915b89": {
+      "text": "平滑压缩曲线##edgecompression",
+      "state": "machine_translated",
+      "source_hash": "c7676c7462c5293018a4d801c956e7621be047c43170f1109e3b09ebc4948ae1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9add2cf32fd7": {
+      "text": "从清晰中心的边界渐进压缩，避免在雾、霾或平滑天空上出现方框或断层。外围压缩更强，因此布局会采用较小的清晰区域（均衡档为 50 而非 80）。",
+      "state": "machine_translated",
+      "source_hash": "3f92cde5c3c02b4002e4f612127457a73218dc190dd2bb686a7f8e6ed8edd357",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9c76818de1f7": {
+      "text": "平滑曲线使用较小中心##edgecompression",
+      "state": "machine_translated",
+      "source_hash": "34e4ecd04abdab705ac155753458447a0ded650da91c93c53ee4cfbeba8b1e28",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f3f68ae8beed": {
+      "text": "开启：选择布局后，平滑曲线采用较小的清晰中心。关闭：沿用布局原尺寸。",
+      "state": "machine_translated",
+      "source_hash": "5078f142eae0ae87213336b18dc4e6284e82f65ecc3c5fef80901c1cf390a8a8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ab1fdec46c14": {
+      "text": "按面积采样##edgecompression",
+      "state": "machine_translated",
+      "source_hash": "424c69dbafc4d52300dc75767b0aea9a8f0a0a87c85cfa84e1010c6f6e71310b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5b88c4527def": {
+      "text": "压缩画面的每个像素求取所覆盖区域的平均值，不再只采少数点。边缘细节闪烁更少，GPU 耗时略增。",
+      "state": "machine_translated",
+      "source_hash": "84fd61f3e135df0cfb2d7f992d73b0a45ba9d871a7f9fc6511a051b2803eb496",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d2c66570e82b": {
+      "text": "EWA Robidoux",
+      "state": "machine_translated",
+      "source_hash": "aefaa50102f584794e7bdb55a2c6853dd9de38c9e1730976c2120ac3d93b3401",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.78e9894a2c60": {
+      "text": "Mitchell-Netravali",
+      "state": "machine_translated",
+      "source_hash": "6a8d69ab8a2178044f11ca192d5f91191667c8e8ed52f41eea618eb8fb16dba4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5ea3dba8d9d1": {
+      "text": "仅面部（皮肤遮罩）##inputstyle",
+      "state": "machine_translated",
+      "source_hash": "51285ba8b2c84536f6e775b3311b0825fec96ffc297171b786a06f2ef01ec6b2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2b4bdd2ae467": {
+      "text": "仅在皮肤上应用输入风格。遮罩与「色彩：皮肤与环境」中的设置一致。按颜色检测时暖色材质可能被误判，彩光也可能漏判皮肤。模型遮罩跟踪脸、手臂和手，仅适用于 D3D12，须在「Pass 与色彩」开启「从模型读取皮肤」。这里使用上一帧生成的模型遮罩；只要开启「仅面部」，即使关闭皮肤控件也会生成。开启「压缩画面边缘」时，输入风格改用颜色检测。",
+      "state": "machine_translated",
+      "source_hash": "45f944aaacf22baafbf9aa5995c6c6639bf27a69c397868197a432578f6b5b14",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.94365a52e5aa": {
+      "text": "%s%s.",
+      "state": "machine_translated",
+      "source_hash": "7b755261201ffd6de4590330a4261111fb8fedc4db80a7f31d11ee7b85130fb3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.46ae96d51d54": {
+      "text": "%s请重启游戏：「从模型读取皮肤」现在已开，但启动时未开启。",
+      "state": "machine_translated",
+      "source_hash": "3bb4a76c3691147a9e2c0908548bf5fe27f7079be7d6767bd2de341c89e25be6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a979345b0916": {
+      "text": "开启「按区域调整色调和结构」后，此 Pass 不使用该选项",
+      "state": "machine_translated",
+      "source_hash": "6fe96f4bce7b8c6ab647c79b5f764ef250afdb4004efd0658cb86cd0c3f5e86f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9061e5da04f9": {
+      "text": "皮肤遮罩",
+      "state": "machine_translated",
+      "source_hash": "1e0248f0964d1d1993af1d2215ee264aa0f415ef15c297e945a2fd8196b31213",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fd51e9a171ef": {
+      "text": "从模型读取皮肤",
+      "state": "machine_translated",
+      "source_hash": "8dacac6bc74e0bd8d0f5e43fc80937f57c44458d1341b15c73205d0af0a60239",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.783a3bf4ec11": {
+      "text": "直接从 NVIDIA 神经渲染模型读取皮肤，不再根据颜色猜测。模型皮肤遮罩、按区域调整色调和结构、皮肤柔化均需要此选项。\n仅支持 D3D12。请保存设置并重启游戏。开启后每帧运行，即使当前使用颜色检测且关闭皮肤功能。",
+      "state": "machine_translated",
+      "source_hash": "4e05dbdbec102dd80072221f9930fff8ca3b9ee0ba96ce99584df909c0aae117",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.667adfafdf9b": {
+      "text": "仅支持 D3D12，当前 API 不适用",
+      "state": "machine_translated",
+      "source_hash": "603d15e24c23c94ab0e3848f8e01fc7c5782cbc6d3d2b169c96feb99dc2ec074",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e4f8d1dac70c": {
+      "text": "模型读取因故障停止，详见日志。重启游戏可重试。",
+      "state": "machine_translated",
+      "source_hash": "84617d55c3a352a5fe042b74ddfe7faeef46c91afae2c20e3d8ab56746b4685d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.dbb36878d111": {
+      "text": "保存设置并重启游戏以开启。",
+      "state": "machine_translated",
+      "source_hash": "b0b4ecacf329662e41543d283b4e7aeed4de2262bdd9ab899b209b3328050ef4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0899b3100832": {
+      "text": "保存设置并重启游戏以关闭。",
+      "state": "machine_translated",
+      "source_hash": "984b9b269f7a991a8c173a19b1433b98143cc28e2d4777d8bc35ab412fdd66c2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.721a19c38bf1": {
+      "text": "颜色检测",
+      "state": "machine_translated",
+      "source_hash": "7ada0df2aab76aec80cafaf698e933e154cbeb4cd5fe6813963ac522ff3e7ce6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.351be5d5b94c": {
+      "text": "模型皮肤遮罩",
+      "state": "machine_translated",
+      "source_hash": "51f5eaf145ff33df94893a6959293fa1fa7de22b61ccf8ecf50d4391e1a1eb38",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d486a2021add": {
+      "text": "遮罩来源",
+      "state": "machine_translated",
+      "source_hash": "038466865af7058ee3f2f72dbde96cc898bb8cab34f4b9d6d0ba2fdcce4ba9fa",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e9de242853c5": {
+      "text": "指定皮肤和非皮肤的分界，适用于本组控件和输入风格的「仅面部」。颜色检测基于颜色判断，可能误选暖色地板和墙壁，也可能漏选较深肤色。模型皮肤遮罩从 NVIDIA 模型读取，跟踪脸、手臂和手，仅支持 D3D12，须在游戏启动前开启上方的「从模型读取皮肤」，否则回退颜色检测并在下方提示。「自动」优先使用正在运行的模型遮罩，否则使用颜色检测。",
+      "state": "machine_translated",
+      "source_hash": "2e6492649908ed8a276ce473d002364766cbb2d45206947a4b239f61eac222c1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f327365ebf2e": {
+      "text": "模型遮罩不可用：%s 引擎组运行预设 A，已改用颜色检测",
+      "state": "machine_translated",
+      "source_hash": "f6c6d3cdbdd582648aaaa2986ae5470fcf671aea13301bbae539ae0636af9898",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4ed048050e47": {
+      "text": "模型遮罩不可用：%s",
+      "state": "machine_translated",
+      "source_hash": "0a636315ab52ea084a31351d1e7b29974e2f3d1eaf87f1cac8413c6b3c69c136",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.93475c9773c5": {
+      "text": "仅支持 D3D12",
+      "state": "machine_translated",
+      "source_hash": "c3204bcebbb456d14f1acfbf6b44661ae866c1d1f170047fbc8456cf2ba23778",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5287fe191cae": {
+      "text": "正在使用：颜色检测（模型遮罩仅支持 D3D12）",
+      "state": "machine_translated",
+      "source_hash": "ba94e38eb6e2d931e15a4548e3314f41476b5fb7018556568be5f832cb0ded52",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.755c59e46d11": {
+      "text": "正在使用的遮罩：%s",
+      "state": "machine_translated",
+      "source_hash": "b73e9601ecd9e3eeaee477d7f8fccc37eb05664fde9dca5dee050a94dea6ba3d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.49a0b2e8a04a": {
+      "text": "正在使用的遮罩：启用控件并运行神经渲染后显示",
+      "state": "machine_translated",
+      "source_hash": "012eab04ab64386acb6d5fecb4d698a67fa6bde94095a2fdd5bddd4dc92642ae",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e655efb5e4ce": {
+      "text": "模型遮罩读取：%s",
+      "state": "machine_translated",
+      "source_hash": "b58e17898f7f2cce3185893955713b3fe124165956609accca97b48c5a4b63c5",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.8979c78a0956": {
+      "text": "遮罩稳定性",
+      "state": "machine_translated",
+      "source_hash": "ac4b29d56a7e57375767dd1207af01301af845b82424f973014d88c359e83c2d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5a92f189b393": {
+      "text": "重置##maskstability",
+      "state": "machine_translated",
+      "source_hash": "820446136f2742134b0b8083b7a0c9b92cb8f8981569389fe14c65cd675fbf2e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6f18e0cfeb1e": {
+      "text": "控制静止画面中模型皮肤遮罩的稳定程度。模型分数会逐帧轻微波动，在阈值附近容易闪烁。值越高，静止画面越稳，跟随缓慢变化略慢；快速移动或变化的区域仍立即跟随。默认 {:.1f}。接近 1.0 时，每帧移动 1 到 4 像素的区域更易出现重影。0 为关闭。只影响模型遮罩。",
+      "state": "machine_translated",
+      "source_hash": "c669412314bf7b0b28ec981a9ed60c80db1584d98195c9931ef4247cdd4b64f4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.79440ff988e8": {
+      "text": "预览遮罩##skinpreview",
+      "state": "machine_translated",
+      "source_hash": "34b4678334820cffa6372c1c23c3945f1bc8c31f44bd8560f059b36a7b8c87aa",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d3b421daa0a5": {
+      "text": "显示控件所用的遮罩，白色为皮肤。下方会显示遮罩来源。",
+      "state": "machine_translated",
+      "source_hash": "1b73c45ac122635c9bea1cb3f8d2e7f0b10288ee2c6f108817a3fe8aef924d7a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.821bb9b7892e": {
+      "text": "预览显示：%s",
+      "state": "machine_translated",
+      "source_hash": "31061beb2fd790b29ace1cf1025e05ab8a80208d1b3557edbdab6f09b2d714ef",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.bfe8a7cdfa74": {
+      "text": "颜色检测遮罩",
+      "state": "machine_translated",
+      "source_hash": "780b0ad3faa0cb54684e22f5ac0068d468f0b3adf8fb2454423cda2b982a21f6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cff3a9dc2f1b": {
+      "text": "模型遮罩",
+      "state": "machine_translated",
+      "source_hash": "cce9f169f46a907b9b82e6777c362b407f75bfa392cb9281c5d1ba33a93f7a44",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6c198470b405": {
+      "text": "按区域调整色调和结构",
+      "state": "machine_translated",
+      "source_hash": "67992f8f04494e721465f52c5d30eb9bf63b3e9a38de1add6806f5e328d87939",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a4ab30868cf2": {
+      "text": "分别设置皮肤与其他区域。",
+      "state": "machine_translated",
+      "source_hash": "5c19c89c7e16fa90f28d73bc605c0ec06e600b98add15f67559452dc6bdd2e34",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d5c616813c3c": {
+      "text": "已关闭：%s 引擎组正在运行「应用到」所选的 Pass。请选择使用预设 B 的 Pass。",
+      "state": "machine_translated",
+      "source_hash": "19e7914a5ef5eda497abb6db361b59eb8cf9a946d915ec0c514c720c274c8536",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0b5b47763a10": {
+      "text": "第 1 个 Pass 上的预设 A 由 %s 引擎组运行时不可用。",
+      "state": "machine_translated",
+      "source_hash": "daf067c0d7fc8c4634950f4ebd2c18cbcaf145c84b35ef377d06e9981e43f7a0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.78535b3ff374": {
+      "text": "请在「皮肤遮罩」开启「从模型读取皮肤」，保存设置后重启。",
+      "state": "machine_translated",
+      "source_hash": "5d2732738fe1dbe4b17837ce2e45d4ee3c9c7088bc39a834d936b3e05ae426a0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f28a5ec0c4b9": {
+      "text": "单独调整皮肤色调／结构",
+      "state": "machine_translated",
+      "source_hash": "40dd235b1e9e18f181786436e2bf5ae3317a65583e0dbedc74273ac6cce276a4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b989d6201c5a": {
+      "text": "分别为皮肤和其他区域设置模型内部的局部色调和局部结构。\n下方滑块会分别乘上各区域的局部值（0 到 3，乘积最大为 3）。\n仅 D3D12。多 Pass 时由下方「应用到」指定。\n模型使用第二种模式：所选 Pass 不再应用原「皮肤结构」控件，即使值相同画面也可能略有差别。\n皮肤边界来自上一帧，快速运动时会滞后。没有模型遮罩时，全图使用非皮肤值。\n高于 2 的数值未经测试。\n此处调整模型内部；下方强度滑块调整模型输出。",
+      "state": "machine_translated",
+      "source_hash": "dbe97f176fbf8c32860d1ccfd511db79641f2a0328843ea4898ec03678b7349b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.54ffb99d08cb": {
+      "text": "Pass ",
+      "state": "machine_translated",
+      "source_hash": "e18f1f28147352682e150f7286e6d2ef7b1591681b2385228a9b4a4c2c87fa7c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7e32547b3cb1": {
+      "text": "最后一个 Pass（Pass ",
+      "state": "machine_translated",
+      "source_hash": "5be11588c247fec88ca459d9b56e7a1443d5dbc861ce923aa0043443b81f6249",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.aca4759c8e80": {
+      "text": "每个 Pass",
+      "state": "machine_translated",
+      "source_hash": "a12aebcfd90deced71fa1ce665ccd67839166652c092f87190b3bc105f9349d2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.90d2cbdef54d": {
+      "text": "应用到##regionpass",
+      "state": "machine_translated",
+      "source_hash": "5abdba3f15b3dbfd8e23456d23f0b7dd7b95219f3564c236c04698288cf571c7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.dfd89598af49": {
+      "text": "重置##regionpass",
+      "state": "machine_translated",
+      "source_hash": "6c883e5442102f54319215211087af2837de34d5565cfdc4ad1641f742d9e77e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0a9c99275a09": {
+      "text": "选择应用独立皮肤值的 Pass。「最后一个 Pass」不会再被后续处理改变。「每个 Pass」会累积结构差异。应用此设置的 Pass 不再使用原「皮肤结构」控件。每个 Pass 将自身局部色调和结构乘以上方倍率。切换时会重建模型。色调或结构不同的 Pass 超过 4 个时停用该效果，此时请选择单个 Pass。",
+      "state": "machine_translated",
+      "source_hash": "5e38f5a28a33343e0b6dc1b5c563700e43f85031f7aded67fa8434b34f4ae9d1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f464fc5e8315": {
+      "text": "%s %s 局部色调为 0：色调滑块在此处无效",
+      "state": "machine_translated",
+      "source_hash": "dbaee57dbea9e09e8f0e4118c58117a258da770ac288450965034bbc8eb7ad37",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.83b69b4be490": {
+      "text": "Pass ",
+      "state": "machine_translated",
+      "source_hash": "9848828a57724947d7ab4b2be276daaf96b04aa6aff12083a46cccef0d6e6169",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f6f39fbf678d": {
+      "text": "has",
+      "state": "machine_translated",
+      "source_hash": "9150c74c5f92d51a92857f4b9678105ba5a676d308339a353b20bd38cd669ce7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ff87cea4a48b": {
+      "text": "have",
+      "state": "machine_translated",
+      "source_hash": "193c45b5281908d2d9c814ba73be696dd3f252052c230f925d797f373f318d03",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.04c4a7daff44": {
+      "text": "Pass %u 尚未构建，暂不应用独立数值",
+      "state": "machine_translated",
+      "source_hash": "96c1668c30459b845aa6cbb4ec73abe3ce863a3444c580453f7d233ee9458270",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c0c4dc0253e2": {
+      "text": "Pass %u 构建失败，不应用独立数值",
+      "state": "machine_translated",
+      "source_hash": "e273f300e335eec63dc27ae0374bc05ff33ad850435fdcc1fbfaa88e17aa8aed",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f3aee657ff91": {
+      "text": "重置##region",
+      "state": "machine_translated",
+      "source_hash": "1c42c206cc061599dd3d67ea6847c22eca05bc299e612f0b8aa35225e2e5ef78",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.164683123924": {
+      "text": "高于 2 未经测试",
+      "state": "machine_translated",
+      "source_hash": "3c12a74dfaefac826a55c0a0fa237277af08a393a5a60d57f4afcd21f98680df",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.21c9283d38b7": {
+      "text": "皮肤色调（乘以局部色调）",
+      "state": "machine_translated",
+      "source_hash": "8ded972e9c77aee58a13d3ef0ad45135d13cfb760e7df86283eb7beb0b0c7386",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.727db589920c": {
+      "text": "toneskin",
+      "state": "machine_translated",
+      "source_hash": "f72ade83888089e1b2bffaf192395dac6480f1170127bc3b31a7e4d07b9b6cb5",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a1d3e15b1053": {
+      "text": "皮肤结构（乘以局部结构）",
+      "state": "machine_translated",
+      "source_hash": "a509e0449a06ae217f42e784ce64d99d376d22db76dfdc1c6b4fe66791ae6b9c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5b972aa2817f": {
+      "text": "structureskin",
+      "state": "machine_translated",
+      "source_hash": "e1b55e50b1256f0dc4bebfef882063ecb17bcc64a61ae13b328f6016a10dbc9d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.30ee0478bfe1": {
+      "text": "其他区域色调（乘以局部色调）",
+      "state": "machine_translated",
+      "source_hash": "393216b80f7061ad23c51c0d4b52e87ceaf94757751e3baaaae7f344d6bb7f46",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6e05efda1a24": {
+      "text": "tonerest",
+      "state": "machine_translated",
+      "source_hash": "3e939d6c5154da6138eafb935ee71b9e553afa32f14bc2641637e13fb4600fea",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fc6ce80a8ecf": {
+      "text": "其他区域结构（乘以局部结构）",
+      "state": "machine_translated",
+      "source_hash": "b78d9fde36ff03fffc4b75430184061d0b7185074f7ef69b82250c2edda291ed",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fa14ae65dfed": {
+      "text": "structurerest",
+      "state": "machine_translated",
+      "source_hash": "ebc96494d76e535d033d798e29c1a8cdca7987795ad257592365c1410fc5a553",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.251d99e2ec21": {
+      "text": "皮肤与非皮肤最大差值",
+      "state": "machine_translated",
+      "source_hash": "b94d23a4c30ec911a478dd6ad8fe72c00c49a26cb431af9674eed3d8b633bbc7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ebb5f4099f58": {
+      "text": "重置##regiongap",
+      "state": "machine_translated",
+      "source_hash": "33d3445d5f1501ecda00007dafffa3239df8ad740aee9d0810f24267429029a4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.82e74bebb9bf": {
+      "text": "限制皮肤与非皮肤区域的数值差异，以减轻遮罩误判的影响。0 表示强制相同。色调和结构分开限制，以乘算后的模型值 0 到 3 为准。差距过大时，使两值向中间靠拢。",
+      "state": "machine_translated",
+      "source_hash": "3d2aaa4b9cdc748fc9f3f5a8ace03135682412530d351e6a1c187e7f97dd27a9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.196352cb1778": {
+      "text": "模型使用值",
+      "state": "machine_translated",
+      "source_hash": "eafb82cfe7873f57d11f38ecd87f956ebba2ce3f9f01acc8ab4ffaaa086df508",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.17c2e9056756": {
+      "text": "模型使用值（Pass %u / %u）",
+      "state": "machine_translated",
+      "source_hash": "e0c8c4335d9c8afa69d6f226f9bdf10a58b5e96093e8b64f2a0e690735c0ffba",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9c5ba57e86ad": {
+      "text": "分区效果：等待 Pass %u",
+      "state": "machine_translated",
+      "source_hash": "735b4233c0087a392acfaa8b56043fb98c72f78943695b9733dc13117cb10e49",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.77f5e6ecc46c": {
+      "text": "%s：等待首帧",
+      "state": "machine_translated",
+      "source_hash": "04dd9385010d3a76df77c01f0bf163c572d3b1d05dca4ba867a2f46441555a78",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a9278c858e46": {
+      "text": "当前无模型遮罩：%s。所有区域使用非皮肤数值。",
+      "state": "machine_translated",
+      "source_hash": "1b99cd86d6f1c5257017545dbc427cf29eb3b04673be14c6a43c6d09ffa15273",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.674ee83222d4": {
+      "text": "%s：色调 %.2f，结构 %.2f%s",
+      "state": "machine_translated",
+      "source_hash": "aaf3b3f73cee97430ed3c352329617397c8e5e5fa1212b8a33cfa45145d03107",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2b2b260d6d3b": {
+      "text": " （已限差）",
+      "state": "machine_translated",
+      "source_hash": "5795ce035e140b7e8d6edfa27957bb3c66602d33e12eee0b6699646739fc9928",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cc0db2bf9df1": {
+      "text": "%s：色调 皮肤 %.2f／其他 %.2f，结构 皮肤 %.2f／其他 %.2f%s",
+      "state": "machine_translated",
+      "source_hash": "096687cc4fe93b9d8ee1cd27af1c276522c26dfcccddd34b228815ab8d752dc6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cdcb027fb23d": {
+      "text": "%s：等待效果运行",
+      "state": "machine_translated",
+      "source_hash": "929ba546bf72127247fa1c70cbdd39a541cc1d38ffc2f45fb670745d088e7e79",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c647ce3cf89b": {
+      "text": "分区效果：%s",
+      "state": "machine_translated",
+      "source_hash": "5fa8e597558918472ed60cd3a47d715a0440402ab8891560e5a92c5b5348952f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6826e1295020": {
+      "text": "皮肤和非皮肤强度（最终修饰）",
+      "state": "machine_translated",
+      "source_hash": "6272944dd2bb271f32d5cf199a8da29c8542e60bca694cd5e03d9d2d99160d57",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.dc38354737ac": {
+      "text": "按上方遮罩分别调整皮肤和其余区域的最终 NR 强度。请用预览确认，遮罩并非总是准确。",
+      "state": "machine_translated",
+      "source_hash": "735156b18dc0a60d1adb066fcda9110714f4a7a5adab179d3792dfdaf645cff6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.13aa8b8eb9cf": {
+      "text": "皮肤／非皮肤独立调整",
+      "state": "machine_translated",
+      "source_hash": "cf7bdda75274ded5b164db01eaf689bcfb3d4b05f4b9d570dbfe8ba518cc147a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1c77db2173ea": {
+      "text": "请先启用「皮肤／非皮肤独立调整」",
+      "state": "machine_translated",
+      "source_hash": "ccf4a326ceb943448bc5971f8db8cb9df77c8fbce0b548e5ff135840e3a11177",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0b87e3b05ea4": {
+      "text": "此区域的 NR 强度。越高效果越明显。0 为无效果，默认 1 为完整效果，最高 2。超过 1 会放大模型改变，细节大于约 1.5 时容易过度。主要影响细节和光照；因模型改色幅度较小且在暗部衰减，色彩超过 1 的差别往往不大。这里调整模型输出，上方分区色调与结构改变的是模型本身。",
+      "state": "machine_translated",
+      "source_hash": "ad8280872e3f8a574aaf82a99e9f63c68f7dd1905f59fe1742f8403fb62e09ee",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d810a9e0917f": {
+      "text": "允许 NR 改变皮肤颜色。关闭可保留原色，仍可改变细节。",
+      "state": "machine_translated",
+      "source_hash": "ec173c764b3cc93437fad75c15df3f7cb9ddb62d84c1030bc968d4d9d90265e2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6618dedc12fd": {
+      "text": "关闭「允许改变皮肤色调／颜色」时，皮肤色彩调整不可用",
+      "state": "machine_translated",
+      "source_hash": "1bedd5cfeeabdb10566c27ad2a77f471711a809260d1e3bcdc4376b78f7cc9c1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.182f6a9fce33": {
+      "text": "非皮肤细节／光照",
+      "state": "machine_translated",
+      "source_hash": "8d7c9710c8173cb44c34686287e206a3ae97d029ea2a9b257dfce564c43cc45f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d1003cbf6f66": {
+      "text": "非皮肤色彩",
+      "state": "machine_translated",
+      "source_hash": "2af06fb21d63b6ae4087efb1a92a409060fb6ce06fb68f1234427458754ecf40",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c10856b28f3a": {
+      "text": "皮肤柔化##scatter",
+      "state": "machine_translated",
+      "source_hash": "d0a0a2913a8ba99804aa04e330cc6126aae4009c3b1cb09eb7c54d7ce0cb6bd9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7b2a8627090d": {
+      "text": "柔化模型标记的皮肤，模拟皮下散射：红色扩散比蓝色更宽，保留眼睛、嘴唇、发际线和衣物边缘。作用于最终画面，位于强度调整之后和 NR 后调色之前。\n需要上方「皮肤遮罩」中的模型遮罩。使用颜色检测时保持关闭，以免柔化暖色场景。\n仅支持 D3D12。开启后建议把皮肤细节保持在 1，两项都会降低皮肤细节。",
+      "state": "machine_translated",
+      "source_hash": "5ad52b0ef1965d47084709991ceda3f749d8448973e00c6ba0ba943f0e5ad2c2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3e62a655dbbd": {
+      "text": "皮肤柔化仅支持 D3D12，当前 API 不适用",
+      "state": "machine_translated",
+      "source_hash": "bb31487253f7c22386f2cebd5d30af3070e14aeac1713ce0487b3f4370a07362",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1b8a7b1f6a0b": {
+      "text": "皮肤柔化：",
+      "state": "machine_translated",
+      "source_hash": "82450d78867eda98bd75fcf0d491d8806b807748fb7617de26e6058d1604edf3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9224d92258c7": {
+      "text": "请在「皮肤遮罩」开启「从模型读取皮肤」，保存设置并重启。",
+      "state": "machine_translated",
+      "source_hash": "9016f50204f7aa128dd74a3c71e3909fb0865a4257616b54e697dcb4bec83104",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ee42e1710927": {
+      "text": "皮肤柔化：等待首帧",
+      "state": "machine_translated",
+      "source_hash": "51291335ce76a62fed0886f6bbba8fce163558be1482ebe9b25ab438ecbb7783",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.593da091451f": {
+      "text": "皮肤柔化：%s",
+      "state": "machine_translated",
+      "source_hash": "103d8c24062f7cf3a53e8401dcbbd127104fa1b96164e5620064ae02e007c11e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5cffc971744a": {
+      "text": "皮肤柔化：%s（当前遮罩：%s）",
+      "state": "machine_translated",
+      "source_hash": "4d6dade49f7d99c93349d194ba57d911de5feae181ba1edaaa6c0f6a570fb58a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4faf63c83613": {
+      "text": "皮肤细节低于 1：它与皮肤柔化都会降低细节",
+      "state": "machine_translated",
+      "source_hash": "aaf841e3766e52d7b4b62cf8d26803d9858e3e2d493989cd67f7aef020a58920",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c128253b286f": {
+      "text": "强度##scatter",
+      "state": "machine_translated",
+      "source_hash": "a70a765277bd3184ef232d431cd80d3c277adec5ffd2dfd1ce821910dab4d3f5",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2ac2328f3441": {
+      "text": "混入柔化画面的比例。0 无效果，默认 0.5。",
+      "state": "machine_translated",
+      "source_hash": "b2b34e21ed9d16dde02352e9c1130c717f2d4499321eaeb56d9bed4322ece3da",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.352ea795574c": {
+      "text": "半径##scatter",
+      "state": "machine_translated",
+      "source_hash": "5bb7f62c692a841f7a6fc6d0a1330c3e737d19fd501567b7477ff64b14c0b788",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e13079ebd0ec": {
+      "text": "%.2f px",
+      "state": "machine_translated",
+      "source_hash": "cb298d12396576220320da41028ab49400d5d4f78ed6bc48a53f4fd7c3c92444",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7cf7af3dacd8": {
+      "text": "以输出高度 1152 行为基准的像素半径，随输出高度缩放。值越大越柔和，也会弱化远处面部等细节。默认 11。",
+      "state": "machine_translated",
+      "source_hash": "7f992c076d38eba2a7b92a79bf3dc6a874f4a6a63447c6589e7cf7fc186a7128",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.724a5c4a8082": {
+      "text": "保留细节##scatter",
+      "state": "machine_translated",
+      "source_hash": "c1ccf8e09c31350f8a136e1538bee5dbdd56014d000efc316cdcc60441214b22",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.52c9624c9201": {
+      "text": "柔化后保留毛孔、颗粒等细节的比例。1 保留全部细纹、只柔化大面积明暗；0 最柔和。默认 0.6。",
+      "state": "machine_translated",
+      "source_hash": "831d57b59af32d6e02e8ca8e9afcd930bbcbb4469aa434ad02f048a8176e8411",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ee82646fef82": {
+      "text": "红色扩散##scatter",
+      "state": "machine_translated",
+      "source_hash": "a9f9fac93316f728be52e2094dd7065c6a830107ea30c41f0bec7de30c65a8ab",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.72f94882a98d": {
+      "text": "红光相比蓝光多扩散多少，模拟皮肤阴影边缘暖色。0 表示各色扩散相同。默认 1。",
+      "state": "machine_translated",
+      "source_hash": "752b42003c477b3ec88213b08f3a1e5cab60ce5e3fe8eec162b13cc8c020caea",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.bd35581b31f6": {
+      "text": "R10G10B10A2",
+      "state": "machine_translated",
+      "source_hash": "b57453639677b04f3c3b12eb809f8638d852f9b29d1a796dc8bfaaf6b02f7b04",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9c8dc4ff9838": {
+      "text": "R11G11B10F",
+      "state": "machine_translated",
+      "source_hash": "8ccfbab7681e14ff1faecdd94a726bb2b11ea3a426cca7c8e30d5dfbfce4c51b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9b3ffafc9ad3": {
+      "text": "RGBA16F",
+      "state": "machine_translated",
+      "source_hash": "85af98016ef93527366ca087c7af3a95f89ee5e354d92820e9d47d26ddb68670",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.caae9c03e261": {
+      "text": "无法打开",
+      "state": "machine_translated",
+      "source_hash": "e3f87673004510c3d8f89098ce8a524e81262c061c7c033975f390d83649fef1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.455c8aeb0cd6": {
+      "text": "无法读取",
+      "state": "machine_translated",
+      "source_hash": "37b79a14d79b9751f6b3cf35bac7fa587f31e22c66b171d2e8ab34dea6999323",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3a53dc13a9b2": {
+      "text": "内存不足，无法加载",
+      "state": "machine_translated",
+      "source_hash": "f8ba29b44aa305808e91f6a77246d5cd51c68a1bb6c6f975f0d683e6413d70b3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4896b1ce1241": {
+      "text": "；此前已检查，本次不再读取",
+      "state": "machine_translated",
+      "source_hash": "b12d3804de488897162c2ff62a3528449f03a74dc474e739267678c186e32615",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cea68dfa9458": {
+      "text": " 缺失",
+      "state": "machine_translated",
+      "source_hash": "1c06f6130760db2f2040bc30b0d0e7a80bf1da38c8be6226a21ef8a0ebdcf6ae",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ba65ed1c3d60": {
+      "text": " 大小不正确",
+      "state": "machine_translated",
+      "source_hash": "4b1eac45d71fd849a34b37f0953e622f42ae16e4bc6d16d3566fa9fc68905472",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5f49d8c74b87": {
+      "text": " 无法读取",
+      "state": "machine_translated",
+      "source_hash": "03ec37247ed78244f36fd41f8b85cd46bcb3c6e030348e30d749b376eee5db3f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5fcce4fb4363": {
+      "text": " 已损坏（CRC32 与清单不符）",
+      "state": "machine_translated",
+      "source_hash": "3c5d0a036eca135ff2cc808d4b394b9c29402510fce5c276e01d5978bf6e8ef7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9ddd4a728f70": {
+      "text": " 匹配的权重与 set.txt 指定的不符",
+      "state": "machine_translated",
+      "source_hash": "2c2de3de5d4c3ecaa67788c76a09a6789003f4856e39d4372e30680b110e59c6",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.791cd7234cf2": {
+      "text": "CUDA 驱动无法识别此 GPU 的架构",
+      "state": "machine_translated",
+      "source_hash": "89e8472d58f0a6b58b928af984d53f97cd92a1d4198d19f2b8247f5cb6c6d0bd",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.bddd3f6ba65a": {
+      "text": "此适配器不是 CUDA 设备",
+      "state": "machine_translated",
+      "source_hash": "dd0ffd7c0624f4e063c55af2408f03b8b140438aaedaa5a8e6ca38832cf714f9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b2423ec865e2": {
+      "text": " 不是生成此映射时使用的文件",
+      "state": "machine_translated",
+      "source_hash": "d7f72d06626566b863929fefbb9694b06ca32a8408bf4a1a5a2e2d62e5bce46f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.91adf7ad32c8": {
+      "text": "模型 DLL 的 ",
+      "state": "machine_translated",
+      "source_hash": "3b4fa31f5cb46744e1fb543041c83b2c8815462d5d5f32aa319082186bae8e8a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d0403dd488b9": {
+      "text": " 不符合预期（映射已损坏）",
+      "state": "machine_translated",
+      "source_hash": "922b1faccf364a4906a9323a30aeb1692ec45b86bf0671a4211948dc1fb9a1a9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cbd0294c8852": {
+      "text": "转换后的 ",
+      "state": "machine_translated",
+      "source_hash": "b3850e3636b7436d8ae62c96dc971ecb5f70ea2eba86d2afc976b83d19967cac",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7e34ba92b512": {
+      "text": "set.txt 不是可用清单（未检查模型 DLL 内核）",
+      "state": "machine_translated",
+      "source_hash": "844d59ae378ab8b250db5710cd6ad6a7ed2ca7ce66d67f6a9e2bcc33d4ed88de",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.388e0b277efb": {
+      "text": "此组为其他版本的模型 DLL 制作",
+      "state": "machine_translated",
+      "source_hash": "40cf30c6831af2319e489f5d3f4861336dda5cd22635970f68cd93fbf1281557",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.eeafb0cbc81e": {
+      "text": "set.txt 不是可用清单",
+      "state": "machine_translated",
+      "source_hash": "16b2bd74d1ee08d0dd353df4053face1b2c07c2e434e6c616a7dc4eefabe8986",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.056d1847212e": {
+      "text": "模块 ",
+      "state": "machine_translated",
+      "source_hash": "0d80aaf2098d35d452eade2fbb1f8250b9640b02125fa98dc8816f6d3ab32dc4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2e606c694ccf": {
+      "text": " 在已加载的模型 DLL 中不是内核容器（DLL 构建版本不同）",
+      "state": "machine_translated",
+      "source_hash": "e7698143c3c9409483a1174842eb594568e6169897bae48dd2cb31a6ffb34ea1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.09f114267aa9": {
+      "text": " 在已加载的模型 DLL 中与制作此包时使用的模块不符（DLL 构建版本不同）",
+      "state": "machine_translated",
+      "source_hash": "ccd83285c1fae4bb5ff20858df69f1b9f93adfd9e6d44d43b9a9c4ced41e3de7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4a0e454bda51": {
+      "text": "找不到 set.txt，目录： ",
+      "state": "machine_translated",
+      "source_hash": "9b632c0e1b027cd5298af2b38be368154e1b9b4521ba5ed4e485bd7292c4216c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.061759f69e25": {
+      "text": "此组基于另一个自定义组",
+      "state": "machine_translated",
+      "source_hash": "23908dc3e1da10e5b740fc3dfef52b6e06d7e9af136766e35c25609bad935210",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f9adf3fa1ef4": {
+      "text": "set.txt 指定了包外路径",
+      "state": "machine_translated",
+      "source_hash": "3b6d456391de53d0052a00c6ecc68d63ff26b1b5edd0a37de20307a84b517ee7",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.48e5d6c307f0": {
+      "text": " 条目不可用",
+      "state": "machine_translated",
+      "source_hash": "d9b499ceea116d294f159d5cc5dfe21deb5a97b4f7636abca1fe6ddee934403f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3fac0e597249": {
+      "text": "set.txt：模块 ",
+      "state": "machine_translated",
+      "source_hash": "e8c2a677483e3e2a52a01feeaf25b04b737165683974a497598a4187f1947f2a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.73f2d750ce40": {
+      "text": " 不是内核容器",
+      "state": "machine_translated",
+      "source_hash": "02cc3b25c1e1aaf2996efcc12dceafa4bd22bbf2d33921a27f7fbb1c3c2f8dfb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c303d8d99692": {
+      "text": "模型 DLL 附近 2 GB 内没有可用内存",
+      "state": "machine_translated",
+      "source_hash": "32fdfa6f03ddb9eef7cde74b29edcd7786d65551b278c619c081c4b868d5115f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.12b4d725b65b": {
+      "text": "组所用内存超出模型代码可访问范围",
+      "state": "machine_translated",
+      "source_hash": "6692c73ed8e9018cb1ba3b09bc1250ba8c55ed71bde4bbcbc8cc4f5b54fdb22b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a2ff9499cb80": {
+      "text": "没有模型模块",
+      "state": "machine_translated",
+      "source_hash": "7447553d3da38ecfb61621f77ded47c0ec41eb15e389ec0d851f11a5c0cd2859",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4324f45517d3": {
+      "text": "无法在模型 DLL 上安装权重钩子（SizeofResource）",
+      "state": "machine_translated",
+      "source_hash": "df312ff4a94303fa4f8276b7121efab92cc6991d23695f9c96c438a0492e9209",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ecc365e49f78": {
+      "text": "已加载的模型 DLL 不是已知的基础版本",
+      "state": "machine_translated",
+      "source_hash": "276d72529c4480164f41d5bd54a0405951340b313c7fbb94d2206ff7493c7ac8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5fdb01bb5ea1": {
+      "text": " 没有适配此 GPU 的代码（sm_",
+      "state": "machine_translated",
+      "source_hash": "bedd5db1849cc96f53b8dc30909d1b25ebc89db46ea2a6cbfee529d03fe97f49",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ea4ea4e44be2": {
+      "text": "；现有架构： ",
+      "state": "machine_translated",
+      "source_hash": "4c38100088ef315f43a64b99eda4cc8ba8c27c47d1df8e00d96ea1252322e569",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.523c25840fad": {
+      "text": "组 ",
+      "state": "machine_translated",
+      "source_hash": "0f995773a67f4edd0d8ac3c3584a17dd32f6ff2513efdf4152c4d47a9125e2ad",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e13e9729262c": {
+      "text": "：模型 DLL 不是已知的基础版本",
+      "state": "machine_translated",
+      "source_hash": "84a010f3470cea95b04139aea41115ef0da5c28a9e1e985c066ced1f4cc0668e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.8006fdad42b6": {
+      "text": "RVA 处的字节与预期不符： ",
+      "state": "machine_translated",
+      "source_hash": "c738e60bbc75000b18503c056afec8a7b3de02ae06fd1e7783fa08cad79f814b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.011f3e8fe4f4": {
+      "text": "无法将模型 DLL 代码设为可写",
+      "state": "machine_translated",
+      "source_hash": "b4a21f3ad4ee6b7b6669e22582ba57e31dc812084cb4573a48a1e478ab1e68ec",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9efc29eea949": {
+      "text": "先前的内核组无法从模型 DLL 中移除；请重启游戏",
+      "state": "machine_translated",
+      "source_hash": "55d3313a4437dfa5b4c0f7caab372bdd891ff70fca8280adbcdf2b77ef50d057",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.40605a116367": {
+      "text": "此 GPU 或驱动\n不支持 Flip Meter 输出",
+      "state": "machine_translated",
+      "source_hash": "1e38427aa4a9a80d83e799ecfc6bb0cfb73a87879fc1503b81c5183aa1518cda",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9276946e16b2": {
+      "text": "无法初始化 Flip Meter 输出\n未选中可用的 FG Nvngx 替代项",
+      "state": "machine_translated",
+      "source_hash": "0bbc2e88337fa56fcb38ee2bf7cd3b359f21d739b4dbcac0e3fefe002c202d94",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d5617d27c9e2": {
+      "text": "内核",
+      "state": "machine_translated",
+      "source_hash": "ed1c8fa21bac695f57c85ed52786d68304efd9336b6ad6a0de8689e8ed996618",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b120d0d1c8ea": {
+      "text": " （未使用： ",
+      "state": "machine_translated",
+      "source_hash": "6869fab518ea1f9554d0819d0300177abbf7782f7c53cc35e27a9125bf4034ff",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.03bd2cf30fd8": {
+      "text": "检测到 MacType",
+      "state": "machine_translated",
+      "source_hash": "f39670d89bc5092728553545ccda332a51b076a263c022987b8efa2f58a0d3dc",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.dd9626f74eff": {
+      "text": "MacType 可能导致性能问题，尤其在使用高回报率鼠标时。\n请在游戏时禁用它。",
+      "state": "machine_translated",
+      "source_hash": "f41c7117e52a287435df6c23a05d80197c329bab719fc05485fce807ff0b1e78",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e23b8cbb6283": {
+      "text": " （Flip Meter 关闭）",
+      "state": "machine_translated",
+      "source_hash": "7194e1a15ae229f475109a441f64e732936d6d14010fc69055bde34addbad555",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5fec5d817e6d": {
+      "text": "%.0f MHz",
+      "state": "machine_translated",
+      "source_hash": "5418db7f9b0387828f0e902b060fcc446b6fc1cb4c256eee1b633beeae86374c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.40a5749cd8bb": {
+      "text": "GPU 频率：%s",
+      "state": "machine_translated",
+      "source_hash": "0434238374f2634b4ea60d3ec276d201e7b789a3d2787e2256b56df2ae0837bb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4fbadd2cf0ba": {
+      "text": "CPU 频率：%s",
+      "state": "machine_translated",
+      "source_hash": "cd47b7cb314cf616297c6105eab03e935daa3e57b5ad4cea762aa53bd5499fab",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0081a9005f81": {
+      "text": "%H:%M",
+      "state": "machine_translated",
+      "source_hash": "69ac0bdaa0a011e2b55ec3ed39443e8485ea8a3417edb77275540c1df7d0d3d0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.23160d48cce4": {
+      "text": "%I:%M %p",
+      "state": "machine_translated",
+      "source_hash": "7908e1a34c4f5f1bafbd64043102040476fd027270bcbd2a04d72495a42cb8c0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.bd751c54216a": {
+      "text": "时间：%s",
+      "state": "machine_translated",
+      "source_hash": "8fcfbad50a673dd0e79ef2e671c115fd07a9eedc736011552b6a2c37aa848174",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.8b219cb5db91": {
+      "text": "Flip Meter（开发中）",
+      "state": "machine_translated",
+      "source_hash": "4c898de1e75c8d893951f021b599594d4a017fbeb8cb7e8bb054875bac0d92b0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.794b4ce81a77": {
+      "text": "由 AMD 驱动的 Flip Meter 为 FG Nvngx 替代项生成的帧安排显示节奏\n\n- 仅 AMD，需驱动支持\n- 仅在独占或无边框全屏下插帧\n- 支持 Anti-Lag 2",
+      "state": "machine_translated",
+      "source_hash": "1a601bdea7793343c72b0c7d90574fe258001fc85c94f91aa8a0be81a4949c08",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b81c00493257": {
+      "text": "驱动不支持 Flip Meter",
+      "state": "machine_translated",
+      "source_hash": "f302c01239f003fec2ba667ffbbd06b47ed1a84b2b13c0dee39277ffefdb87a4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9e1515354d93": {
+      "text": "生成帧所用的后端",
+      "state": "machine_translated",
+      "source_hash": "e8c46e0c51bdc36df17f939a0f7b8504e82729493731de336ee2037c305266c5",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ce069c758663": {
+      "text": "Flip Meter",
+      "state": "machine_translated",
+      "source_hash": "c48fd0191b771d27e21f023319755c5de67d1d9b0d5007cd523855fd2b969378",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.04aa54a33882": {
+      "text": "帧生成（Flip Meter）",
+      "state": "machine_translated",
+      "source_hash": "bef276ded606310ac05c2b44c474422c2aab096fa1371d07aaee1a9a8a95899d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2c979a0d23b2": {
+      "text": "启用##flipmeter",
+      "state": "machine_translated",
+      "source_hash": "cfb716bcf83c7389907046f292d8792d8f7d02a416e189ebe6a3f12fad803a9d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.00f075192fa0": {
+      "text": "倍率##flipmeter",
+      "state": "machine_translated",
+      "source_hash": "2e512fb831d3c4d6c4f2722612c983c97ee067e2f082b50caab37fd37f963c8f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3528c91bb0d9": {
+      "text": "每个游戏画面显示的帧数（INI：[FlipMeter] InterpolationCount）。\n上限由驱动能安排和替代项能生成的帧数决定。",
+      "state": "machine_translated",
+      "source_hash": "dc21cfa6be5ce3fcbb6d761b6deec049036402e4522d198e8001d1d898b92eb3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c6ad55b3c271": {
+      "text": "驱动调度：驱动未调度画面翻转（%08X，状态 %u）",
+      "state": "machine_translated",
+      "source_hash": "331b631bc3d6de4f03da7b7a744b80687e2fe0f619d9fa96df9ca055c7566609",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0239fa6eee7a": {
+      "text": "驱动未将游戏识别为直接输出到屏幕的全屏应用。请尝试独占全屏，关闭 Discord、Steam、Game Bar、RTSS 等叠加层和覆盖游戏的窗口。",
+      "state": "machine_translated",
+      "source_hash": "00346696a6717d15af0bf0dd15fdd30525b2a6c43ce7780ae6b23f5f9afce1c9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.128e5548add0": {
+      "text": "状态 7：驱动的窗口管理器未报告交换链窗口为全屏，\n窗口可能由 DWM 合成或显示在叠加平面。",
+      "state": "machine_translated",
+      "source_hash": "01b52d6cf6b8c29bc3f93a564ccf44f0caabe038d5788035d7b10a24d69799aa",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7e2d2cfc5ee2": {
+      "text": "驱动收到画面翻转，但没有可用的调度信息。",
+      "state": "machine_translated",
+      "source_hash": "0b889cf35a373effb06441fc64631a57159df75aa84dd01ef3842424473f06c0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f9b371fd10f3": {
+      "text": "状态 8：收到未经过 Flip Meter Present 的翻转，目标时间为 0，\n或生成的帧数超过设置。",
+      "state": "machine_translated",
+      "source_hash": "6299eaf7100a7c9afbdc9d6d54a3988692dc98ba3b3fc339324288952d69b35e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.78cf90c403af": {
+      "text": "驱动未为交换链配置调度。",
+      "state": "machine_translated",
+      "source_hash": "2f764589cebce9d563142dff0fb5be3a7317db56294143f801dc8f01d277408c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.371f363fe1ab": {
+      "text": "驱动尚未报告画面翻转。",
+      "state": "machine_translated",
+      "source_hash": "61d0d466d3201145577e21471edb3ee74e6c74e0d3214644c08701ced3bf5ee8",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2f3445538abe": {
+      "text": "驱动调度：%s，%uX",
+      "state": "machine_translated",
+      "source_hash": "4174e87493dafed4abb89ba8f0ca1f0bbb6c5b3f021f7bd2a41a1613f25f9154",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.447bcef3f080": {
+      "text": "自适应模式",
+      "state": "machine_translated",
+      "source_hash": "e4d99bc5cebf59e43bb6dcc336a1c38b905e2def18305abffedef0641d29ad28",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c9ea8d112e54": {
+      "text": "帧索引模式",
+      "state": "machine_translated",
+      "source_hash": "c608a7c0d7f4a68650de744643390154f0c2f6dc9baafe97714b6f98c548c847",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.91d73eeec9f0": {
+      "text": "AMD 驱动通过 Flip Meter 控制生成帧的显示时机。\n自适应模式沿用 FSR，可调度一帧；\n帧索引模式可调度多帧。",
+      "state": "machine_translated",
+      "source_hash": "8729835f4d81e1c9e0fd8243b1ecc76e3edc2c729495b8cb584f17c91afc0b81",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.93f0add8ed20": {
+      "text": "驱动调度：未生成帧时关闭",
+      "state": "machine_translated",
+      "source_hash": "1b58e42bd7de0b8b3c3cf4a0ecedfd3a88167cef4e9dc0da4266c0caa297673b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.92e29566c571": {
+      "text": "帧生成已关闭，或游戏未提供帧生成输入，\n例如在菜单和加载画面。",
+      "state": "machine_translated",
+      "source_hash": "32389c3544855027cc14727db667f68b3b43373f68126e35aab053a5a14ef5b9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c9fc5e865df4": {
+      "text": "驱动调度：已关闭，只显示游戏原生帧",
+      "state": "machine_translated",
+      "source_hash": "4bd1531c1995362ac174a0762ab77527515df5be2bdef151794fd606947c52c2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.328c5cff63c3": {
+      "text": "需要独占全屏或覆盖整个屏幕的窗口",
+      "state": "machine_translated",
+      "source_hash": "9a693c37e6c2e6ed662b0b932b00b9cfb909e28bdf96cac55a714c434974ec17",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2bbf1965c0be": {
+      "text": "驱动拒绝此配置：%08X，状态 %u",
+      "state": "machine_translated",
+      "source_hash": "55412eb3a67eb23365642be075b79282ed2bdae9d131d61970cc32a84c09bccb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.97dd2d3b73e8": {
+      "text": "驱动最高支持 %dX，帧生成替代项最高支持 %dX",
+      "state": "machine_translated",
+      "source_hash": "0325eb9922b8a46373b123c7f3643eea6f9245ed6e6de9fcfa580212e588fe49",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c4387e776a7e": {
+      "text": "AMD 驱动默认仅调度到 2X，更高倍率需要设置注册表。\n下方按钮会在游戏 EXE 旁生成 .reg 文件。\n运行该文件后重启电脑。",
+      "state": "machine_translated",
+      "source_hash": "14fc1e3dc3e052a5d40cf8acc4d1b5fc9d9bc33cfc8364b3ee798f16fd0a3b60",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c0104c2d9bbe": {
+      "text": "创建 .reg 文件##flipmeter",
+      "state": "machine_translated",
+      "source_hash": "d08ce08fcd0400ac7193f17dd681b1e1ffd2e5ffb9145acc5d9be688656c79a3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f3e6ebef191d": {
+      "text": "将 GPU 驱动项 HKLM\\SYSTEM\\CurrentControlSet\\Control\\Class\\{{4d36e968-e325-11ce-bfc1-08002be10318}} 下的 DWORD 值 Gmx_DriverFramePacingMaxGenFrames 设置为 {}（{}X）。",
+      "state": "machine_translated",
+      "source_hash": "67bb041b06664107789bd6df81bc64c6560b515343ee89167194354fc556e04d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b593e52038a2": {
+      "text": "已保存 %s",
+      "state": "machine_translated",
+      "source_hash": "a1feb3dcb35010a7fb607d23f74714c7a772b5e058e64ca202a08ed8bbd2c001",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.aa3c49f07b84": {
+      "text": "双击该文件并允许更改（需要管理员权限），然后重启 Windows。文件内附撤销方法。",
+      "state": "machine_translated",
+      "source_hash": "a70c222eecb58c4cd026931ad2b1758a846805ed390fd28d385d45838ea48bdb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.70d5aa858afa": {
+      "text": "无法创建：%s",
+      "state": "machine_translated",
+      "source_hash": "14110a1bcc42ca650a2d3c06deae67fe977f9d3fe67385bfd796498e83e65d7b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.42a18699b45f": {
+      "text": "翻转无 HUD 画面",
+      "state": "machine_translated",
+      "source_hash": "d97ca11348d89bc6accacef41a4fe0d5e255c72a3f68d05c977f961069990bee",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ff643b6b25cb": {
+      "text": "翻转无 HUD 纹理。\n游戏也可通过 Opti.Hudless.Flip 参数请求此操作。",
+      "state": "machine_translated",
+      "source_hash": "c4252653cd27dc8bd14fb3958b425428713fba027ae574e9846bdfcdc213b575",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.81e4887f9a34": {
+      "text": "从画面中移除 UI 纹理，重建无 HUD 画面。\nFSR-FG 只能以这种方式获取 UI，DLSSG 则直接接收 UI 纹理。",
+      "state": "machine_translated",
+      "source_hash": "11a947b975942ed2056b8c9874b92afe9722d188c5f0a5b334f1a10e0d921715",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.26a0ee53a4ac": {
+      "text": "GB 版本：%d.%d",
+      "state": "machine_translated",
+      "source_hash": "eb7add426bbe8c34ae4dfde4f352a334697253b6e629b8f26429a6d4f8b8f573",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e4905a6c2558": {
+      "text": "模拟 HDR",
+      "state": "machine_translated",
+      "source_hash": "795922f953efd974927449f9dba3981251d6059e3c332b6fcdb393bc068c2dd5",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.232efef7524d": {
+      "text": "启用##fakehdr",
+      "state": "machine_translated",
+      "source_hash": "de25d0a8fa8b9fafebd439e6933f36c50c78a1cbf44eb73cecc511331853d56a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.491db7e2958f": {
+      "text": "用于 SDR 屏幕的效果：柔和的对比度曲线加少量局部泛光，源自 ReShade 的经典 FakeHDR 着色器。\n\nD3D11 或 Vulkan 游戏使用 DX12 超分器时，该效果最后执行，排在 F5LUT 和神经渲染之后。其他情况在锐化之后、F5LUT 之前执行。\n游戏采用线性 HDR 渲染时也能使用：在显示色彩空间应用，保留超过白点的高光。\n\n原生路径会跳过 HDR10（PQ），因为该效果需要线性或显示空间值。\n\nVulkan 输出需要游戏未开启的存储写入功能时，会跳过此效果。",
+      "state": "machine_translated",
+      "source_hash": "0cb73b0adada82c92fdb551b1917023d70091783ef54ca38226fd4742627cf4b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7548ab52c3d1": {
+      "text": "强度",
+      "state": "machine_translated",
+      "source_hash": "848e96567d6b48d54c0b53017bd6123cefa97d6e0fab0f14c621ec3fd92178f4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d3a5ab25f3b5": {
+      "text": "重置##fakehdrpower",
+      "state": "machine_translated",
+      "source_hash": "7cfb1e8621bcc4e075bcaa1fa06592749f873a28820f0506ce597495f0918b8b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.88708bb444da": {
+      "text": "对比度曲线的强度。着色器默认值为 1.3，越高效果越明显。",
+      "state": "machine_translated",
+      "source_hash": "cd15c20747a454942862f89b9be752176bde31bd9310a44bd61e55d1a5389e9c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.74b4549ce9f3": {
+      "text": "半径 1",
+      "state": "machine_translated",
+      "source_hash": "745d22a5bb00becef46f9382145b7b946b2915a1bbb74fc0c5aa730ef9db9a5c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b0381e2d468f": {
+      "text": "重置##fakehdrradius1",
+      "state": "machine_translated",
+      "source_hash": "80357d01ac2db450f3f8a7d4ee9cc5c4051b7648ec12484bb81574b73dc4dd49",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.bef5147a6448": {
+      "text": "半径 2",
+      "state": "machine_translated",
+      "source_hash": "84977278ccf73dc48f9b921b347e485fb90a3d0659b0e2b24f5707df4e833652",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.9a44b517d732": {
+      "text": "重置##fakehdrradius2",
+      "state": "machine_translated",
+      "source_hash": "eded6944666f73e9ac61aaa701487ee4651410ad4bcb0b27c3beba49b23222ba",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.179f46dc4791": {
+      "text": "两个泛光环的像素半径，默认分别为 0.79 和 0.87。效果取决于两环之差，拉开差值会使泛光更明显。",
+      "state": "machine_translated",
+      "source_hash": "030a9c433a043dc3fd92a94bc3cc0d019836d8f8a5473b7480245b7aeae150f9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.11e7a7424479": {
+      "text": "神经锐化（BaBa）",
+      "state": "machine_translated",
+      "source_hash": "98a75b2e59142dab9a659a15bd0cf3184369545140b738c247a0efde1c79aeb9",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.123ca6f06f5b": {
+      "text": "使用小型神经网络锐化（Barbatos Neural Sharpening）。\n\n只锐化亮度，不改变颜色、锯齿边缘或亮点。\n\n锐度 0.5 为原 ReShade 着色器的默认值。",
+      "state": "machine_translated",
+      "source_hash": "45b029a160c2fe65efc5ae561b75d6e82ed83667c6618f0f634988cb0f85c208",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.74572a1ed988": {
+      "text": "OptiSharpen",
+      "state": "machine_translated",
+      "source_hash": "4d02a5e239cf97315c2f2a5d4c9ed6dab5871d5049a0b80bb8a6408a2e60f3c4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c5d74f4737d4": {
+      "text": "为 OptiScaler 训练的小型神经网络。\n仅锐化亮度，SDR 与 HDR 下效果一致。",
+      "state": "machine_translated",
+      "source_hash": "80315d0e0b502f4ecd3abb31934ed518d84c89f0d9917abb6f12f4d104dc23cd",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7df3c9ca542e": {
+      "text": "神经渲染后锐化",
+      "state": "machine_translated",
+      "source_hash": "b70292f07d45f60fd1459eb41d52c2f733f64ae5b8efad8f14ff77ac2470b62d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3cd45ccbcc84": {
+      "text": "开启：锐化神经渲染的结果，在 NR 后置 LUT 和放大镜之后执行。\n关闭（默认）：在神经渲染前锐化超分画面，NR 可能减弱锐化或加重光晕。\n\n仅适用于 D3D12 游戏和 Optical F5Low。D3D11 和 Vulkan 下仍在神经渲染前锐化。\n「最终画面」或延迟 DLSS 下，NR 不在超分器处运行，此选项无效。「在超分前运行」也不适用。",
+      "state": "machine_translated",
+      "source_hash": "dd10ca38664cd0c0a139b68b71dabbeba94733ccc6471281cb17af3ccf027f90",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5e0ead80cce7": {
+      "text": "仅支持 D3D12，此游戏未使用 D3D12",
+      "state": "machine_translated",
+      "source_hash": "1b795378c5925c20957a98f4a6cae753e15b6c1d36675071edfe6693d2d8cf67",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cf57861fa88a": {
+      "text": "OptiSharpen 调试视图已开启",
+      "state": "machine_translated",
+      "source_hash": "6d204bf105d6867c22bbc42f5e15d893959aa833de625c085c38e7d749b6c570",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4218becdf9b0": {
+      "text": "OptiSharpen 参数",
+      "state": "machine_translated",
+      "source_hash": "a2071746b57f06625093463e0e1126baf4bc392443eaf98ffbb1f8885379b538",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.81dc2f1ae003": {
+      "text": "清晰（fp32）",
+      "state": "machine_translated",
+      "source_hash": "3a66c680f2e7b0b0578e50819ca91e57e4769f9940784783620b64b99514ac2f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d594a9a304ae": {
+      "text": "自然（打包 fp16）",
+      "state": "machine_translated",
+      "source_hash": "70300b792f80b6c4327e32f0998483aa40a25010f16456a27462076d6a631c36",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.b4c678a17f8d": {
+      "text": "自然（fp32）",
+      "state": "machine_translated",
+      "source_hash": "162442b2dce0725b44cb8f0e6cc9f5872855157f69c813a1dacb9c1280214bc1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6bad0532843c": {
+      "text": "清晰（打包 fp16）",
+      "state": "machine_translated",
+      "source_hash": "3b100b934618581cc0463c00a2b78b0f03c01db666a04d171fbc4e31ad5eb802",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.68c2cc7f0cea": {
+      "text": "模型",
+      "state": "machine_translated",
+      "source_hash": "5e2c614c23f02239bc03c6c04fcb681950f9e72bf8fdff6be79c79841cbb10c0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c2823425c409": {
+      "text": "自然：均衡细节\n清晰：强化细微纹理\n\n打包 fp16：同一预设使用半精度，在 DX12 和 Vulkan 下更快。\nDX11 始终使用 fp32。",
+      "state": "machine_translated",
+      "source_hash": "aaa30241dda0595dc7002fead46f8a6c57d9719873e43b697a47e451c9b4acd4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.8198c098dbc9": {
+      "text": "变化幅度",
+      "state": "machine_translated",
+      "source_hash": "9945395cf54244812daf57a21b1bdb93856ff0a3df9317e8b838acd780d30c7f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.45e118d0563e": {
+      "text": "正常",
+      "state": "machine_translated",
+      "source_hash": "a7248eeb45eb1ce247f81693283e22e8b39e8a50890cecd22d02e75025547d90",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.13ebd096499a": {
+      "text": "锐化变化图",
+      "state": "machine_translated",
+      "source_hash": "f9231aa4968c59a89f7c96f6c5e6596a2efa5c590d4d3e05e6bc9223ee04fe42",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6a158bc43efa": {
+      "text": "正常：锐化后的画面\n锐化变化图：以 0.5 灰为基准显示相对亮度变化\n变化幅度：|相对亮度变化| × 4",
+      "state": "machine_translated",
+      "source_hash": "b53ae8f0749db60fb38fcd489140dc091e5eac282fb95d131993f6ab35160745",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.407c72147117": {
+      "text": "开启：将最终画面限制在 [0, 1]。\n关闭（默认）：保留 HDR／广色域数值。",
+      "state": "machine_translated",
+      "source_hash": "0dced07c6792f639459ce561d0142eb1a81006b7f82423faaa407c77fc06b608",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2ab7a1b57d86": {
+      "text": "重置 OptiSharpen 参数",
+      "state": "machine_translated",
+      "source_hash": "29f890502184bd64038ae3c172e2a5f88c6fd2b574afa4ed978f64e49985dee4",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cbb219fbc4f5": {
+      "text": "神经锐化（BaBa）调试视图已开启",
+      "state": "machine_translated",
+      "source_hash": "5fd7ae9a3c6e6eaaf445d3a194f5b8d1c5051d7abb9060ab7fe10d559d6aec31",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.859fc708ca4e": {
+      "text": "神经锐化（BaBa）参数",
+      "state": "machine_translated",
+      "source_hash": "7d1632e3ae21274f5b24daf4757801c956f3a9dcb76ef253a5fd340c821f54bb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ab06d6f2412f": {
+      "text": "模型 A（标准）",
+      "state": "machine_translated",
+      "source_hash": "89ee73c23e27896bde1e80dee30f93eb3306f2cf9c852aa69effa80d0a0a74f2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.40a32fa391ab": {
+      "text": "模型 B（边缘增强）",
+      "state": "machine_translated",
+      "source_hash": "9e986b058a81fb8f22b0d68273894cf7f4a6df35959e14da496ecd055a83506b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.5ac09d4c7144": {
+      "text": "模型 A：标准锐化\n模型 B：更突出边缘",
+      "state": "machine_translated",
+      "source_hash": "96c9cf8d216e002682715a52abe99f7ca7f7e96c4361f99c7e25b3173419799e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.51c4a1ef7eba": {
+      "text": "边缘响应",
+      "state": "machine_translated",
+      "source_hash": "307663180d650327174bbdba4d3fc4bbc4b5d498f53a5e07e1598f39b24154ec",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.fe22bb541d2c": {
+      "text": "设置边缘的锐化方式。\n\n低于 0 减弱边缘锐化，高于 0 增强边缘锐化，0 对所有区域同等处理。",
+      "state": "machine_translated",
+      "source_hash": "c1ac065e003b4286bcaa077500f2ec6eb917c130a6f47b8eaeb0c772bde3791e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a16ce3d52e6e": {
+      "text": "网络响应图",
+      "state": "machine_translated",
+      "source_hash": "5f3c8a86c5ec805cb2b398cb7828b30890fe3d4a98102d0f9bbe466a545cca97",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.8746900e9bb3": {
+      "text": "正常：锐化后的画面\n锐化变化图：显示增加量，纯灰表示无变化\n网络响应图：显示网络认为需要锐化的区域",
+      "state": "machine_translated",
+      "source_hash": "3af547d24cdc3e9d1eb7a9b0c04873d03a4f7140af48abada6bd6e93086a0031",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.bb30ffe26e00": {
+      "text": "开启：将最终画面限制在 [0, 1]。\n不设置时默认关闭，因为声明 SDR 的游戏也可能输出超过 1 的数值，开启会截去这些数值。",
+      "state": "machine_translated",
+      "source_hash": "c8e244516ed4df3a15d07dfc78df9756e6619304bd298e83e7565da1b92d2a3c",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.8f46241bbdc5": {
+      "text": "重置神经锐化参数",
+      "state": "machine_translated",
+      "source_hash": "e68993a3b5eb96ea44cc715dcf8d96e9294482d5b6ba18c919878f33796008fe",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.139610e4b491": {
+      "text": "开启：将最终画面限制在 [0, 1]。\n\n防止锐化过冲导致亮边或负色值。\n建议在 LDR 流程使用；HDR 下是否启用取决于色调映射。\n\n不设置时由 OptiScaler 根据超分器的 HDR 标志决定（SDR 开启，HDR 关闭）。",
+      "state": "machine_translated",
+      "source_hash": "5cc1fcee6bfee3a10ec332a83b7e9ad54719d514ec5e156a11d73ee228de5a73",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0f300238308a": {
+      "text": "Mitchell-Netravali 三次滤波（B=C=1/3）。\n每轴采样四次，倍率 2 倍或以上可能产生混叠。",
+      "state": "machine_translated",
+      "source_hash": "52c66bb0e20acbd215c90083ac3bd144923c6a42bd98577d1b8efc11ac4ac89a",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7d57e50aee93": {
+      "text": "面向 EWA（径向）的 Robidoux 三次滤波。\n较新，略柔，采样范围较宽， ",
+      "state": "machine_translated",
+      "source_hash": "72c313a9e7028232f8c51592b61608c41c8ae676c3498710fea08673a119ad6d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.80738b1adeb4": {
+      "text": "面向 EWA（径向）的 Robidoux 三次滤波。\n较新，略柔；采样范围较宽，缩小倍率越高开销越大。",
+      "state": "machine_translated",
+      "source_hash": "fb31cec3be28dca4df57c69694ac6eca8aec3909ab25510a90f5ae11d4453486",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d7beedd6726b": {
+      "text": "缩小倍率越高开销越大。",
+      "state": "machine_translated",
+      "source_hash": "c440c58c5ead71a23102086d7360a64281e09a38d9a5c053e57fd451463f7ea1",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.c1dea7a3ab4a": {
+      "text": "GPU：由驱动读取温度、热点、功率、频率，由 Windows 图形引擎计数器读取使用率。CPU 温度来自 HWiNFO、MSI Afterburner、Core Temp 或 AMD APU 驱动。CPU 使用率来自 Windows CPU 时间；频率来自 Windows PDH 计数器，Proton 下来自 /proc/cpuinfo。",
+      "state": "machine_translated",
+      "source_hash": "270d0a3f1e8cb372df84eb682886815e2322d5937f3a9dd3e6e539758d163846",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.11aaea5c12ee": {
+      "text": "FpsOverlayHardware",
+      "state": "machine_translated",
+      "source_hash": "b872b1859e6167bef253dfaac1961ed16922a24d8ca7d1cfb734179a11215650",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.4012b6cb63a2": {
+      "text": "GPU 频率",
+      "state": "machine_translated",
+      "source_hash": "dbfbfc18bd6e8d25be6b7751c32787eecd63012f1a36fe7f99d3e28aa03c31e2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.7a5fc73a3155": {
+      "text": "驱动报告的图形核心当前频率（NVML／NVAPI、ADL，或 Proton 下的 amdgpu hwmon）。开启后显示在 GPU 行末。",
+      "state": "machine_translated",
+      "source_hash": "9dc2b66958a7212614cc41b08ae93a261c3b577abb909cce44a30df651f40fcb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.02f21000f74f": {
+      "text": "CPU 频率",
+      "state": "machine_translated",
+      "source_hash": "d65304ac8c1015cb8e39c5043f0aaa45aec2faaae7e2bb6a166863a2f82a041b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.cffc3e983be5": {
+      "text": "整颗 CPU 的有效频率，含加速。来自 Windows PDH 计数器、HWiNFO、MSI Afterburner、Core Temp、AMD APU 驱动，或 Proton 下的 /proc/cpuinfo。开启后显示在 CPU 行末。",
+      "state": "machine_translated",
+      "source_hash": "3a600ef578905cf83431de07a04122a815124438db9c5f2518c25f6bac88a3ee",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e0576ab8b008": {
+      "text": "12 小时制",
+      "state": "machine_translated",
+      "source_hash": "d05ce7a3ec186f9be5ad31f8a368f401742ead40d7a6de983c8a3b32132a2cbb",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.d181a734f541": {
+      "text": "24 小时制",
+      "state": "machine_translated",
+      "source_hash": "e63f281fd78f218152633f6e35ab4752ba88b7be90f1f5b995ceed5a4a78d7cd",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.f4f4473df8cb": {
+      "text": "禁用",
+      "state": "machine_translated",
+      "source_hash": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.04f6b3ea183e": {
+      "text": "时钟",
+      "state": "machine_translated",
+      "source_hash": "93ff9273de4b131b4cc3187f9d59229bf3e2c50626cbc733f6e44e3cd7b47d25",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.2303018805cc": {
+      "text": "在叠加层底部居中显示本机时间。需要「简洁」或更高档位。",
+      "state": "machine_translated",
+      "source_hash": "d8fb0fd49a942412c8e64ac5049776f9db39c1565525b9b78b2d8d21b5d216b0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0ef2decebdb3": {
+      "text": "游戏默认",
+      "state": "machine_translated",
+      "source_hash": "318ba508b7b84e7cc181b970fdccda5639fe38020f66d25fd9aeb9455b8913de",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ea2adb72e65f": {
+      "text": "呈现模式",
+      "state": "machine_translated",
+      "source_hash": "c79882ffeb02fbd9ececb7c659e0725f0e92935ef279b81217c42c74c17e848f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.aa461fdf33ae": {
+      "text": "覆盖游戏的 Vulkan 呈现模式；游戏重建交换链后生效。\n\nImmediate：无垂直同步，可能撕裂。\nMailbox：无撕裂，最新帧替换待显示帧。\nFIFO：垂直同步。\nFIFO Relaxed：垂直同步，低于刷新率时可能撕裂。\nFIFO Latest Ready：垂直同步，每次刷新显示最新就绪帧。\n\n超过刷新率时，Mailbox 和 FIFO Latest Ready 可能丢弃生成帧。\n设定后 F5Low 沿用此模式，不应用自身的关闭垂直同步规则。\n仅列出显示器支持的模式。Vulkan 桥接不使用这里的选项，而使用 D3D12 垂直同步设置。",
+      "state": "machine_translated",
+      "source_hash": "d8e505db2451836d3f82c1bf51f3958fb47a2886090b119e89569d2871b91aca",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.3c27e842bb19": {
+      "text": "游戏的呈现模式：%s",
+      "state": "machine_translated",
+      "source_hash": "580f9fc9a1fdae91f6ba59056c46ee330fa52d9e395cfb226ec4e7a7dc3d3816",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.bfa53181eec1": {
+      "text": "FakeHDR",
+      "state": "machine_translated",
+      "source_hash": "de4ca96eb782ca6026192b45bbf9bbbf37fdae643c933b8ec961ea5c560ec405",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e0e73aaa8679": {
+      "text": "F5Low：模拟 HDR",
+      "state": "machine_translated",
+      "source_hash": "a5183b4b40a971cbd6cd82b3332f272a56d00ac5369597856541e6424d88f21b",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.26bd9f62108f": {
+      "text": "使用游戏深度（{}x{}，子矩形 {}x{}，位置 {},{}）",
+      "state": "machine_translated",
+      "source_hash": "bb3a9ba213ea6d83f217ece368e98f7c77c732559fdb9d5adb0085c4414bf940",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0231e272668d": {
+      "text": "无深度（游戏调用未提供）",
+      "state": "machine_translated",
+      "source_hash": "2d708cc00950e1ed7318f23de6741331c278ff4159c819fbf0ac72cd21a8168e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.e55b4fa5e472": {
+      "text": "填补无法匹配的运动##motionfill",
+      "state": "machine_translated",
+      "source_hash": "fbba5c5eacad1303984fe96bbfca4ad75f282887be210f79682fa41c28efaf68",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.00e0ede5b88e": {
+      "text": "刚进入视野的区域使用相机运动。在没有深度的游戏中， ",
+      "state": "machine_translated",
+      "source_hash": "300ce9e71e693462bf166506f508a6d0dd473e0e11a5c007de8d2e2b8c1f8f1f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1050d12f3915": {
+      "text": "刚进入视野的区域使用相机运动。在没有深度的游戏中，也会替换未通过双向检查的运动（约 0.2 ms）。",
+      "state": "machine_translated",
+      "source_hash": "58ea817b19b221a601244788cf9836e555f5db5eeedd4d0c13efed6434ea0ee0",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.0fafe61c30b5": {
+      "text": "也会替换未通过双向检查的运动（约 0.2 ms）。",
+      "state": "machine_translated",
+      "source_hash": "c5d1abae5a51ae9f66ea6f1e8a2adac943e1a3ee6dd06751c89284c0a02b077e",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.ba3d08afc67c": {
+      "text": "\n相机部分需要相机模型，但当前光流设置已将其关闭， ",
+      "state": "machine_translated",
+      "source_hash": "bcfc2280413a2934410c0d2dcb81d0025a1d4eea84dc7b9766183c2c82d4785f",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.6a82ddf9db2a": {
+      "text": "\n相机部分需要相机模型，当前光流设置下模型关闭，此部分未运行。",
+      "state": "machine_translated",
+      "source_hash": "292449d234e04300ff2d430492fa012b57f67677a634cc2712e6505d525c0cf3",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.545fff816bcc": {
+      "text": "此部分未运行。",
+      "state": "machine_translated",
+      "source_hash": "7563cca18ec739527cbb35b626622f0ea1c944f72d1a4d2aace2223c8f3de4b2",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.779f4a9b5153": {
+      "text": "正在切换 NR 位置：「最终画面」即将启用。",
+      "state": "machine_translated",
+      "source_hash": "836e090e7673ce4d012a8e6c98916619b576088865250d84723fb3caea45db50",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.1e63489d1a40": {
+      "text": "神经渲染的 Optical F5Low 运动正在等待游戏的 DLSS（已启用「最终画面」）。",
+      "state": "machine_translated",
+      "source_hash": "f9e408700c8de370b68c373d7638e6ecbea1c5d016a96e1ae573139ecd689c44",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.174dd9f9c6d0": {
+      "text": "「最终画面」不通过此交换链桥接运行。",
+      "state": "machine_translated",
+      "source_hash": "3da72c60579cf7f26f319c88f2d4f88d7bc616ae6920b22e888e79fe557d5679",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
+    },
+    "ui.auto.a58ab175c35c": {
+      "text": "正在将 NR 应用到最终画面（Optical F5Low 运动）。",
+      "state": "machine_translated",
+      "source_hash": "272807a8140db6d60c71958b9b26ef4bfc3a14a735d797840629e6246881a360",
+      "note": "AI translation or exact-source translation-memory reuse; not human reviewed"
     }
   }
 }

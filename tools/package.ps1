@@ -7,8 +7,8 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $repo = [IO.Path]::GetFullPath((Split-Path -Parent $PSScriptRoot))
-$hybridArchiveHash = '3e735f825b85872d20c35c0d75404c1a28b7b6e11ca28ef06243a18225191037'
-$hybridArchiveUrl = 'https://github.com/wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass/releases/download/v0.7.5-nr-fixes/OptiScaler-DLSSNR-v0.7.5-nr-fixes.zip'
+
+
 $f5lowArchiveHash = 'd382e42ab71d56b9bb9a23029e7e81e87073e6d8833e399c05c4dd98b3f76d86'
 $f5lowArchiveUrl = 'https://github.com/janblade/f5low-fg/releases/download/v1.1.0.210/f5low-kit-1.1.0.210%2B411fa03.zip'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -197,10 +197,10 @@ if ($LASTEXITCODE -ne 0 -or -not $submodules -or @($submodules | Where-Object { 
 # The localized checkout may differ only where localization was intentionally applied.
 # Packaging and project staging logic are immutable audited inputs.
 $upstreamPackager = Join-Path $SourceRoot 'package_release.ps1'
-$hybridFetcher = Join-Path $SourceRoot 'get_hybrid_assets.ps1'
-Assert-Hash $upstreamPackager 'f9fe902074d273bc9f35089581decefceb841172da219df98a1bdfe46a0684cc'
-Assert-Hash $hybridFetcher '5fcd0c8018c1030e63e664d5df56e9a757bdafda77df688354cd4527e90172b1'
-Assert-Hash (Join-Path $SourceRoot 'OptiScaler/OptiScaler.vcxproj') 'd233b971a7ff51e770c3c4e78e506feb5b002401f352fa52bc7745e12018e06a'
+
+Assert-Hash $upstreamPackager '13eb4fb5b4c2c194cfb934b7fb179de8f5b7bbaae710bc5054cf4dae1db72ec2'
+
+Assert-Hash (Join-Path $SourceRoot 'OptiScaler/OptiScaler.vcxproj') '3f3c3ecfdd61bdc5d7866c86b45f24e3b7425d0b3e5f117629375cb09d5d6f40'
 $buildEvidencePath = Join-Path $repo 'reports/build-evidence.json'
 Assert-Leaf $buildEvidencePath
 $buildEvidence = Get-Content -LiteralPath $buildEvidencePath -Raw | ConvertFrom-Json
@@ -227,16 +227,7 @@ foreach ($required in @('README.zh-CN.md', 'UPSTREAM.md', 'Localization/OptiScal
 New-Item -ItemType Directory -Path $OutputDir | Out-Null
 $work = Join-Path $OutputDir '_package-work'
 New-Item -ItemType Directory -Path $work | Out-Null
-$archivePath = Join-Path $work 'hybrid-source.zip'
-Invoke-WebRequest -Uri $hybridArchiveUrl -OutFile $archivePath
-Assert-Hash $archivePath $hybridArchiveHash
-Assert-SafeArchive $archivePath
-$hybridScratch = Join-Path $work 'hybrid-assets' # Must not exist when the upstream helper starts.
-Invoke-PinnedPowerShellScript $hybridFetcher @('-Destination', $hybridScratch, '-Archive', $archivePath)
-$hybridManifestPath = Join-Path $hybridScratch 'asset-manifest.json'
-$hybridManifest = Get-Content -LiteralPath $hybridManifestPath -Raw | ConvertFrom-Json
-if (@($hybridManifest.files).Count -ne 15) { throw 'Expected exactly 15 verified hybrid assets' }
-$f5lowArchivePath = Join-Path $work 'f5low-kit-1.1.0.208.zip' # CI staging filename only; actual kit is pinned above
+$f5lowArchivePath = Join-Path $work 'f5low-kit-1.1.0.210.zip'
 Invoke-WebRequest -Uri $f5lowArchiveUrl -OutFile $f5lowArchivePath
 Assert-Hash $f5lowArchivePath $f5lowArchiveHash
 Assert-SafeArchive $f5lowArchivePath
@@ -244,9 +235,9 @@ $f5lowAuditPath = Join-Path $work 'f5low-kit-audit.json'
 & python (Join-Path $PSScriptRoot 'f5low_kit.py') --archive $f5lowArchivePath --manifest $f5lowAuditPath
 if ($LASTEXITCODE -ne 0) { throw 'Pinned F5Low kit verification failed before upstream extraction' }
 $packageVersion = "$version-cn-$($cnCommit.Substring(0, 12))"
-$packageArguments = @('-Version', $packageVersion, '-SkipBuild', '-F5LowKit', $f5lowArchivePath, '-F5LowKitSha256', $f5lowArchiveHash, '-HybridAssetsDirectory', $hybridScratch)
+$packageArguments = @('-Version', $packageVersion, '-SkipBuild', '-F5LowKit', $f5lowArchivePath, '-F5LowKitSha256', $f5lowArchiveHash)
 # The unchanged audited packager checks Intel's signature/version and both auto
-# defaults before returning. The kit matches the upstream 0.1.40 release.
+# defaults before returning. The kit matches the upstream 0.1.42 release.
 # No NVIDIA runtime inclusion or license-acceptance switches are forwarded.
 Invoke-PinnedPowerShellScript $upstreamPackager $packageArguments
 $sourceZip = Join-Path $SourceRoot "release/OptiScaler-DLSSNR-F5-$packageVersion.zip"
@@ -261,18 +252,6 @@ $f5lowManifestPath = Join-Path $work 'f5low-kit-manifest.json'
 if ($LASTEXITCODE -ne 0) { throw 'F5Low final stage/default verification failed' }
 $f5lowManifest = Get-Content -LiteralPath $f5lowManifestPath -Raw | ConvertFrom-Json
 
-# Preserve the source archive's license and notices as well as the upstream runtime licenses.
-$archive = [IO.Compression.ZipFile]::OpenRead($archivePath)
-try {
-    $license = @($archive.Entries | Where-Object { $_.FullName -eq 'LICENSE' -and $_.Name })
-    if ($license.Count -ne 1) { throw 'Pinned hybrid source archive is missing its LICENSE' }
-    $notices = @($archive.Entries | Where-Object { $_.Name -and ($_.FullName -eq 'LICENSE' -or $_.FullName.StartsWith('Licenses/')) })
-    foreach ($entry in $notices) {
-        $destination = Join-Path $stage ('Licenses/HybridSource/' + $entry.FullName)
-        New-Item -ItemType Directory -Force -Path (Split-Path -Parent $destination) | Out-Null
-        [IO.Compression.ZipFileExtensions]::ExtractToFile($entry, $destination, $false)
-    }
-} finally { $archive.Dispose() }
 Copy-Item -LiteralPath (Join-Path $repo 'Localization/OptiScalerCN.ini') -Destination (Join-Path $stage 'OptiScalerCN.ini')
 Copy-Item -LiteralPath (Join-Path $repo 'README.zh-CN.md') -Destination (Join-Path $stage 'README.CN.zh-CN.md')
 Copy-Item -LiteralPath (Join-Path $repo 'UPSTREAM.md') -Destination (Join-Path $stage 'UPSTREAM.CN.md')
@@ -281,8 +260,9 @@ $metadata = [ordered]@{
     cn_commit = $cnCommit; package_version = $packageVersion; variant = 'downloader-only'; f5low_kit_included = $true;
     f5low_kit = $f5lowManifest;
     configuration = 'Release'; platform = 'x64'; toolset = 'v143'; msbuild_version = $buildEvidence.msbuild_version;
-    hybrid_archive_url = $hybridArchiveUrl; hybrid_archive_sha256 = $hybridArchiveHash;
-    hybrid_assets = @($hybridManifest.files); recursive_submodules = @($submodules);
+
+
+    recursive_submodules = @($submodules);
     binaries = @($buildEvidence.binaries); built_at_utc = $buildEvidence.built_at_utc;
     packaged_at_utc = [DateTime]::UtcNow.ToString('o'); game_runtime_validation = 'not performed by this workflow'
 }
@@ -295,12 +275,21 @@ foreach ($dll in @('OptiScaler.dll', 'nvngx.dll_dlssnr.dll')) {
     Assert-Pe64 (Join-Path $stage $dll)
     Assert-Hash (Join-Path $stage $dll) (Get-Sha (Join-Path $builtStage $dll))
 }
-foreach ($entry in $hybridManifest.files) {
-    Assert-Hash (Join-Path $stage ('OptiScaler/nvfp4/hybrid/' + $entry.path)) $entry.sha256
+$engineNames = @('NVFP4 (RTX 50)', 'INT8 (RTX 30+)', 'FP8 (RTX 30+)')
+$engineChecks = Join-Path $SourceRoot 'tools/engine_package_checks.ps1'
+Assert-Hash $engineChecks '0d13efce435b7ff5b37a99de5771cb44b7b3ef08e7a55fb874594fe3dbed8a24'
+. $engineChecks
+Assert-EngineStage -Stage $stage -SetNames $engineNames
+$engineBinary = Join-Path $SourceRoot 'x64/Release/nr_engine/nr_engine.dll'
+foreach ($name in $engineNames) {
+    $relative = "OptiScaler/nr_kernels/$name"
+    Assert-Hash (Join-Path $stage "$relative/set.txt") (Get-Sha (Join-Path $SourceRoot "OptiScaler/dlssnr/engine_sets/$name/set.txt"))
+    Assert-Pe64 (Join-Path $stage "$relative/nr_engine.dll")
+    Assert-Hash (Join-Path $stage "$relative/nr_engine.dll") (Get-Sha $engineBinary)
 }
 foreach ($required in @('LICENSE', 'README.md', 'TROUBLESHOOTING.md', 'INSTALL-DLSSNR.md', 'OptiScaler.ini', 'setup_windows.bat',
                        'setup_linux.sh', 'get_streamline.ps1', 'redist/streamline/manifest.json',
-                       '!! EXTRACT ALL FILES TO GAME FOLDER !!', 'Licenses/HybridSource/LICENSE')) {
+                       '!! EXTRACT ALL FILES TO GAME FOLDER !!')) {
     Assert-Leaf (Join-Path $stage $required)
 }
 # User-facing scripts must be the exact localized outputs, not stale staged originals.
@@ -332,7 +321,7 @@ $metadata['sha256'] = $zipHash
 $metadata['verified_archive_files'] = $entries.Count
 $metadata | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath (Join-Path $OutputDir 'build-metadata.json') -Encoding utf8
 [IO.File]::WriteAllText(($zipPath + '.sha256'), "$zipHash *$zipName`n", [Text.UTF8Encoding]::new($false))
-Copy-Item -LiteralPath $hybridManifestPath -Destination (Join-Path $repo 'reports/hybrid-asset-manifest.json')
+
 Copy-Item -LiteralPath $f5lowManifestPath -Destination (Join-Path $repo 'reports/f5low-kit-manifest.json')
 Write-Host "PACKAGE=$zipName"
 Write-Host "SHA256=$zipHash"

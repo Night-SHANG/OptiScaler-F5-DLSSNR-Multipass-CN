@@ -271,7 +271,7 @@ class InstallerAdapterTests(unittest.TestCase):
     def test_catalog_has_complete_display_inventory_and_retention_reasons(self):
         module = self.module()
         catalog = json.loads(module.CATALOG.read_text(encoding='utf-8'))
-        expected = {'setup_windows.bat': (154, 134, 20, 4),
+        expected = {'setup_windows.bat': (155, 135, 20, 4),
                     'setup_linux.sh': (76, 58, 18, 0),
                     'Streamlined_fetcher_windows.bat': (26, 24, 2, 3),
                     'get_streamline.ps1': (12, 12, 0, 0)}

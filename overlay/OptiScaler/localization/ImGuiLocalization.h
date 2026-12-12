@@ -77,12 +77,17 @@ inline std::string StatusReplacementValue(const std::string& source, bool userFo
 {
     return userFolder ? source : TextValue(source.c_str());
 }
-inline std::string StatusWeightsValue(const std::string& base, const std::string& a, const std::string& b)
+inline std::string StatusWeightsValue(const std::string& base, const std::string& a, const std::string& b,
+                                      const std::string& whyA = {}, const std::string& whyB = {})
 {
     auto text = TextValue(base.c_str());
+    const auto part = [](const std::string& name, const std::string& why) {
+        if (name.empty()) return TextValue("stock");
+        if (why.empty()) return name;
+        return name + TextValue(" (not in use: ") + TextValue(why.c_str()) + ")";
+    };
     if (!a.empty() || !b.empty())
-        text += TextValue(", weights A: ") + (a.empty() ? TextValue("stock") : a)
-             + TextValue(", B: ") + (b.empty() ? TextValue("stock") : b);
+        text += TextValue(", weights A: ") + part(a, whyA) + TextValue(", B: ") + part(b, whyB);
     return text;
 }
 inline std::string VulkanStatusValue(const std::string& source)

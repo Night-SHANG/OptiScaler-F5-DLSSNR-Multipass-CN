@@ -232,14 +232,13 @@ class BuildContractTests(unittest.TestCase):
 
     def test_packager_uses_fixed_downloader_only_upstream_contract(self):
         text = self.text('tools/package.ps1')
-        for token in ['package_release.ps1', 'get_hybrid_assets.ps1', 'HybridAssetsDirectory',
+        for token in ['package_release.ps1', 'tools/engine_package_checks.ps1', 'Assert-EngineStage',
                       "'-SkipBuild'", 'nvngx.dll_dlssnr.dll', 'nvngx_dlssnr.dll',
-                      'asset-manifest.json', 'build-metadata.json', 'SHA256SUMS.txt',
-                      'Assert-SafeArchive', 'Assert-StagedDependencies', 'HybridSource',
-                      '3e735f825b85872d20c35c0d75404c1a28b7b6e11ca28ef06243a18225191037']:
+                      'nr_engine.dll', 'set.txt', 'build-metadata.json', 'SHA256SUMS.txt',
+                      'Assert-SafeArchive', 'Assert-StagedDependencies', 'OptiScaler/dlssnr/engine_sets/']:
             self.assertIn(token, text)
         for forbidden in ['IncludeDlssFrameGeneration', 'AcceptNvidiaLicenses', 'IncludeAmpereMfg',
-                          'AcceptAmpereMfgLicenses', 'EnableRtx40Mfg', 'patchedPackagerText']:
+                          'AcceptAmpereMfgLicenses', 'EnableRtx40Mfg', 'patchedPackagerText', 'HybridAssetsDirectory', 'get_hybrid_assets.ps1']:
             self.assertNotIn(forbidden, text)
 
     def test_packager_includes_only_the_verified_upstream_f5low_kit(self):
@@ -274,11 +273,10 @@ class BuildContractTests(unittest.TestCase):
         self.assertNotIn("$pin = '" + PIN + "'", text)
         self.assertNotIn("$version = 'v0.1.32'", text)
         self.assertLess(text.index('Assert-UpstreamConfig $cfg'),
-                        text.index('Invoke-PinnedPowerShellScript $hybridFetcher'))
-        for fingerprint in ('f9fe902074d273bc9f35089581decefceb841172da219df98a1bdfe46a0684cc',
-                            '5fcd0c8018c1030e63e664d5df56e9a757bdafda77df688354cd4527e90172b1',
-                            'd233b971a7ff51e770c3c4e78e506feb5b002401f352fa52bc7745e12018e06a'):
-            self.assertIn(fingerprint, text)
+                        text.index('Invoke-PinnedPowerShellScript $upstreamPackager'))
+        contract = json.loads(self.text('upstream-contract.json'))['protected_files']
+        for path in ('package_release.ps1', 'OptiScaler/OptiScaler.vcxproj', 'tools/engine_package_checks.ps1'):
+            self.assertIn(contract[path]['sha256'], text)
 
     def test_build_import_exception_is_not_used_for_public_stage(self):
         text = self.text('tools/package.ps1')
@@ -292,8 +290,8 @@ class BuildContractTests(unittest.TestCase):
     def test_upstream_scripts_run_in_isolated_powershell_with_exit_checks(self):
         text = self.text('tools/package.ps1')
         for token in ['Set-StrictMode -Version Latest', 'Invoke-PinnedPowerShellScript $upstreamPackager',
-                      'Invoke-PinnedPowerShellScript $hybridFetcher', '-NoProfile -NonInteractive -File',
-                      'if ($LASTEXITCODE -ne 0)', 'Assert-Hash $upstreamPackager', 'Assert-Hash $hybridFetcher']:
+                      '-NoProfile -NonInteractive -File',
+                      'if ($LASTEXITCODE -ne 0)', 'Assert-Hash $upstreamPackager']:
             self.assertIn(token, text)
         self.assertNotIn('Set-StrictMode -Off', text)
         self.assertNotIn('& $upstreamPackager @', text)

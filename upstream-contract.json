@@ -2,7 +2,7 @@
   "schema": 1,
   "repository": "https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass.git",
   "branch": "main",
-  "baseline_commit": "257f2030e8e35b20790686aca1d8a1f0e2149694",
+  "baseline_commit": "6a873cca03d57f9887f6ecee9111d338a9d950b6",
   "normalizer": "cpp-structure-v1",
   "source_paths": [
     "OptiScaler/Config.cpp",
@@ -45,6 +45,9 @@
     "OptiScaler/dlssnr/DlssNr_ColourEncodingStatus.cpp",
     "OptiScaler/dlssnr/DlssNr_ColourEncodingStatus.h",
     "OptiScaler/dlssnr/DlssNr_DetailReuse_Vk.inl",
+    "OptiScaler/dlssnr/DlssNr_Engine.h",
+    "OptiScaler/dlssnr/DlssNr_EngineRouter.h",
+    "OptiScaler/dlssnr/DlssNr_EngineRules.h",
     "OptiScaler/dlssnr/DlssNr_ExposureAuto.h",
     "OptiScaler/dlssnr/DlssNr_ExposureAutoScan.cpp",
     "OptiScaler/dlssnr/DlssNr_ExposureAutoScan.h",
@@ -53,6 +56,7 @@
     "OptiScaler/dlssnr/DlssNr_ExposureScan.cpp",
     "OptiScaler/dlssnr/DlssNr_ExposureScan.h",
     "OptiScaler/dlssnr/DlssNr_ExposureScanCore.h",
+    "OptiScaler/dlssnr/DlssNr_ExposureScanGate.h",
     "OptiScaler/dlssnr/DlssNr_ExposureScanRecord.h",
     "OptiScaler/dlssnr/DlssNr_ExposureScanShape.h",
     "OptiScaler/dlssnr/DlssNr_ExposureScanSource.h",
@@ -60,6 +64,9 @@
     "OptiScaler/dlssnr/DlssNr_ExposureScan_Dx11.h",
     "OptiScaler/dlssnr/DlssNr_ExposureScan_Vk.cpp",
     "OptiScaler/dlssnr/DlssNr_ExposureScan_Vk.h",
+    "OptiScaler/dlssnr/DlssNr_FinishedDx11.cpp",
+    "OptiScaler/dlssnr/DlssNr_FinishedDx11.h",
+    "OptiScaler/dlssnr/DlssNr_FinishedDx11Rules.h",
     "OptiScaler/dlssnr/DlssNr_FinishedGameFrame.h",
     "OptiScaler/dlssnr/DlssNr_FinishedVk.cpp",
     "OptiScaler/dlssnr/DlssNr_FinishedVk.h",
@@ -71,6 +78,9 @@
     "OptiScaler/dlssnr/DlssNr_GuidedShaping.h",
     "OptiScaler/dlssnr/DlssNr_InterPassPolicy.h",
     "OptiScaler/dlssnr/DlssNr_InterPassSchedule.h",
+    "OptiScaler/dlssnr/DlssNr_KernelRegs.h",
+    "OptiScaler/dlssnr/DlssNr_KernelSet.h",
+    "OptiScaler/dlssnr/DlssNr_KernelSetRules.h",
     "OptiScaler/dlssnr/DlssNr_LookPresets.h",
     "OptiScaler/dlssnr/DlssNr_Lut.h",
     "OptiScaler/dlssnr/DlssNr_LutChain.h",
@@ -89,6 +99,8 @@
     "OptiScaler/dlssnr/DlssNr_Proxy.cpp",
     "OptiScaler/dlssnr/DlssNr_Proxy.h",
     "OptiScaler/dlssnr/DlssNr_RetryRequest.h",
+    "OptiScaler/dlssnr/DlssNr_SafeStart.h",
+    "OptiScaler/dlssnr/DlssNr_SceneCut_Vk.inl",
     "OptiScaler/dlssnr/DlssNr_Spatial_Vk.inl",
     "OptiScaler/dlssnr/DlssNr_SteadyValue.h",
     "OptiScaler/dlssnr/DlssNr_StreamlinePicture.cpp",
@@ -103,10 +115,41 @@
     "OptiScaler/dlssnr/DlssNr_VkExtensions.h",
     "OptiScaler/dlssnr/DlssNr_VulkanRoute.h",
     "OptiScaler/dlssnr/DlssNr_Weights.h",
+    "OptiScaler/dlssnr/DlssNr_WeightsDiff.h",
+    "OptiScaler/dlssnr/DlssNr_WeightsOutcome.h",
     "OptiScaler/dlssnr/DlssNr_WeightsRules.h",
+    "OptiScaler/dlssnr/DlssNr_WeightsUnpack.h",
+    "OptiScaler/dlssnr/ModelTap.cpp",
+    "OptiScaler/dlssnr/ModelTap.h",
+    "OptiScaler/dlssnr/ModelTapCore.h",
+    "OptiScaler/dlssnr/ModelTapData.h",
+    "OptiScaler/dlssnr/ModelTapDataB.h",
+    "OptiScaler/dlssnr/ModelTapKernel.h",
+    "OptiScaler/dlssnr/ModelTapProfiles.h",
+    "OptiScaler/dlssnr/ModelTapRecKey.h",
     "OptiScaler/dlssnr/PassProfiles.h",
     "OptiScaler/dlssnr/ResidualFg.h",
+    "OptiScaler/dlssnr/engine_nvfp4/shim.cpp",
+    "OptiScaler/dlssnr/engine_nvfp4/tests/life.cpp",
+    "OptiScaler/dlssnr/engine_nvfp4/vit_reuse.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrFfnV2.cpp",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrFfnV2.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrFourBitPlan.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrLayerDevice.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrNet4.cpp",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrNet4.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrSwin4.cpp",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrSwin4.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrWeightUpload.h",
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/dlssnr/NrPassBorrowTables.h",
     "OptiScaler/dlssnr/forwarder/dlssnr_forwarder.cpp",
+    "OptiScaler/dlssnr/forwarder/kernel_regs.h",
+    "OptiScaler/dlssnr/forwarder/kernel_regs_worker.h",
+    "OptiScaler/dlssnr/forwarder/kernel_weights_pick.h",
+    "OptiScaler/dlssnr/forwarder/weights_convert.h",
     "OptiScaler/exports/d3d12.h",
     "OptiScaler/exports/dbghelp.h",
     "OptiScaler/exports/dxgi.h",
@@ -150,6 +193,10 @@
     "OptiScaler/framegen/ffx/FSRFG_Dx12.h",
     "OptiScaler/framegen/ffx/FSRFG_Vk.cpp",
     "OptiScaler/framegen/ffx/FSRFG_Vk.h",
+    "OptiScaler/framegen/flipmeter/FlipMeterFG_Dx12.cpp",
+    "OptiScaler/framegen/flipmeter/FlipMeterFG_Dx12.h",
+    "OptiScaler/framegen/flipmeter/FlipMeterSwapChain.cpp",
+    "OptiScaler/framegen/flipmeter/FlipMeterSwapChain.h",
     "OptiScaler/framegen/mfgunlock/FamilyAmpere.h",
     "OptiScaler/framegen/mfgunlock/FamilyFatbin.h",
     "OptiScaler/framegen/mfgunlock/FamilyRtx40.h",
@@ -170,6 +217,7 @@
     "OptiScaler/framegen/mfgunlock/hde/table64.h",
     "OptiScaler/framegen/nvngx/DlssgPresetSupport.h",
     "OptiScaler/framegen/nvngx/IFGNvngx.h",
+    "OptiScaler/framegen/nvngx/NvngxVkLayouts.h",
     "OptiScaler/framegen/nvngx/Nvngx_Arturs.cpp",
     "OptiScaler/framegen/nvngx/Nvngx_Arturs.h",
     "OptiScaler/framegen/nvngx/Nvngx_Combo.cpp",
@@ -208,6 +256,7 @@
     "OptiScaler/gpu_time/GpuTime_Dx12.cpp",
     "OptiScaler/gpu_time/GpuTime_Dx12.h",
     "OptiScaler/hooks/Advapi32_Hooks.h",
+    "OptiScaler/hooks/AmdExtFlipMeter.h",
     "OptiScaler/hooks/Amdxc64_Hooks.cpp",
     "OptiScaler/hooks/Amdxc64_Hooks.h",
     "OptiScaler/hooks/CommandBuffer_StateTracker.h",
@@ -445,6 +494,7 @@
     "OptiScaler/menu/input/input_system.h",
     "OptiScaler/menu/input/input_system_cursor.cpp",
     "OptiScaler/menu/input/input_system_detours.cpp",
+    "OptiScaler/menu/input/input_system_di_filter.h",
     "OptiScaler/menu/input/input_system_directinput.cpp",
     "OptiScaler/menu/input/input_system_gameinput.cpp",
     "OptiScaler/menu/input/input_system_hid.cpp",
@@ -481,6 +531,7 @@
     "OptiScaler/misc/ExeTlsCallbacks.h",
     "OptiScaler/misc/FrameLimit.cpp",
     "OptiScaler/misc/FrameLimit.h",
+    "OptiScaler/misc/FrameLimitClock.h",
     "OptiScaler/misc/Fsr4AsicRule.h",
     "OptiScaler/misc/GpuMemTally.h",
     "OptiScaler/misc/GpuMemory.cpp",
@@ -516,6 +567,7 @@
     "OptiScaler/motion/TrustMask_Dx12.cpp",
     "OptiScaler/motion/TrustMask_Dx12.h",
     "OptiScaler/motion/TrustMask_Hlsl.h",
+    "OptiScaler/motion/precompile_vk/SceneCut_Shader_Vk.h",
     "OptiScaler/native/DebugPreviewDx11.h",
     "OptiScaler/native/DebugPreviewVk.h",
     "OptiScaler/native/DepthAlign_Dx12.h",
@@ -534,6 +586,7 @@
     "OptiScaler/native/Dx11FrameSource.h",
     "OptiScaler/native/Dx12FrameSource.cpp",
     "OptiScaler/native/Dx12FrameSource.h",
+    "OptiScaler/native/DxvkSwapchainRule.h",
     "OptiScaler/native/F5LowShaderBytecode.h",
     "OptiScaler/native/FlowDebugViews.h",
     "OptiScaler/native/FlowDiagnosticUi.h",
@@ -692,6 +745,8 @@
     "OptiScaler/shaders/depth_transfer/precompile/dt_int_Shader_Vk.h",
     "OptiScaler/shaders/dlssnr/DlssNrDetailReuse_Vk.cpp",
     "OptiScaler/shaders/dlssnr/DlssNrDetailReuse_Vk.h",
+    "OptiScaler/shaders/dlssnr/DlssNrSceneCut_Vk.cpp",
+    "OptiScaler/shaders/dlssnr/DlssNrSceneCut_Vk.h",
     "OptiScaler/shaders/dlssnr/DlssNrSpatial_Vk.cpp",
     "OptiScaler/shaders/dlssnr/DlssNrSpatial_Vk.h",
     "OptiScaler/shaders/dlssnr/DlssNrSuperior_Vk.cpp",
@@ -721,6 +776,7 @@
     "OptiScaler/shaders/dlssnr/DlssNr_ExposureMeter.h",
     "OptiScaler/shaders/dlssnr/DlssNr_ExposureState.h",
     "OptiScaler/shaders/dlssnr/DlssNr_FinishedCopy.h",
+    "OptiScaler/shaders/dlssnr/DlssNr_FinishedDx11.inl",
     "OptiScaler/shaders/dlssnr/DlssNr_FinishedRaster.h",
     "OptiScaler/shaders/dlssnr/DlssNr_FinishedReady.h",
     "OptiScaler/shaders/dlssnr/DlssNr_FollowGame.h",
@@ -732,11 +788,19 @@
     "OptiScaler/shaders/dlssnr/DlssNr_LutConstants.h",
     "OptiScaler/shaders/dlssnr/DlssNr_LutVk.cpp",
     "OptiScaler/shaders/dlssnr/DlssNr_LutVk.h",
+    "OptiScaler/shaders/dlssnr/DlssNr_MotionCrop.h",
     "OptiScaler/shaders/dlssnr/DlssNr_ProxyCurve.h",
+    "OptiScaler/shaders/dlssnr/DlssNr_RegionLook.h",
+    "OptiScaler/shaders/dlssnr/DlssNr_RegionLook.inl",
     "OptiScaler/shaders/dlssnr/DlssNr_Retire.h",
     "OptiScaler/shaders/dlssnr/DlssNr_ReuseDepthDefault.h",
     "OptiScaler/shaders/dlssnr/DlssNr_SceneCut.inl",
     "OptiScaler/shaders/dlssnr/DlssNr_SeamClock.h",
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinMask.h",
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinMask.inl",
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinPlausible.h",
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinScatter.h",
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinScatter.inl",
     "OptiScaler/shaders/dlssnr/DlssNr_Spatial.h",
     "OptiScaler/shaders/dlssnr/DlssNr_Spatial.inl",
     "OptiScaler/shaders/dlssnr/DlssNr_SurfaceFormats.h",
@@ -747,6 +811,7 @@
     "OptiScaler/shaders/dlssnr/DlssNr_WatchedLists.h",
     "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader.h",
     "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader_Vk.h",
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_controlmask_Shader.h",
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_detail_reuse_Shader.h",
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_detail_reuse_Shader_Vk.h",
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_detail_stats_Shader.h",
@@ -764,6 +829,10 @@
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_lut_Shader_Dx11.h",
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_lut_Shader_Vk.h",
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_lut_anyformat_Shader_Vk.h",
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinmask_tokens_Shader.h",
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinmask_up_Shader.h",
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinscatter_Shader.h",
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinscore_Shader.h",
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_smooth_canvas_Shader.h",
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader.h",
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader_Vk.h",
@@ -881,6 +950,17 @@
     "OptiScaler/shaders/f5lut/F5Lut_Dx12.h",
     "OptiScaler/shaders/f5lut/F5Lut_Vk.cpp",
     "OptiScaler/shaders/f5lut/F5Lut_Vk.h",
+    "OptiScaler/shaders/fakehdr/FakeHdr_Common.h",
+    "OptiScaler/shaders/fakehdr/FakeHdr_Dx11.cpp",
+    "OptiScaler/shaders/fakehdr/FakeHdr_Dx11.h",
+    "OptiScaler/shaders/fakehdr/FakeHdr_Dx12.cpp",
+    "OptiScaler/shaders/fakehdr/FakeHdr_Dx12.h",
+    "OptiScaler/shaders/fakehdr/FakeHdr_Vk.cpp",
+    "OptiScaler/shaders/fakehdr/FakeHdr_Vk.h",
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader.h",
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader_Dx11.h",
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader_Vk.h",
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_anyformat_Shader_Vk.h",
     "OptiScaler/shaders/format_transfer/FT_Common.h",
     "OptiScaler/shaders/format_transfer/FT_Dx12.cpp",
     "OptiScaler/shaders/format_transfer/FT_Dx12.h",
@@ -935,6 +1015,9 @@
     "OptiScaler/shaders/output_scaling/precompile/bcds_catmull_Shader.h",
     "OptiScaler/shaders/output_scaling/precompile/bcds_catmull_Shader_Dx11.h",
     "OptiScaler/shaders/output_scaling/precompile/bcds_catmull_Shader_Vk.h",
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader.h",
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader_Dx11.h",
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader_Vk.h",
     "OptiScaler/shaders/output_scaling/precompile/bcds_kaiser2_Shader.h",
     "OptiScaler/shaders/output_scaling/precompile/bcds_kaiser2_Shader_Dx11.h",
     "OptiScaler/shaders/output_scaling/precompile/bcds_kaiser2_Shader_Vk.h",
@@ -950,6 +1033,9 @@
     "OptiScaler/shaders/output_scaling/precompile/bcds_magc_Shader.h",
     "OptiScaler/shaders/output_scaling/precompile/bcds_magc_Shader_Dx11.h",
     "OptiScaler/shaders/output_scaling/precompile/bcds_magc_Shader_Vk.h",
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader.h",
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader_Dx11.h",
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader_Vk.h",
     "OptiScaler/shaders/output_scaling/precompile/bcus_Shader_Vk.h",
     "OptiScaler/shaders/rcas/RCAS_Common.cpp",
     "OptiScaler/shaders/rcas/RCAS_Common.h",
@@ -962,12 +1048,25 @@
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader.h",
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader_Dx11.h",
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader_Vk.h",
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader.h",
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader_Dx11.h",
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader_Vk.h",
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader.h",
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader_Dx11.h",
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader_Vk.h",
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader.h",
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader_Dx11.h",
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader_Vk.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_crisp_Shader.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_crisp_Shader_Vk.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_natural_Shader.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_natural_Shader_Vk.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader_Dx11.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader_Vk.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader_Dx11.h",
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader_Vk.h",
     "OptiScaler/shaders/rcas/shaders/DA_DAS_Shader.h",
     "OptiScaler/shaders/rcas/shaders/DA_RCAS_Shader.h",
     "OptiScaler/shaders/rcas/shaders/RCAS_Shader.h",
@@ -978,9 +1077,16 @@
     "OptiScaler/shaders/render_ui/precompile/render_ui_VShader.h",
     "OptiScaler/shaders/render_ui/precompile/render_ui_pm_PShader.h",
     "OptiScaler/shaders/render_ui/precompile/render_ui_pm_VShader.h",
+    "OptiScaler/shaders/resource_copy/RC_Common.h",
+    "OptiScaler/shaders/resource_copy/RC_Dx11.cpp",
+    "OptiScaler/shaders/resource_copy/RC_Dx11.h",
+    "OptiScaler/shaders/resource_copy/RC_Dx12.cpp",
+    "OptiScaler/shaders/resource_copy/RC_Dx12.h",
     "OptiScaler/shaders/resource_copy/RC_Vk.cpp",
     "OptiScaler/shaders/resource_copy/RC_Vk.h",
-    "OptiScaler/shaders/resource_copy/precompile/rc_Shader_Vk.h",
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader.h",
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader_Dx11.h",
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader_Vk.h",
     "OptiScaler/shaders/resource_flip/RF_Common.h",
     "OptiScaler/shaders/resource_flip/RF_Dx12.cpp",
     "OptiScaler/shaders/resource_flip/RF_Dx12.h",
@@ -1013,6 +1119,7 @@
     "OptiScaler/upscalers/FeatureProvider_Dx12.h",
     "OptiScaler/upscalers/FeatureProvider_Vk.cpp",
     "OptiScaler/upscalers/FeatureProvider_Vk.h",
+    "OptiScaler/upscalers/ForwardedTransitions.h",
     "OptiScaler/upscalers/IFeature.cpp",
     "OptiScaler/upscalers/IFeature.h",
     "OptiScaler/upscalers/IFeature_Dx11.cpp",
@@ -1195,7 +1302,9 @@
     "external/streamline1/sl1_reflex.h",
     "plugin_sdk/optiscaler_plugin.h",
     "plugin_sdk/sample/SamplePlugin.cpp",
+    "tests/baba_sharpen_gpu.cpp",
     "tests/deferred_module_scan_smoke.cpp",
+    "tests/di_filter_smoke.cpp",
     "tests/drs_caller_rule_smoke.cpp",
     "tests/dxgi_window_size_smoke.cpp",
     "tests/dxvk_output_order_smoke.cpp",
@@ -1209,6 +1318,7 @@
     "tests/f5low_vk_rules_smoke.cpp",
     "tests/f5low_vu_route_smoke.cpp",
     "tests/f5lut_adjust_smoke.cpp",
+    "tests/fakehdr_rules_smoke.cpp",
     "tests/fg_follow_game_smoke.cpp",
     "tests/fg_status_rule_smoke.cpp",
     "tests/fg_window_rule_smoke.cpp",
@@ -1230,6 +1340,12 @@
     "tests/mfgunlock_ptx_jit_probe.cpp",
     "tests/mfgunlock_rtx40_probe.cpp",
     "tests/mfgunlock_turing_probe.cpp",
+    "tests/model_tap_core_smoke.cpp",
+    "tests/model_tap_gen_smoke.cpp",
+    "tests/model_tap_glue_gpu.cpp",
+    "tests/model_tap_gpu.cpp",
+    "tests/model_tap_stub/State.h",
+    "tests/model_tap_stub/pch.h",
     "tests/no_tls_guard_smoke.cpp",
     "tests/notification_history_smoke.cpp",
     "tests/nr_active_color_smoke.cpp",
@@ -1247,8 +1363,13 @@
     "tests/nr_detail_reuse_shader_smoke.cpp",
     "tests/nr_detail_reuse_smoke.cpp",
     "tests/nr_detail_stats_shader_smoke.cpp",
+    "tests/nr_dxvk_swapchain_rule_smoke.cpp",
     "tests/nr_edit_cache_shader_smoke.cpp",
     "tests/nr_edit_cache_smoke.cpp",
+    "tests/nr_engine_lists_smoke.cpp",
+    "tests/nr_engine_router_smoke.cpp",
+    "tests/nr_engine_rules_smoke.cpp",
+    "tests/nr_engine_state_smoke.cpp",
     "tests/nr_exposure_adapt_smoke.cpp",
     "tests/nr_exposure_auto_smoke.cpp",
     "tests/nr_exposure_calibrate_smoke.cpp",
@@ -1256,15 +1377,19 @@
     "tests/nr_exposure_found_blend_smoke.cpp",
     "tests/nr_exposure_match_smoke.cpp",
     "tests/nr_exposure_meter_smoke.cpp",
+    "tests/nr_exposure_scan_gate_smoke.cpp",
     "tests/nr_exposure_scan_record_smoke.cpp",
     "tests/nr_exposure_scan_shape_smoke.cpp",
     "tests/nr_exposure_state_smoke.cpp",
     "tests/nr_finished_color_smoke.cpp",
+    "tests/nr_finished_dx11_capture_gpu.cpp",
+    "tests/nr_finished_dx11_rules_smoke.cpp",
     "tests/nr_finished_gate_smoke.cpp",
     "tests/nr_finished_queue_smoke.cpp",
     "tests/nr_finished_vk_rules_smoke.cpp",
     "tests/nr_flow_edges_gpu.cpp",
     "tests/nr_flow_genres_gpu.cpp",
+    "tests/nr_flow_motion_fill_gpu.cpp",
     "tests/nr_follow_game_smoke.cpp",
     "tests/nr_game_scale_smoke.cpp",
     "tests/nr_generic_depth_smoke.cpp",
@@ -1328,6 +1453,10 @@
     "tests/nr_input_style_shader_smoke.cpp",
     "tests/nr_input_styles_smoke.cpp",
     "tests/nr_interpass_clamp_smoke.cpp",
+    "tests/nr_kernel_fail_files_smoke.cpp",
+    "tests/nr_kernel_regs_smoke.cpp",
+    "tests/nr_kernel_set_smoke.cpp",
+    "tests/nr_kernel_weights_pick_smoke.cpp",
     "tests/nr_look_presets_smoke.cpp",
     "tests/nr_lut_chain_smoke.cpp",
     "tests/nr_lut_cube_parse_smoke.cpp",
@@ -1351,19 +1480,31 @@
     "tests/nr_profiles_smoke.cpp",
     "tests/nr_proxy_curve_smoke.cpp",
     "tests/nr_proxy_curves_shader_smoke.cpp",
+    "tests/nr_region_look_gpu.cpp",
+    "tests/nr_region_look_smoke.cpp",
     "tests/nr_residual_compare_shader_smoke.cpp",
     "tests/nr_residual_dlss_smoke.cpp",
     "tests/nr_residual_fg_smoke.cpp",
     "tests/nr_retire_gpu_safety_smoke.cpp",
     "tests/nr_retry_request_smoke.cpp",
     "tests/nr_reuse_depth_default_smoke.cpp",
+    "tests/nr_safe_start_smoke.cpp",
     "tests/nr_scene_cut_gpu.cpp",
     "tests/nr_scene_cut_policy_smoke.cpp",
+    "tests/nr_scene_cut_vulkan_smoke.cpp",
     "tests/nr_seam_clock_smoke.cpp",
     "tests/nr_shader_bytecode_smoke.cpp",
     "tests/nr_shared_frame_gpu.cpp",
     "tests/nr_shared_frame_vk_gpu.cpp",
+    "tests/nr_skin_mask_gpu.cpp",
+    "tests/nr_skin_mask_shader_smoke.cpp",
+    "tests/nr_skin_mask_smoke.cpp",
+    "tests/nr_skin_plausible_smoke.cpp",
+    "tests/nr_skin_scatter_gpu.cpp",
+    "tests/nr_skin_scatter_smoke.cpp",
     "tests/nr_skin_shader_smoke.cpp",
+    "tests/nr_skin_stability_gpu.cpp",
+    "tests/nr_skin_stability_smoke.cpp",
     "tests/nr_spatial_dx12_gpu.cpp",
     "tests/nr_spatial_mapping_smoke.cpp",
     "tests/nr_spatial_vulkan_smoke.cpp",
@@ -1375,6 +1516,7 @@
     "tests/nr_tier_placement_smoke.cpp",
     "tests/nr_trim_anchors_smoke.cpp",
     "tests/nr_trust_mask_gpu.cpp",
+    "tests/nr_view_swap_smoke.cpp",
     "tests/nr_views_smoke.cpp",
     "tests/nr_virtual_upscaler_hold_smoke.cpp",
     "tests/nr_vit_reuse_smoke.cpp",
@@ -1384,7 +1526,10 @@
     "tests/nr_vk_present_bridge_gpu.cpp",
     "tests/nr_vulkan_shader_smoke.cpp",
     "tests/nr_watched_lists_smoke.cpp",
+    "tests/nr_weights_convert_smoke.cpp",
+    "tests/nr_weights_diff_smoke.cpp",
     "tests/nr_weights_per_model_smoke.cpp",
+    "tests/opti_sharpen_gpu.cpp",
     "tests/overlay_sensor_parsers_smoke.cpp",
     "tests/path_under_smoke.cpp",
     "tests/plugin_registry_smoke.cpp",
@@ -1398,6 +1543,7 @@
     "tests/sdr_to_hdr_plan_smoke.cpp",
     "tests/sdr_to_hdr_rules_smoke.cpp",
     "tests/sdr_to_hdr_swapchain_dx12_gpu.cpp",
+    "tests/sharpen_deferred_barriers_gpu.cpp",
     "tests/shim/gpu_lifetime/Util.h",
     "tests/shim/gpu_lifetime/pch.h",
     "tests/status_page_rules_smoke.cpp",
@@ -1417,7 +1563,27 @@
     },
     ".clang-format-ignore": {
       "mode": "100644",
-      "sha256": "524caa1afbc3f371fb36565ed119c8d26836e8dbe6b1b2246439ae5de46d6519"
+      "sha256": "bff99aa1d3e6eaa34b1bc995d632f5cb76e87f750e8b32871568d8edea26d0db"
+    },
+    ".claude/agents/optiscaler-reviewer.md": {
+      "mode": "100644",
+      "sha256": "0c4e337d89fea738df3b427adde96768be2aac4db811108d0fab927f6191f437"
+    },
+    ".claude/skills/optiscaler-api-parity/SKILL.md": {
+      "mode": "100644",
+      "sha256": "e9077abe9946410bbb7c3bfe7e395560d3488e0deb94339611a2f1e77b5e44c3"
+    },
+    ".claude/skills/optiscaler-gpu-lifetime/SKILL.md": {
+      "mode": "100644",
+      "sha256": "c771e15128416264f2dd113b8aaaf74b5bc309aad24b517c558e97014daebc42"
+    },
+    ".claude/skills/optiscaler-native-path/SKILL.md": {
+      "mode": "100644",
+      "sha256": "c1d0ebb2792689d2f0c5e4a41e7b357f5eb4a85b2c4c940b963d6be8170ff1f7"
+    },
+    ".claude/skills/optiscaler-nr-pipeline/SKILL.md": {
+      "mode": "100644",
+      "sha256": "fb47dabba7280a8f2faec66c9a843b44ae2cde39fc6dfdbffd4c20f036d90864"
     },
     ".gitattributes": {
       "mode": "100644",
@@ -1427,9 +1593,13 @@
       "mode": "100644",
       "sha256": "9e40c400752cc73fbf9b93499cda9f770b07d82a52bf90e30073befa8eff4de1"
     },
+    ".github/pull_request_template.md": {
+      "mode": "100644",
+      "sha256": "1d1a7adbfa29b7cda898ab87c0012bc0711e70130bff72b244c0d18434cf9f3a"
+    },
     ".github/workflows/build.yml": {
       "mode": "100644",
-      "sha256": "6f76fa4015b080772ae98826f4972e10b914a43866e5f6d81d4c32d24d61fc11"
+      "sha256": "80d69c1df687a4e860a088dd2e00f7777c453e370ec72593b61c704025cdc815"
     },
     ".github/workflows/clang-format.yml": {
       "mode": "100644",
@@ -1455,6 +1625,10 @@
       "mode": "100644",
       "sha256": "62a886d95b5bbf08672487eacb07c80450bf444e3f5cb2cd1880134485f36eef"
     },
+    ".github/workflows/pr_build.yml": {
+      "mode": "100644",
+      "sha256": "f375af29c531e37cbbb504775589463798a682d49e381309d3b390a8e71f55f4"
+    },
     ".github/workflows/release_debug.yml": {
       "mode": "100644",
       "sha256": "f8ec7bb716333aab68dc075886b96e837e4db22ca1f68059604aee8438da5ab0"
@@ -1469,7 +1643,7 @@
     },
     ".gitignore": {
       "mode": "100644",
-      "sha256": "801312579dd05ed06383b935d521569952c05f3feeb0f6e249314b445721045d"
+      "sha256": "47e80a1838a1edc522c3b0a638d7493aef62e4918334706946eef2d549ea47b4"
     },
     ".gitmodules": {
       "mode": "100644",
@@ -1559,6 +1733,10 @@
       "mode": "100644",
       "sha256": "d8cf70caca92c45b4e0e207574c69b0d67c09f6135d50142928d4013b0db24c0"
     },
+    "Licenses/BaBaNeuralSharpen_LICENSE.txt": {
+      "mode": "100644",
+      "sha256": "c1b3276bfb95b2e9395345ce0afd86d407915fff9e35b4357ce0735fc120ffdd"
+    },
     "Licenses/DLSS5Feeder_LICENSE.txt": {
       "mode": "100644",
       "sha256": "aabca63a6dacd99136582d0dc2b1651c6e1d8b57edc07af1e470895a92c76fe2"
@@ -1585,19 +1763,19 @@
     },
     "OptiScaler.ini": {
       "mode": "100644",
-      "sha256": "cc9b66cf84b091fb150bb5c5a4bb0f72910eea7aa8ef7ef180c9140e8611c0da"
+      "sha256": "b979a1a3dd93c73ab1ed116cd1d31e920f0db04d857495ab12721c6d0bd89302"
     },
     "OptiScaler.sln": {
       "mode": "100644",
-      "sha256": "26b305fabc214856b7225e1b0b78c4716bf078a3dc4cfd41d1c28e21d7ecca12"
+      "sha256": "48e4ada9701915ee2d0ce228f9c24b2a4da9bd4f4620accfb08f458a907c5a99"
     },
     "OptiScaler/Config.cpp": {
       "mode": "100644",
-      "sha256": "a0b57e2ffb6b3cc68724bbd976c94f2230ce2386aed62fc099e39eb57d54ec01"
+      "sha256": "27c47fff04a30c44f472e9b59fc8454404fe5f09efac3d3f4541a2b8a97dbb12"
     },
     "OptiScaler/Config.h": {
       "mode": "100644",
-      "sha256": "ebd99effeb1208ecaedb2a0782d13b85f9b1968b1cfacbc27fc96db93f0192a2"
+      "sha256": "75c767c51d7f9c94e153396c2459760e39b90db3eb78ef9e6b4523fd0d4b5337"
     },
     "OptiScaler/DllNames.h": {
       "mode": "100644",
@@ -1621,7 +1799,7 @@
     },
     "OptiScaler/NVNGX_Parameter.cpp": {
       "mode": "100644",
-      "sha256": "0e5fdfe909498e6b0ed90222f9d81fb1178a9523009bda55c7bb6217e03f4174"
+      "sha256": "18fb03e7613a1af42bdbb7dbc04b3bd78743ac7ccd5879c04679312b53610325"
     },
     "OptiScaler/NVNGX_Parameter.h": {
       "mode": "100644",
@@ -1633,19 +1811,19 @@
     },
     "OptiScaler/OptiScaler.vcxproj": {
       "mode": "100644",
-      "sha256": "d233b971a7ff51e770c3c4e78e506feb5b002401f352fa52bc7745e12018e06a"
+      "sha256": "3f3c3ecfdd61bdc5d7866c86b45f24e3b7425d0b3e5f117629375cb09d5d6f40"
     },
     "OptiScaler/OptiScaler.vcxproj.filters": {
       "mode": "100644",
-      "sha256": "30e0b61cb5edb2c93cbc0eb2b6004986cc3e2cad5d6e8108b3853dcd3a4e35e7"
+      "sha256": "8501d0af56811548efd927b815754dca0c2d84c96c632c4bd83ab17e5c9c4ca5"
     },
     "OptiScaler/OptiTypes.cpp": {
       "mode": "100644",
-      "sha256": "8b26c323b150ec72659c29e132e1a7ecda58416900e30c7ca9c1c77900198326"
+      "sha256": "9fc71635b08d9fe2ece3ebcbe250a72bdc45dcd552bb05e871a552219ca4c3b7"
     },
     "OptiScaler/OptiTypes.h": {
       "mode": "100644",
-      "sha256": "6e20a06e270206fd1f8c58f342abb278297f598427ab1e4c71ad08397d7fbc38"
+      "sha256": "58ff38c99fa7224e8c008ab1be9c11429d0756394eaf9b0444a872fcf247b5f1"
     },
     "OptiScaler/OwnedMutex.h": {
       "mode": "100644",
@@ -1657,11 +1835,11 @@
     },
     "OptiScaler/State.h": {
       "mode": "100644",
-      "sha256": "b91162519e09daac0879e590d11107f3bf2a97dbadfd382c2afb864f518459c6"
+      "sha256": "8027bafed30674c8e8d66802c373c833c7a8c923fcd5e58ed509d68e3d2370eb"
     },
     "OptiScaler/SysUtils.h": {
       "mode": "100644",
-      "sha256": "ab0c71c4a0d6bf560c6f1f7907856916d7099cea1b7a5f3802e2b6e677b3d675"
+      "sha256": "09e2e24b1d69a4e645505127c51efb3785eddf4aea3625f1be27f9e652d5331b"
     },
     "OptiScaler/Util.cpp": {
       "mode": "100644",
@@ -1673,7 +1851,7 @@
     },
     "OptiScaler/dllmain.cpp": {
       "mode": "100644",
-      "sha256": "030c34e38e33d65ba80323b3f319a52f377fcf5142abfff6916fed4003e0338d"
+      "sha256": "88d7e9a94fa0d47180b6be9cd4ac4c76d882d3130cf5f4ac3b05c34a747b484e"
     },
     "OptiScaler/dllmain.h": {
       "mode": "100644",
@@ -1689,15 +1867,15 @@
     },
     "OptiScaler/dlssnr/DlssNrFeature_Dx12.h": {
       "mode": "100644",
-      "sha256": "1bd779db0fd7f802a51f006f61fd47dbe452818d6ee75bd0b5712a94862c852d"
+      "sha256": "16b0387b40730410a9f83f0d4be509da6aebbd3a9007e777ef32f4cfd3379170"
     },
     "OptiScaler/dlssnr/DlssNrFeature_Vk.cpp": {
       "mode": "100644",
-      "sha256": "054bee8caea77fb9bdf0f45f190506ddb367fcbe33edf40a49c05e0841a1ff3e"
+      "sha256": "b614557c3f86159f1aea386d6a10791735be716905e11a0cc3d70fbf90e6043c"
     },
     "OptiScaler/dlssnr/DlssNrFeature_Vk.h": {
       "mode": "100644",
-      "sha256": "d07f69bdc154eb5b5d9a86684b7ebe80d915a239fdd12d29ee40dbd1ed9e5e39"
+      "sha256": "24c92cc8701261f2dfac162601791f240e4d51ff4b1d7b4e91aa1c153fb2a51e"
     },
     "OptiScaler/dlssnr/DlssNrHybridAssets.h": {
       "mode": "100644",
@@ -1709,11 +1887,11 @@
     },
     "OptiScaler/dlssnr/DlssNrNative.cpp": {
       "mode": "100644",
-      "sha256": "a7b1c62074cd49f6a1b8b76bc2acb9b1ba12d5edc58f16174dc9ee52ac0282e4"
+      "sha256": "d08876508db64174d2946664608c01c3002f188379bb8ab93ddf1c271d7eb0af"
     },
     "OptiScaler/dlssnr/DlssNrNative.h": {
       "mode": "100644",
-      "sha256": "afaf58d42700894444b91966f2d50cf1acae0395d4e84ef4c946804ff3ea8e77"
+      "sha256": "fadf6f6abb4aa196858a03570ce0ebb447059c49f491d29c1e5fbe439c1dd54c"
     },
     "OptiScaler/dlssnr/DlssNrNative_Vk.cpp": {
       "mode": "100644",
@@ -1721,7 +1899,7 @@
     },
     "OptiScaler/dlssnr/DlssNrSceneCut.h": {
       "mode": "100644",
-      "sha256": "84a0251f9ef6a365061391c986183160e4a9a5982e2678f1900331c96ce2a986"
+      "sha256": "a08c0c132f29cc4d1dc9c3ee6a3d9b69334f2a258238a91a7d580a225322b717"
     },
     "OptiScaler/dlssnr/DlssNrVitCopy.ptx": {
       "mode": "100644",
@@ -1730,6 +1908,10 @@
     "OptiScaler/dlssnr/DlssNrVitCopyKernel.h": {
       "mode": "100644",
       "sha256": "1b691c8c49cb917ac62bdb1a7a79f5b7822ea81235bebcbf5fb620bd3384dbb8"
+    },
+    "OptiScaler/dlssnr/DlssNrVitReuse.h": {
+      "mode": "100644",
+      "sha256": "5ef116d306f1fd6fefed9e1f054b2c2b2933cbcf8c1391e659fcc6fb75f7878b"
     },
     "OptiScaler/dlssnr/DlssNr_AllocatorEpochs.cpp": {
       "mode": "100644",
@@ -1755,13 +1937,25 @@
       "mode": "100644",
       "sha256": "af9a42c55a8010100c767302b6cc14c3b1abbce8447b845cd995f91341b47b0f"
     },
+    "OptiScaler/dlssnr/DlssNr_Engine.h": {
+      "mode": "100644",
+      "sha256": "450b527cfc302c0444f1f69723ebf2747c47ba89e8b3aca40bc5a3de665e90f4"
+    },
+    "OptiScaler/dlssnr/DlssNr_EngineRouter.h": {
+      "mode": "100644",
+      "sha256": "7ff898a4b44b1ac6035235f86f6d7c2590060e0719289bf1b3eade340ef7f11f"
+    },
+    "OptiScaler/dlssnr/DlssNr_EngineRules.h": {
+      "mode": "100644",
+      "sha256": "2a2a6fee245057e28a327281d3b02a13cfa46f8a7bd0ec5b3a28ab1620c12314"
+    },
     "OptiScaler/dlssnr/DlssNr_ExposureAuto.h": {
       "mode": "100644",
       "sha256": "7952f5b626fb105d87d8727cc5a0f8abd52f1cf5f98b1621591d0f15542c5cd3"
     },
     "OptiScaler/dlssnr/DlssNr_ExposureAutoScan.cpp": {
       "mode": "100644",
-      "sha256": "6c93c2e3ce3a8590b39119ab34eb4ef7d0c675dcf0553a866bc2e6348a959ffd"
+      "sha256": "62594d55f4af6dcc521ff646900b9e4cac0236534fb2294bc608d9d05f95baf1"
     },
     "OptiScaler/dlssnr/DlssNr_ExposureAutoScan.h": {
       "mode": "100644",
@@ -1777,15 +1971,19 @@
     },
     "OptiScaler/dlssnr/DlssNr_ExposureScan.cpp": {
       "mode": "100644",
-      "sha256": "a976182e7231487f8e7b9ad8c9e4c81260a8edc1e05cb3e6783e1553c85553a1"
+      "sha256": "fcbe90b9d6ced4f80da1125010e956400b58667429a2f68effa9d324d9ee2105"
     },
     "OptiScaler/dlssnr/DlssNr_ExposureScan.h": {
       "mode": "100644",
-      "sha256": "6c3cba47c268b9eb2a90899fb037f45c2b897a4746c1b5a58718612af29f7b9b"
+      "sha256": "f28bd130839f93aef30950bf2f9e2ee77058264464d4a7668c8f22ada5211de5"
     },
     "OptiScaler/dlssnr/DlssNr_ExposureScanCore.h": {
       "mode": "100644",
       "sha256": "c510753eddea32e972dfa7bdfd3205286e3d18e9e3219ad55ddf45392551512b"
+    },
+    "OptiScaler/dlssnr/DlssNr_ExposureScanGate.h": {
+      "mode": "100644",
+      "sha256": "6f8e944f2e305331e979f412be2fb562700b642c5842fe3421fbc0acdb666c0e"
     },
     "OptiScaler/dlssnr/DlssNr_ExposureScanRecord.h": {
       "mode": "100644",
@@ -1815,9 +2013,21 @@
       "mode": "100644",
       "sha256": "0483360eb6de4316ef0896cf76db4de35c1e6b381d56ceff38d5849ae4e253ad"
     },
+    "OptiScaler/dlssnr/DlssNr_FinishedDx11.cpp": {
+      "mode": "100644",
+      "sha256": "4c639c0a605bf6d5c720a5f3088d5cd73ba4c8b8204b6ca3276fb467c17cf88c"
+    },
+    "OptiScaler/dlssnr/DlssNr_FinishedDx11.h": {
+      "mode": "100644",
+      "sha256": "d666e3ecd3514876311346f27f5a585a994c01a4268ad77f8eff73a36b64e104"
+    },
+    "OptiScaler/dlssnr/DlssNr_FinishedDx11Rules.h": {
+      "mode": "100644",
+      "sha256": "4186dff196a5971512b931363cdd5adbd0ae20feccdb32265efbce93f97580d9"
+    },
     "OptiScaler/dlssnr/DlssNr_FinishedGameFrame.h": {
       "mode": "100644",
-      "sha256": "ab3d08ccc9a7d71217555b34daaaaf7e017c5d0250880aed352b7c3599647e96"
+      "sha256": "449557b808d481d50b8d71ce20c9662c4a38570fae7514b304254e5c340a44c7"
     },
     "OptiScaler/dlssnr/DlssNr_FinishedVk.cpp": {
       "mode": "100644",
@@ -1833,7 +2043,7 @@
     },
     "OptiScaler/dlssnr/DlssNr_FinishedVkRules.h": {
       "mode": "100644",
-      "sha256": "92940f6493b821988e0bc7a3c4fca862a6e8453aac46e6ba774d95f882fdfb49"
+      "sha256": "8467fc39a32ccca5c4fea3259c69ab3ede859adb52f5b349d6c5742158a73c2b"
     },
     "OptiScaler/dlssnr/DlssNr_GameDefaults.h": {
       "mode": "100644",
@@ -1858,6 +2068,18 @@
     "OptiScaler/dlssnr/DlssNr_InterPassSchedule.h": {
       "mode": "100644",
       "sha256": "63efbda1064be7ab0388d4642946b54d201b21e029a820b20fe457fde4d100a7"
+    },
+    "OptiScaler/dlssnr/DlssNr_KernelRegs.h": {
+      "mode": "100644",
+      "sha256": "58b320ffec3db6febf49cfcc5624687cf2e4b3730e2c32c504d2403f50f1954b"
+    },
+    "OptiScaler/dlssnr/DlssNr_KernelSet.h": {
+      "mode": "100644",
+      "sha256": "abe6eff30250389f3c3b6aa94166d1a21c09c149b10b066550e4142d224f1e32"
+    },
+    "OptiScaler/dlssnr/DlssNr_KernelSetRules.h": {
+      "mode": "100644",
+      "sha256": "cfdd6bb41e937eec7852b9ea89d28e9978d81c04e4003f43923dbc1781923ac2"
     },
     "OptiScaler/dlssnr/DlssNr_Lut.h": {
       "mode": "100644",
@@ -1897,7 +2119,7 @@
     },
     "OptiScaler/dlssnr/DlssNr_Menu.cpp": {
       "mode": "100644",
-      "sha256": "d8f99bbaabc39a16ac351e98ffa21034787b7f0c299abbe2361839e34d16a197"
+      "sha256": "4936277982712edde0eceb4d93469556afa0533ca990ef091b9dc2f915cece1e"
     },
     "OptiScaler/dlssnr/DlssNr_NativeBlend.h": {
       "mode": "100644",
@@ -1905,15 +2127,15 @@
     },
     "OptiScaler/dlssnr/DlssNr_NativeMode.h": {
       "mode": "100644",
-      "sha256": "f30c50cd531d4c83431b581a9856d68f9a00da204f49b023a130cd016e778e2c"
+      "sha256": "2750c20e04dfa614450e216ea31ad26e0b2a1351c78cc7a7305dc98aa57aa875"
     },
     "OptiScaler/dlssnr/DlssNr_OpticalMotion.h": {
       "mode": "100644",
-      "sha256": "7761e2628a7a0b2dfcccce1727aef003649d13116637063d3ba0dfb859d73183"
+      "sha256": "e1e975109b8fd231c9f2362fb2a9325fa5bd7d5349c5604f82499569fc98548e"
     },
     "OptiScaler/dlssnr/DlssNr_Profiles.h": {
       "mode": "100644",
-      "sha256": "b57e5b92c86069a69f300d4c282d5d5b43c5668e228962b6596905957ba5ece8"
+      "sha256": "92d0f9b3d2e686672ae7d14d9cd57393659eabb2bf7f63f418dbdb9bd4644e52"
     },
     "OptiScaler/dlssnr/DlssNr_Proxy.cpp": {
       "mode": "100644",
@@ -1926,6 +2148,14 @@
     "OptiScaler/dlssnr/DlssNr_RetryRequest.h": {
       "mode": "100644",
       "sha256": "f04a48c31aca97552849d7516c239ded2c0e3ccbcdf71feb899dbfc0c669a2c3"
+    },
+    "OptiScaler/dlssnr/DlssNr_SafeStart.h": {
+      "mode": "100644",
+      "sha256": "a04d58fadd7cc1391681d45fbca018bfd1bbae72ceee96d0f96a4d59ba6497b4"
+    },
+    "OptiScaler/dlssnr/DlssNr_SceneCut_Vk.inl": {
+      "mode": "100644",
+      "sha256": "b7fbf3f731ffc1e4166a05303b4e0e1a1eb861b130d16cbb56339449d79d9c50"
     },
     "OptiScaler/dlssnr/DlssNr_Spatial_Vk.inl": {
       "mode": "100644",
@@ -1977,15 +2207,59 @@
     },
     "OptiScaler/dlssnr/DlssNr_VulkanRoute.h": {
       "mode": "100644",
-      "sha256": "cc9f03094026682186e23ad796dc230dc27ad90df13df53c982df9148f3044a9"
+      "sha256": "260b5fa297b8b66969a7cbf436cf5f512d94f0ff348375279807a217851c000d"
     },
     "OptiScaler/dlssnr/DlssNr_Weights.h": {
       "mode": "100644",
-      "sha256": "77f56c751af495e5d500a540d86a656fe023b6b77cc155f05afeebc30d4e5b4a"
+      "sha256": "e856ffb04372c46f46a498527c494d06ed9b5e7ac3513fc2daa5f804021ab212"
+    },
+    "OptiScaler/dlssnr/DlssNr_WeightsDiff.h": {
+      "mode": "100644",
+      "sha256": "a2c64b2a90645ad4e3a06b09a9104b1116f8fc2327a3bd3bd38305d05b0f752a"
+    },
+    "OptiScaler/dlssnr/DlssNr_WeightsOutcome.h": {
+      "mode": "100644",
+      "sha256": "53d0ef8b34c68d64078e56500116b808d2ec0a9bc257f93c5842229c3dfb2549"
     },
     "OptiScaler/dlssnr/DlssNr_WeightsRules.h": {
       "mode": "100644",
-      "sha256": "8fa823414aef9f1804f86147dbdc654ad0c70fc4a9de43272f63358c6178a469"
+      "sha256": "3ffbc248e2e500fb56d4bd5bcf6fa27a740bf269ece8daafd029470ef321c671"
+    },
+    "OptiScaler/dlssnr/DlssNr_WeightsUnpack.h": {
+      "mode": "100644",
+      "sha256": "f595c38b84bb9f2c84f1fb7e9cb81e725668b5cd97ffc279483ded7692b496cc"
+    },
+    "OptiScaler/dlssnr/ModelTap.cpp": {
+      "mode": "100644",
+      "sha256": "820a2ad8e1677045f937e691ce8dc88eadd652cff2e3c1dd5d7f5208a0611c1c"
+    },
+    "OptiScaler/dlssnr/ModelTap.h": {
+      "mode": "100644",
+      "sha256": "6d4054756a37b051ec8457c1126e8f9ee21a6e49db30439a74edca288bae2a1f"
+    },
+    "OptiScaler/dlssnr/ModelTapCore.h": {
+      "mode": "100644",
+      "sha256": "b9f41f7e1421eaab905af3c693bcd70c35d18aa8fd3d94d9c5ed6fbecc3413cf"
+    },
+    "OptiScaler/dlssnr/ModelTapData.h": {
+      "mode": "100644",
+      "sha256": "ae06e44cb64878779c5f351d7fd3d49c5e4061336957311391cbacca8c694ada"
+    },
+    "OptiScaler/dlssnr/ModelTapDataB.h": {
+      "mode": "100644",
+      "sha256": "dfd66768a72dda166db536c90ec4537f6cb6f7bc2d3133d36c9025d109d656cf"
+    },
+    "OptiScaler/dlssnr/ModelTapKernel.h": {
+      "mode": "100644",
+      "sha256": "b694bd0ba9195c93f6ac5e4562b3ecdbbd378df64fe66a324720b36dfc378305"
+    },
+    "OptiScaler/dlssnr/ModelTapProfiles.h": {
+      "mode": "100644",
+      "sha256": "a6f883ac2b5ccaf87a58c3bd8311f7f346817940069510decf60fafd55188d46"
+    },
+    "OptiScaler/dlssnr/ModelTapRecKey.h": {
+      "mode": "100644",
+      "sha256": "ab7baf6e3537b513a4de4ee4d7aad6b7841dca73d66e427efbe49ff60bd83c68"
     },
     "OptiScaler/dlssnr/PassProfiles.h": {
       "mode": "100644",
@@ -1995,13 +2269,113 @@
       "mode": "100644",
       "sha256": "87e265e941f49cb1a2106031482baefde3a41b1bcb7a22caa4cfe6996d322ede"
     },
+    "OptiScaler/dlssnr/engine_nvfp4/README.txt": {
+      "mode": "100644",
+      "sha256": "a9dcb97fac0b51ed4a7c0b3cd46b553c667aa62b152ab57890c3234c3dde0396"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/nr_engine.rc": {
+      "mode": "100644",
+      "sha256": "8fe6fb1ac9ad5922dceff136c3fd29758802b2a2ba10d18077016253db9c6bd1"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/nr_engine.vcxproj": {
+      "mode": "100644",
+      "sha256": "9186e64529b24df08a773e4681e99faac5d3508a953c5a14035f327a7c888e2e"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/shim.cpp": {
+      "mode": "100644",
+      "sha256": "008744ae109673e185ce2d2289e0e296d2194c3db2d02b924c48325ebe9088e6"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/tests/life.cpp": {
+      "mode": "100644",
+      "sha256": "17d71883f718ce02170c12de712fb653298d093d70a47f16067b13c45b5251e6"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/vit_reuse.h": {
+      "mode": "100644",
+      "sha256": "dba3e30029b9c9129c98ebfc7487894d01b9ac54d94b8beecf88cee5246cc44b"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/.gitattributes": {
+      "mode": "100644",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/LICENSE": {
+      "mode": "100644",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrFfnV2.cpp": {
+      "mode": "100644",
+      "sha256": "d7de47130dc76de35463db64d1236944e72dd09718ba3a143dae66240a7f99e8"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrFfnV2.h": {
+      "mode": "100644",
+      "sha256": "476ec3a2b396183c64fa8a2b5a3af8e32dbcd00695f69d44869ad167b08c7907"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrFourBitPlan.h": {
+      "mode": "100644",
+      "sha256": "161df55fda03d37ec66b5b0127b7a384b9907ac44de7693324f6f0ef5156c6d5"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp": {
+      "mode": "100644",
+      "sha256": "7d7d7b178d97f11c005db87396fb712c91e42407a1abd4c6e352e3b1c6da3888"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.h": {
+      "mode": "100644",
+      "sha256": "98795e835adf23f4e9ecbfff8c98a8721dde575217aeff4e5c9bf874ff86199f"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h": {
+      "mode": "100644",
+      "sha256": "bae66471eb96ddc8ec8376867c2fc17f4036f9b5812523c868cf8a045946a0e5"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrLayerDevice.h": {
+      "mode": "100644",
+      "sha256": "3c9c9bf3d4cbcb826158970861ac3422818d84b58156ea2d8cc9d552da3bd6a7"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrNet4.cpp": {
+      "mode": "100644",
+      "sha256": "e475991c30e2ad59141fc24384b3f126d0552b1ad01036ea125bb24c2b68ebe9"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrNet4.h": {
+      "mode": "100644",
+      "sha256": "d61d3590157d97a573af85d9a95e47a5a993403eb740e3ba13e44a2b0ca58371"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrSwin4.cpp": {
+      "mode": "100644",
+      "sha256": "5bf93632a1f03458218ed5ab4f36357eee3103b9d8c7503f1292ac9a99c3ecc4"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrSwin4.h": {
+      "mode": "100644",
+      "sha256": "1554460620a2bd7f610d3f036f903616c1614c2483e66ebe39cada196b5b1d50"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrWeightUpload.h": {
+      "mode": "100644",
+      "sha256": "6cb312dd460e1f7ceca297c56a19dce2c9eb8576a8c09a069048056da42c894b"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/SOURCE.txt": {
+      "mode": "100644",
+      "sha256": "10236591e5a6693b56397d9776aaf2e94cb78c7ed001d004318e1794d92db864"
+    },
+    "OptiScaler/dlssnr/engine_nvfp4/wilsjo/dlssnr/NrPassBorrowTables.h": {
+      "mode": "100644",
+      "sha256": "78fc9b5135b549048df49fedc1b04456b9567f72bf26e0a00af2ed8ad761b3a2"
+    },
+    "OptiScaler/dlssnr/engine_sets/FP8 (RTX 30+)/set.txt": {
+      "mode": "100644",
+      "sha256": "5e8f32cef4836ab59be7951b3d9ba1ed29a413b3c0a66c5f3a6ab94b21d80d63"
+    },
+    "OptiScaler/dlssnr/engine_sets/INT8 (RTX 30+)/set.txt": {
+      "mode": "100644",
+      "sha256": "8ce1cd225d959f34b6be4684786db923795aefe897dae32c3d0509619594500e"
+    },
+    "OptiScaler/dlssnr/engine_sets/NVFP4 (RTX 50)/set.txt": {
+      "mode": "100644",
+      "sha256": "80464be02a77fd9026e49d7840d56601d7478628405bb533ac3dd9d5222b1c74"
+    },
     "OptiScaler/dlssnr/forwarder/CMakeLists.txt": {
       "mode": "100644",
       "sha256": "ea504deea386b44e60f27fea46b8abb1f87c93f0a6b2f5d27cd1cdef208c524a"
     },
     "OptiScaler/dlssnr/forwarder/dlssnr_forwarder.cpp": {
       "mode": "100644",
-      "sha256": "d15a0a0eaf765f8ad37ea7843907ef944a369177f7ccdcff9000229882726d16"
+      "sha256": "b5058302bd49197e53b30d081ba8a2d948a80fc3dfedc3c4e8fc37ddae13324a"
     },
     "OptiScaler/dlssnr/forwarder/dlssnr_forwarder.rc": {
       "mode": "100644",
@@ -2010,6 +2384,22 @@
     "OptiScaler/dlssnr/forwarder/dlssnr_forwarder.vcxproj": {
       "mode": "100644",
       "sha256": "c14f8511aae7f5b91d9af27ceea1bfe3d3d6bd501ecdc674bba7416b7d99c2bb"
+    },
+    "OptiScaler/dlssnr/forwarder/kernel_regs.h": {
+      "mode": "100644",
+      "sha256": "6a27aef410d790946ca7be53b2aa00244b2bb44002f783429639a77b3202bf57"
+    },
+    "OptiScaler/dlssnr/forwarder/kernel_regs_worker.h": {
+      "mode": "100644",
+      "sha256": "c4d77afe47ec83d72e36b95e63c9f83a98aeb176d0f4249cb25ccbf487a9f3ce"
+    },
+    "OptiScaler/dlssnr/forwarder/kernel_weights_pick.h": {
+      "mode": "100644",
+      "sha256": "aff9101f229c2e10a33c2669b4dc9b564e3e913bdc45073afebd011aeb322f2c"
+    },
+    "OptiScaler/dlssnr/forwarder/weights_convert.h": {
+      "mode": "100644",
+      "sha256": "006efc254cee15da450a29dc97f197f1811188e2302b6c486c16c4056d37b977"
     },
     "OptiScaler/exports/d3d12.h": {
       "mode": "100644",
@@ -2057,7 +2447,7 @@
     },
     "OptiScaler/framegen/FGOutput.h": {
       "mode": "100644",
-      "sha256": "6ae605ae47ddd6cccf4e6541e74f0c3289b58d9939b52d1065324a8636846ce6"
+      "sha256": "4b83f05a3534727f3fbccc05ddc3ccfbc44c75f077d4fc8ac5db976b6e9a6df3"
     },
     "OptiScaler/framegen/FgWindowRule.h": {
       "mode": "100644",
@@ -2069,27 +2459,27 @@
     },
     "OptiScaler/framegen/IFGFeature.cpp": {
       "mode": "100644",
-      "sha256": "af9969e3f209312ea204e68f750453cfe93bbcedb6babe4afa655b6156467b2d"
+      "sha256": "7dadd844cbaf88a63a67648e570b9653be43cd13dbb14d6c5690cb4f5de0b213"
     },
     "OptiScaler/framegen/IFGFeature.h": {
       "mode": "100644",
-      "sha256": "0ef21b4eadf37d21691183146bbf482c06297c432cc9508b3999aaa9095e253b"
+      "sha256": "048f7e0a592900eb834c39a885d2b4be7811cab262cd0fb05708a9a6364914dc"
     },
     "OptiScaler/framegen/IFGFeature_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "9808a693fec86b3ffa96b2a43514a47de4e902ab79e10adc419f82908a1db8f4"
+      "sha256": "ab842d65c97e3a657e12c6579de57a03c17ec29138539b2a9d233ac58b5c4e44"
     },
     "OptiScaler/framegen/IFGFeature_Dx12.h": {
       "mode": "100644",
-      "sha256": "23b592a33e713007801ade67e8d501a6d64da9874e762aa52026d9a5580454d0"
+      "sha256": "601f18a95b79e413b7bb937ea09d0387c99b9b631488986c4983efbd8faaff3f"
     },
     "OptiScaler/framegen/IFGFeature_Vk.cpp": {
       "mode": "100644",
-      "sha256": "c0f3d1ddba7ab970d56ea7e6f90cc4fee8f056560cd11ddd33aa9eb599abbc70"
+      "sha256": "347a6cc21fa63aa991fc8abf4fddb8129e0b241123e255db0913e8d0abc2c523"
     },
     "OptiScaler/framegen/IFGFeature_Vk.h": {
       "mode": "100644",
-      "sha256": "1aa7cac0c0089a1f3f5848da4df79513ae2e64cf67b3ddb63f8a984b4a612204"
+      "sha256": "7823c18045a22c25e342e0067b2e5ee0781ba2d618a5c7062d915f2a783006b2"
     },
     "OptiScaler/framegen/OpticalMotionFg_Dx12.cpp": {
       "mode": "100644",
@@ -2101,15 +2491,15 @@
     },
     "OptiScaler/framegen/dlssg/DLSSG_Common.cpp": {
       "mode": "100644",
-      "sha256": "ad6f0e83cff1b24fc7fd350559d5a450b73104ff3420619af18564f2ccfd4e5a"
+      "sha256": "eaf0d4ed74b7646c92ae3ef7dd12d7e375b574096dd1140e563ead58da3f47bb"
     },
     "OptiScaler/framegen/dlssg/DLSSG_Common.h": {
       "mode": "100644",
-      "sha256": "1c7c247bfc8ef09d9de77e0e81817340bbdce27e6eb7abc54d51fd908f71ab3d"
+      "sha256": "a2d035d0c27fdf2087689dad7c1286ed5b6a6999db8f415478a2cfcc626d00d1"
     },
     "OptiScaler/framegen/dlssg/DLSSG_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "2442a7e703311d206c01523fbe2115bbf19fbe4d944fe4cffacb2c1b159facab"
+      "sha256": "58c6ff27b33003b5b01a255c839898c15403511e1f49798daa640b4690ec541d"
     },
     "OptiScaler/framegen/dlssg/DLSSG_Dx12.h": {
       "mode": "100644",
@@ -2117,7 +2507,7 @@
     },
     "OptiScaler/framegen/dlssg/DLSSG_Vk.cpp": {
       "mode": "100644",
-      "sha256": "b8404f44421b0a0ae0a6404fe7af6ffd317a638626cbf8574e9aabf1807ada7d"
+      "sha256": "db6195985577d826db41fe6d6e4f68c1077fde2e26c84b5b464e9da3f8d11cb4"
     },
     "OptiScaler/framegen/dlssg/DLSSG_Vk.h": {
       "mode": "100644",
@@ -2153,7 +2543,7 @@
     },
     "OptiScaler/framegen/f5low/F5Low_Vk.cpp": {
       "mode": "100644",
-      "sha256": "1703b7f94dc1db23226ad111dc4804d4b6104e1210543c39f2f041ceab27094b"
+      "sha256": "d88cad9eb6c1e22cdf7aa2edcbdcb1696ef27ebace0bb858ca2aa8836cd22ebf"
     },
     "OptiScaler/framegen/f5low/F5Low_Vk.h": {
       "mode": "100644",
@@ -2169,7 +2559,7 @@
     },
     "OptiScaler/framegen/ffx/FSRFG_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "03a3ab7acdf863224a67ee83d11a77f11b328307b32c9bb1d91c5b521ec30ccb"
+      "sha256": "92f554522d4a07d8c6335c92e3fea47ca409491bcc81ae90f4df3474c899e87d"
     },
     "OptiScaler/framegen/ffx/FSRFG_Dx12.h": {
       "mode": "100644",
@@ -2177,11 +2567,27 @@
     },
     "OptiScaler/framegen/ffx/FSRFG_Vk.cpp": {
       "mode": "100644",
-      "sha256": "9ba13593643d7b1eee60b3ecaa7ef738898fc49d7c899b303d600a4fde2b3cee"
+      "sha256": "eb7fa0551cb1e4cb9aef674a718b13a010de1a9ff78b9cf6ec70de53287a04d8"
     },
     "OptiScaler/framegen/ffx/FSRFG_Vk.h": {
       "mode": "100644",
-      "sha256": "1b719ade5587f931cf0b5652b5a9402291f7ff31d44c5d71a44b3b0c47f5593f"
+      "sha256": "8655d0d7219f2cd2db1b4fa4318c9d2ff343e459d28dcec994c7efc8cbfa994b"
+    },
+    "OptiScaler/framegen/flipmeter/FlipMeterFG_Dx12.cpp": {
+      "mode": "100644",
+      "sha256": "f229180734f6b2411f7727ec641bfc2438ccc3654232f00817d3d9d0b6ce4d7e"
+    },
+    "OptiScaler/framegen/flipmeter/FlipMeterFG_Dx12.h": {
+      "mode": "100644",
+      "sha256": "c52f9a443b257c6f752465cfd748fe1a526db38276328f9e384b451caa4c4d36"
+    },
+    "OptiScaler/framegen/flipmeter/FlipMeterSwapChain.cpp": {
+      "mode": "100644",
+      "sha256": "85c94d94c8aeafb845204b56fc05f495c7a1a33aff9bef4972d1729a9e1ea43f"
+    },
+    "OptiScaler/framegen/flipmeter/FlipMeterSwapChain.h": {
+      "mode": "100644",
+      "sha256": "e4be77d0369107b46cb5aeb2f971cda55a22645390a1026c2c69e591e4469b22"
     },
     "OptiScaler/framegen/mfgunlock/FamilyAmpere.h": {
       "mode": "100644",
@@ -2261,15 +2667,19 @@
     },
     "OptiScaler/framegen/nvngx/IFGNvngx.h": {
       "mode": "100644",
-      "sha256": "f67bbcc1f097f1f92a966a100b92e6d53355421d461036d649f7f1fd0b023223"
+      "sha256": "4167363e8c8aecabb2d87cdadf53c5ac2cc5ad5e7b44e2fc195d5b13a340b7c4"
+    },
+    "OptiScaler/framegen/nvngx/NvngxVkLayouts.h": {
+      "mode": "100644",
+      "sha256": "265766f6b03d02c7f68feaeed050043037dd50d1d940d40dcb6f4f5c371548ed"
     },
     "OptiScaler/framegen/nvngx/Nvngx_Arturs.cpp": {
       "mode": "100644",
-      "sha256": "c0b37eb7ae3453232833dac54d0dd31b9ec0df14278b4b0e626cc072cbeed7bf"
+      "sha256": "91563d6ac18eac7f3228a5f3999e2bb35463c3baa4bcea07d7f4d305a652eebc"
     },
     "OptiScaler/framegen/nvngx/Nvngx_Arturs.h": {
       "mode": "100644",
-      "sha256": "42c5f1504589889db41bb4d0bc5366356982db16a4af34c25e9cc637097cd450"
+      "sha256": "5ab467065f863cb0ec00a23793e66d59edb23ada954a9207edf7be229a7d03dd"
     },
     "OptiScaler/framegen/nvngx/Nvngx_Combo.cpp": {
       "mode": "100644",
@@ -2277,27 +2687,27 @@
     },
     "OptiScaler/framegen/nvngx/Nvngx_Combo.h": {
       "mode": "100644",
-      "sha256": "0c93d63a888b87dae683f13102f9fc0866591d0dd9da2890d3123ed74dfaec4f"
+      "sha256": "1e8170e14c61022da0ea82d4fb98274a316fb55017cb67593bcceb08a45fffb6"
     },
     "OptiScaler/framegen/nvngx/Nvngx_Custom.cpp": {
       "mode": "100644",
-      "sha256": "efcca259647de92cbe5829087e58f0a582a3edfc88d26343dcffc2ea4a1bbcc1"
+      "sha256": "9ebf547b61c66084a3db5f6ef2a9c7990b7ab2bd84d19fc4a626966bf6a4ecdc"
     },
     "OptiScaler/framegen/nvngx/Nvngx_Custom.h": {
       "mode": "100644",
-      "sha256": "5899c0b198bde97cc3a5e58c65d31b326aaca682dc65f82873aa5eef4a6fc9b1"
+      "sha256": "7b03ed18dffd7a8e34231dba131cfe1fda221018c068183b8b15c5e11c1a8450"
     },
     "OptiScaler/framegen/nvngx/Nvngx_DllProxy.cpp": {
       "mode": "100644",
-      "sha256": "66127242abf9bf64bffcd77cee50a9044b7ceb81ac1e2b8f221d6ad90c42f9da"
+      "sha256": "0e4c05e3f9b180460bf3e5724603ce8610481889dbc8c9a4a6d009c1f33c5858"
     },
     "OptiScaler/framegen/nvngx/Nvngx_DllProxy.h": {
       "mode": "100644",
-      "sha256": "fcac10eb4e000606b7563aaa58713daed3abfb53a41651eda899ee459516eaea"
+      "sha256": "65bc2e7025f70d5b034b93afd299bdf1fa7d6993df97683f5a87a05674589099"
     },
     "OptiScaler/framegen/nvngx/Nvngx_FFX.cpp": {
       "mode": "100644",
-      "sha256": "10fc3c9f91addeff117db37abfb72501f55c462329de4a7bb64922003e57760e"
+      "sha256": "2cdf8ae4f3e008f2bc7a37152bb4168b577f19b52a333fdb705652f2895ecccf"
     },
     "OptiScaler/framegen/nvngx/Nvngx_FFX.h": {
       "mode": "100644",
@@ -2305,15 +2715,15 @@
     },
     "OptiScaler/framegen/nvngx/Nvngx_FG.cpp": {
       "mode": "100644",
-      "sha256": "6fd8e9451c13f35f0ae90b5422fece2f746763955384706e20e8ca2b9fc179ba"
+      "sha256": "943da324901f1eee7f1d2e31866f21272a4e45ded0ec70d5e816a9511134ac28"
     },
     "OptiScaler/framegen/nvngx/Nvngx_FG.h": {
       "mode": "100644",
-      "sha256": "98bb3f8b5ee55a25a2eda15acf7651805ff56c55d91d6ad2f8c74c4524e6e672"
+      "sha256": "4f677b7281354266b5e66c647223a744663c6d094914d82b0d090535852b4b5d"
     },
     "OptiScaler/framegen/nvngx/Nvngx_Nukems.cpp": {
       "mode": "100644",
-      "sha256": "748944cc69651dc741aed00d926942e2e98548fec2e4778e94bbcb27bba4eae8"
+      "sha256": "dc52b4c8f4b4939e376d8b7cc7d25cfaff368183589b67e27017814f759fce68"
     },
     "OptiScaler/framegen/nvngx/Nvngx_Nukems.h": {
       "mode": "100644",
@@ -2325,15 +2735,15 @@
     },
     "OptiScaler/framegen/xefg/XeFG_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "2b42690ca552c3f9e04a62d21b748d6ebc5bce658ca61235b19a1a67a4583809"
+      "sha256": "e114d86fea2c09a5cf25d554c18fb48f556b84834822c897bcf6726c839a3be9"
     },
     "OptiScaler/framegen/xefg/XeFG_Dx12.h": {
       "mode": "100644",
-      "sha256": "035041330d36f6534e191b6c89c89f4bd8b6a0b90b5ed4ecfb2a427000608e38"
+      "sha256": "0dc249c908a5d56eecb02a4df1019b0c1df8e699a943c48d32703e432a561681"
     },
     "OptiScaler/framegen/xefg/XeFG_DynamicCap.h": {
       "mode": "100644",
-      "sha256": "a00d018c48d7b927c43bfcab5cd20dd51b995f4cc52e39f3a55e9d0b0400dfeb"
+      "sha256": "d222a8d2933a74fe9a4f0c607aa695e76bd03a04bf1dfbe093e59ec344d409a0"
     },
     "OptiScaler/framegen/xefg/XeFG_DynamicCount.h": {
       "mode": "100644",
@@ -2373,7 +2783,7 @@
     },
     "OptiScaler/fsr4/FSR4Models.cpp": {
       "mode": "100644",
-      "sha256": "3c77aad3c26c6b21c382859438e079bfe2f4fb6f5c5467c9d1f4d559b06b6e4f"
+      "sha256": "13bafabd4632fda73d312ff7a503dc7f452635870398835e4232850bfc1b47cc"
     },
     "OptiScaler/fsr4/FSR4Models.h": {
       "mode": "100644",
@@ -2415,13 +2825,17 @@
       "mode": "100644",
       "sha256": "1f007892f1dbf3b9f2e1eb696ce803699b3dd5663314fba8427b3109be5cf5c2"
     },
+    "OptiScaler/hooks/AmdExtFlipMeter.h": {
+      "mode": "100644",
+      "sha256": "ddacc9a75db22a69e7bd9475acffea56a7bc4fc10c64896736c6bd0d3ee0cd88"
+    },
     "OptiScaler/hooks/Amdxc64_Hooks.cpp": {
       "mode": "100644",
-      "sha256": "22f4bd046bcb94e92f795d265bfc07e08bfde3d9eb21ef2aae6fdaaa417cc7ee"
+      "sha256": "808c23d5ae27fc6d26cff8fa9c769f7f93f8d7b3ad7694fd1c64a9a81ea456f8"
     },
     "OptiScaler/hooks/Amdxc64_Hooks.h": {
       "mode": "100644",
-      "sha256": "7ce36aad63c7bf5d8584354c1112d9938876175032a6b0f67cd117c1d044f0f9"
+      "sha256": "cdfa52a19ccc9031ae548ff10650e6925afdbcb27d60734db768cd34f3e25d8b"
     },
     "OptiScaler/hooks/CommandBuffer_StateTracker.h": {
       "mode": "100644",
@@ -2485,7 +2899,7 @@
     },
     "OptiScaler/hooks/FG_Hooks.cpp": {
       "mode": "100644",
-      "sha256": "b6537101945391ba6c4064fea34efcd323a0c2887d4264c01b107450ec2630be"
+      "sha256": "a82f915449622310bbbf3eebe22451de2125b4f22ac551426442aacf996b04cc"
     },
     "OptiScaler/hooks/FG_Hooks.h": {
       "mode": "100644",
@@ -2509,11 +2923,11 @@
     },
     "OptiScaler/hooks/LibraryLoad_Hooks.cpp": {
       "mode": "100644",
-      "sha256": "88d7debf302d5f7bb2c0df4541d6bf49fe70b3d33705cc94ab4dc47e070b5a6f"
+      "sha256": "2534b61be2f71796d77386baf6a5f1d70a04501e91f629adfbb775ca9428cdae"
     },
     "OptiScaler/hooks/LibraryLoad_Hooks.h": {
       "mode": "100644",
-      "sha256": "fc328a3ceae473f1315dc757c856aa3b220ddab3b156d7f222ce9cfb87127b01"
+      "sha256": "21142789f63e1876a12b7e644ebce989fb3c53394aacfbc62aa54c58d4010d79"
     },
     "OptiScaler/hooks/Ntdll_Hooks.h": {
       "mode": "100644",
@@ -2521,7 +2935,7 @@
     },
     "OptiScaler/hooks/Reflex_Hooks.cpp": {
       "mode": "100644",
-      "sha256": "62cfdeafd47f8bddae6f1fa07513530e92b5b792007627acf9f0e0393b851b99"
+      "sha256": "813624e8db40a8fb59003e8f577972cf1a088d62e01811b823f8fd9cb5a90d4a"
     },
     "OptiScaler/hooks/Reflex_Hooks.cpp.new": {
       "mode": "100644",
@@ -2537,11 +2951,11 @@
     },
     "OptiScaler/hooks/Streamline_Hooks.cpp": {
       "mode": "100644",
-      "sha256": "b1f7bcb4561144b5546a76f590f6938c6a3a3bb1f90a6582ea631b91bac02f7d"
+      "sha256": "fcb624296062be4784fd27aa7f547e1383a0aae5eee38fa6dd5d2e24ccb0cf2c"
     },
     "OptiScaler/hooks/Streamline_Hooks.h": {
       "mode": "100644",
-      "sha256": "01a9e401f917efb8638d3c961d881d7f45b67f7553671893e7c2cd69fc0d5abf"
+      "sha256": "bd925692420462bb4ba4c33d90200a3604349943828136b6da33276bddf26b9f"
     },
     "OptiScaler/hooks/SwapchainCreateRule.h": {
       "mode": "100644",
@@ -2549,19 +2963,19 @@
     },
     "OptiScaler/hooks/Vulkan_Hooks.cpp": {
       "mode": "100644",
-      "sha256": "a95a2cfcf4cfc801c2c742aaa1f11f1b04829c5d5ef9255d7530c716887e1cf4"
+      "sha256": "58c5f2d9d2275aa6fbc23acf0fbe24ec0c48bd406e5783ae391c395042fbd6c9"
     },
     "OptiScaler/hooks/Vulkan_Hooks.h": {
       "mode": "100644",
-      "sha256": "37d5a3a72d2a5182f88b1d72e71a8daafc1f3b3752305d3b2b9a2a46aa56fb7e"
+      "sha256": "798d77201af1f86fd5b653ccdd7f8cf76a1f340f7742109e68fffb2ff427f888"
     },
     "OptiScaler/hooks/VulkanwDx12_Hooks.cpp": {
       "mode": "100644",
-      "sha256": "ef925e292155f18411ff0219ad045ae22a92b2f0cb0bad6a918922c4c71a86c8"
+      "sha256": "a7d15888ce2b5ca5a4b6d154b14d8ba6ed5a4a811d446cbc374fee7da3cdca9a"
     },
     "OptiScaler/hooks/VulkanwDx12_Hooks.h": {
       "mode": "100644",
-      "sha256": "ae92366ceb91142eb226462cfb13da257936dc71e4fce397f5793d7ba2a7ddf5"
+      "sha256": "d2f292b85d4aca8d03d378da498edcf01ffd2707d3b202f3c3134dac1296fe41"
     },
     "OptiScaler/hooks/Wintrust_Hooks.h": {
       "mode": "100644",
@@ -2585,7 +2999,7 @@
     },
     "OptiScaler/hudfix/Hudfix_Vk.cpp": {
       "mode": "100644",
-      "sha256": "edbf02b936e3b167ba3033191678d964747b199c7884e26f0ab69cb3193bd421"
+      "sha256": "43ddbf36ca670d86e6a52441b1099066da9099addb0bbb7cea6e93a4c603c151"
     },
     "OptiScaler/hudfix/Hudfix_Vk.h": {
       "mode": "100644",
@@ -2621,7 +3035,7 @@
     },
     "OptiScaler/include/device_info/device_info.cpp": {
       "mode": "100644",
-      "sha256": "eb33c7bf3fbf88d21771ec8f68945426f2a6630e34c03b7f40741b559c0492e5"
+      "sha256": "239aa2500c55550a0038a84e9667c3b7ecb040311072b565b2865dfc1771e705"
     },
     "OptiScaler/include/device_info/device_info.hpp": {
       "mode": "100644",
@@ -2945,7 +3359,7 @@
     },
     "OptiScaler/inputs/FG/FSR3_Dx12_FG.cpp": {
       "mode": "100644",
-      "sha256": "96a113ae507f7730da1ee4596a6f7fed29788de24baad11ea97318704a86e00b"
+      "sha256": "3af8098e4a7f9b4aa50186ce1f070ee8d6dca9976123bb0f227cd3a16f8b92c0"
     },
     "OptiScaler/inputs/FG/FSR3_Dx12_FG.h": {
       "mode": "100644",
@@ -2961,11 +3375,11 @@
     },
     "OptiScaler/inputs/FG/Streamline_Inputs.cpp": {
       "mode": "100644",
-      "sha256": "8e16b80ede3b4eecaa903c57e4638b8044dac7b3b1e981ac1e6fc63e64f1626f"
+      "sha256": "b20d79bde7b955356e84d686642e335f93ae28ccd8f43ca88a288c5b7cab7476"
     },
     "OptiScaler/inputs/FG/Streamline_Inputs.h": {
       "mode": "100644",
-      "sha256": "991d99c71b93547805d96e6b86911f925a631cd967250da129d361174ea391d6"
+      "sha256": "7c9b89b1c06c19e9f8973c5fdb65b1c16c3b9a03aef27cc18aba36b84c0bd9cd"
     },
     "OptiScaler/inputs/FG/Streamline_Inputs_Sl1_Dx12.cpp": {
       "mode": "100644",
@@ -2985,7 +3399,7 @@
     },
     "OptiScaler/inputs/FG/Upscaler_Inputs_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "f46a127524374e939dbfcf700ff619e469b1ac20f196ab67fe50fcb08f3c40cc"
+      "sha256": "d1663fa39dcdfc991cb31f9fbf88146aeeb2d6f33cc3434927c378ae56cc4e20"
     },
     "OptiScaler/inputs/FG/Upscaler_Inputs_Dx12.h": {
       "mode": "100644",
@@ -3001,7 +3415,7 @@
     },
     "OptiScaler/inputs/FSR2_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "59ffca5cc0fe68b8d5ed75fdad3a6839d29bd1dedccd85c020b55b4d9fb881f3"
+      "sha256": "d74dacace81074ca4ae5d1ca890aad794eff547b09261af3fea7d8ceb409a30b"
     },
     "OptiScaler/inputs/FSR2_Dx11.h": {
       "mode": "100644",
@@ -3009,7 +3423,7 @@
     },
     "OptiScaler/inputs/FSR2_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "70ea21bfa578e6bd4a84e8f14c0269661f2aa4b2ef9a0b8189e4cbad7043d6e6"
+      "sha256": "b943327d28bcfe18527112ec7f5cd881956997b3ff571fd6aaf3c68a48a4074a"
     },
     "OptiScaler/inputs/FSR2_Dx12.h": {
       "mode": "100644",
@@ -3017,7 +3431,7 @@
     },
     "OptiScaler/inputs/FSR2_Vk.cpp": {
       "mode": "100644",
-      "sha256": "064aee46a8b26e6c9243a89c24643f7b85ecfc289385a8185ddb529c39a1593f"
+      "sha256": "f11e8d14ba2de8fdfbee811969bbbcd7cc4f88e432a73b03dd7053fa649a9b2c"
     },
     "OptiScaler/inputs/FSR2_Vk.h": {
       "mode": "100644",
@@ -3025,7 +3439,7 @@
     },
     "OptiScaler/inputs/FSR3_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "d98d6d1ba58b80fdc94060b99741ae2710be4138d481d10b585889e23d24cdfa"
+      "sha256": "b7ea086e2590058cca21e2cd509d383b2875461420a724419848f4b9b17e653a"
     },
     "OptiScaler/inputs/FSR3_Dx12.h": {
       "mode": "100644",
@@ -3033,7 +3447,7 @@
     },
     "OptiScaler/inputs/FfxApiExe_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "2064cb40149f5fd722db40a7fcb128dd8756f778aa1e28ef6ff436e3053eacc5"
+      "sha256": "bae77c7a1c0fffabceb95e2906153426756d5d77c5d0f2049e464a4acaa495a2"
     },
     "OptiScaler/inputs/FfxApiExe_Dx12.h": {
       "mode": "100644",
@@ -3041,7 +3455,7 @@
     },
     "OptiScaler/inputs/FfxApi_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "a188a6b35446a676874c6c47106fa1d8b5e8457c211a6d2811d41e5bcb4e348f"
+      "sha256": "054eb911bba22322cd1d259f130c42536f22b6ae256f3be0f67ff84ec25dab82"
     },
     "OptiScaler/inputs/FfxApi_Dx12.h": {
       "mode": "100644",
@@ -3049,7 +3463,7 @@
     },
     "OptiScaler/inputs/FfxApi_Vk.cpp": {
       "mode": "100644",
-      "sha256": "e0b8f51c12d7bab7e30ec694b0b15aaf61443785752952aa57eee95c12b9b964"
+      "sha256": "e3348e619b25fdb88369804867f6da1bfd2f436c78690547251a0eb80bdff1b6"
     },
     "OptiScaler/inputs/FfxApi_Vk.h": {
       "mode": "100644",
@@ -3065,15 +3479,15 @@
     },
     "OptiScaler/inputs/NVNGX_DLSS_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "5bf7727b6d9fae88864f313d3638e5368f7e94e6533d99e8d04b443a22852b5f"
+      "sha256": "77f52e897eb4352a515e6f6a776e90a24316d4e7f671d6acb575484693e960f8"
     },
     "OptiScaler/inputs/NVNGX_DLSS_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "2bcc66b46b6c0c8d098a164fd46a39d624f2c2f0ecf71745f99456f2c6d5ef8b"
+      "sha256": "1a52fedcceff9e7fbfb945116ba18b664c2d70c992e2d5921ee92a165e7e87d2"
     },
     "OptiScaler/inputs/NVNGX_DLSS_Vk.cpp": {
       "mode": "100644",
-      "sha256": "e56c8ef4f9d9734e228210c6d7a13a43b410ecbce9be3374260d8d4d2dfdfb65"
+      "sha256": "f3c8e043cc1cc67fdfea7490b977c5d368a8897868ecb7c81996c8048ae6b793"
     },
     "OptiScaler/inputs/NgxFeatureRegistry.h": {
       "mode": "100644",
@@ -3257,7 +3671,7 @@
     },
     "OptiScaler/low_latency/input/OutputRule.h": {
       "mode": "100644",
-      "sha256": "373990d370fa8f22440caa9997520b026ac5aa3fb6a7414ad65a24761d853e06"
+      "sha256": "9a996b203c0b4b8ab11d4edf3e15b679f8955e826562bb8d26f999d16bc63968"
     },
     "OptiScaler/low_latency/input/UeInputRule.h": {
       "mode": "100644",
@@ -3285,15 +3699,15 @@
     },
     "OptiScaler/low_latency/input/input_common.cpp": {
       "mode": "100644",
-      "sha256": "b2ab944b2ef234f64d81cb1f713af30d12ff2fa2eada3a81ba9666c121922aac"
+      "sha256": "8b2cd2e2d08a06e4e67415993a2e8b07e90fa23e98ac9acc395a918b9d45ad51"
     },
     "OptiScaler/low_latency/input/input_common.h": {
       "mode": "100644",
-      "sha256": "16bbd579fa681d066a95df6b65c58afb3c62a09576bf9e951caf1dad69b26b0f"
+      "sha256": "c56a5a632457eaa4d7836cf409c98caae3e74c448189c2ce0424d4c4649db89d"
     },
     "OptiScaler/low_latency/input/input_reflex.cpp": {
       "mode": "100644",
-      "sha256": "735763e05a0c868b443ce6f65cd7b8196bbeda9ff0dce3a0db8109080251fa8f"
+      "sha256": "62f5559b87d28eefbf97deb2582beffd83b8d1b9299b3c97199ad9b794e489c8"
     },
     "OptiScaler/low_latency/input/input_reflex.h": {
       "mode": "100644",
@@ -3309,7 +3723,7 @@
     },
     "OptiScaler/low_latency/input/input_uell.cpp": {
       "mode": "100644",
-      "sha256": "b8cacc22fcfebc526e4f1c12225dd427ca27c5cf03647798d96b401a70b164f4"
+      "sha256": "b5482c64786734e1e9bb98434faf0ae84145760a575d194780b94b438ef6e6cd"
     },
     "OptiScaler/low_latency/input/input_uell.h": {
       "mode": "100644",
@@ -3317,7 +3731,7 @@
     },
     "OptiScaler/low_latency/input/input_xell.cpp": {
       "mode": "100644",
-      "sha256": "5a9805b9f37af1e3c05bc1dc896938956a17f2fa052e8e081441094ba86d6246"
+      "sha256": "6711211e23a27e1e5817304617f8cdb7a9ffcacf544f820624c533abd4548352"
     },
     "OptiScaler/low_latency/input/input_xell.h": {
       "mode": "100644",
@@ -3333,11 +3747,11 @@
     },
     "OptiScaler/low_latency/low_latency_tech/ll_antilag2.cpp": {
       "mode": "100644",
-      "sha256": "1d3ca3473bc4e507f570d634f9bf2852e9a7281e53d3b6ae0d5c7a3fa62a1793"
+      "sha256": "4ce77d1cad36468045159bbbf8aa5b4eb647c4af43d1d0d01788ef85868d20f0"
     },
     "OptiScaler/low_latency/low_latency_tech/ll_antilag2.h": {
       "mode": "100644",
-      "sha256": "5a913746d3d17a639921879c6a358de6d06216ac50a16f74cba905c419bb4510"
+      "sha256": "beb9313e68300204296a017d47672c2db59ff76121c9005d62ea2264cb24df72"
     },
     "OptiScaler/low_latency/low_latency_tech/ll_antilag_vk.cpp": {
       "mode": "100644",
@@ -3345,7 +3759,7 @@
     },
     "OptiScaler/low_latency/low_latency_tech/ll_antilag_vk.h": {
       "mode": "100644",
-      "sha256": "70a595782e3df2cadfb3d55c03a6c69d60312d521c828abcbfa1c59b040986b3"
+      "sha256": "3dcefd44d2e043cb0185ec97f225a275eb298db3997b4a6fd9ac23f5e6414121"
     },
     "OptiScaler/low_latency/low_latency_tech/ll_fps_limiter.cpp": {
       "mode": "100644",
@@ -3389,11 +3803,11 @@
     },
     "OptiScaler/low_latency/low_latency_tech/ll_xell.cpp": {
       "mode": "100644",
-      "sha256": "1990502c223d82d460c14f8c152b166991525ef4307cfd54c8926edc2c81304c"
+      "sha256": "391f075d5b9361487c882e3d02cae429cc21d043691a0500c3d963b160a98907"
     },
     "OptiScaler/low_latency/low_latency_tech/ll_xell.h": {
       "mode": "100644",
-      "sha256": "73621eab59957ad7989e4073bf2e1ed945ec40d42f415eb02c05f8247dfb6fcc"
+      "sha256": "7709183c9ce95fb95d14e56d44443ecb89645486bc8ac22a5cb5f0c51f617d0d"
     },
     "OptiScaler/low_latency/low_latency_tech/low_latency_tech.h": {
       "mode": "100644",
@@ -3417,7 +3831,7 @@
     },
     "OptiScaler/menu/MenuPages.h": {
       "mode": "100644",
-      "sha256": "51c0e10cd4065633941959165a9133aa37d507dad3c36b3702dbc2fc3be7e77c"
+      "sha256": "88a4bfe463acd071c5d52a03bc4cdc76264572f334a4d11647a920459eee208c"
     },
     "OptiScaler/menu/NotificationsPage.cpp": {
       "mode": "100644",
@@ -3441,7 +3855,7 @@
     },
     "OptiScaler/menu/StatusPage.cpp": {
       "mode": "100644",
-      "sha256": "aa6ddba3c4fbc299d75e99fb7b63efabe7ba3c7c1313de8aac6ee874648df123"
+      "sha256": "fa6c7bae8cec69786ed3152c6f7fd6765402a8f848b5e961f0fd06f51db88ca2"
     },
     "OptiScaler/menu/StatusPage.h": {
       "mode": "100644",
@@ -3449,7 +3863,7 @@
     },
     "OptiScaler/menu/StatusPageRules.h": {
       "mode": "100644",
-      "sha256": "f28985fb132b209db9b335d869ec89be2bb8f02e9bc97fcd92980918d8198f0e"
+      "sha256": "4001df4439b60df4905849edfa3c4e1f78236ad58dc2b0ac26978b44bfa5ed3f"
     },
     "OptiScaler/menu/font/Hack-Regular.ttf": {
       "mode": "100644",
@@ -3473,7 +3887,7 @@
     },
     "OptiScaler/menu/input/input_system.cpp": {
       "mode": "100644",
-      "sha256": "79a34cc501db78b4e5b0d82888dab9ca4089d15fddbf59027889f31653184c06"
+      "sha256": "0c8c3f27b796ad100bb1c529d8abb711f94d3c6c6a25570597719ee1f85aa59f"
     },
     "OptiScaler/menu/input/input_system.h": {
       "mode": "100644",
@@ -3485,15 +3899,19 @@
     },
     "OptiScaler/menu/input/input_system_detours.cpp": {
       "mode": "100644",
-      "sha256": "f96138a62050adc31e8daf2b650c00ae9869a40b36fc5eaf76b67149a8517c5c"
+      "sha256": "7432630752ee650be9d9525a1a552e912c19548218a21c846df23348cce8befd"
+    },
+    "OptiScaler/menu/input/input_system_di_filter.h": {
+      "mode": "100644",
+      "sha256": "ca4a3dfca1631c564ee65b84ebcf79677e27d96ca1b0e2ea6e8ec498bb08cd84"
     },
     "OptiScaler/menu/input/input_system_directinput.cpp": {
       "mode": "100644",
-      "sha256": "b485f978c8b7e557892ce1c5a68ee983e9635469704ddf7b8835a1e43f8150c7"
+      "sha256": "47590848a8b9c1fbf8fad21e1ff3a1b62713495ddd9bc4ea65be2b0b13f7b9d0"
     },
     "OptiScaler/menu/input/input_system_gameinput.cpp": {
       "mode": "100644",
-      "sha256": "2ac46f129bb665586fe0330edc6678ba9160b94262c66b431bddde0366aa73c1"
+      "sha256": "1182073bcbf9dc0c4aaf5069edeb8a299358d71f956ee11231ebc64d7a85faeb"
     },
     "OptiScaler/menu/input/input_system_hid.cpp": {
       "mode": "100644",
@@ -3501,31 +3919,31 @@
     },
     "OptiScaler/menu/input/input_system_internal.h": {
       "mode": "100644",
-      "sha256": "75b4e8301428c382843e58d17a0088f29c506d99ad7ba8ddc17f6937539f255b"
+      "sha256": "c49ec3e1e49645130655a7a803d329e758dc6701d917559cf222bc907cfbaff6"
     },
     "OptiScaler/menu/input/input_system_messages.cpp": {
       "mode": "100644",
-      "sha256": "f139162f04939afd2ae701da8f306d93a031589c19f44ae7442cf3bdad708896"
+      "sha256": "84f165c380e077e3c91a1073fb4d89d71c64f682e1b153f02615903e1b7552b3"
     },
     "OptiScaler/menu/input/input_system_raw.cpp": {
       "mode": "100644",
-      "sha256": "865fecdc941878f3a618e98818667bfd2eba86137b27aef7f86983a283d966a1"
+      "sha256": "b9c27ce361304063ee9f0d77d786386db66be9e60609c30b751d146325fd5373"
     },
     "OptiScaler/menu/input/input_system_window.cpp": {
       "mode": "100644",
-      "sha256": "f7d43607858b115143137c5a374d93892d86ea30979b54fda8bcc28228f0c076"
+      "sha256": "1bd8569a0958547b90c3671ab4c22ac50acce0443416ee996a0184c3987f5324"
     },
     "OptiScaler/menu/input/input_system_windows_hooks.cpp": {
       "mode": "100644",
-      "sha256": "98d9a887557ffe3a17f860056f25e9c08940585e6c3d7eadd841edab0d55f812"
+      "sha256": "9c441749b9b00c028c7d480618bab444555a8401e3d4f690399c427d48b0d5c6"
     },
     "OptiScaler/menu/input/input_system_xinput.cpp": {
       "mode": "100644",
-      "sha256": "3a2b38e5a1cd7e41350b107e0c609dfee4361c5c75cd0c42f71a41f87919d188"
+      "sha256": "1dd83029cf5a225f0c40e6412032b94ea54aa89530a3eb52dd8d8eedaece1f83"
     },
     "OptiScaler/menu/menu_common.cpp": {
       "mode": "100644",
-      "sha256": "81c3b11fd31bc978a5919bd9c0a385f46c29dd7f755cce8e0520e091e9dce202"
+      "sha256": "0749e4768de8586fe528a3a44c28481902a1e1a7243561fac4065071e85734f7"
     },
     "OptiScaler/menu/menu_common.h": {
       "mode": "100644",
@@ -3565,7 +3983,7 @@
     },
     "OptiScaler/menu/menu_overlay_dx.cpp": {
       "mode": "100644",
-      "sha256": "80648ddc6cf1e2f37bef6218bd7e5bf9ce0782c4a1454de756bb3a49a9425529"
+      "sha256": "584f708d4b0cbcacf2abca131169e838c2c49ea3112c11c38a6c1e9cc2087575"
     },
     "OptiScaler/menu/menu_overlay_dx.h": {
       "mode": "100644",
@@ -3581,15 +3999,15 @@
     },
     "OptiScaler/menu/overlay_sensor_parsers.h": {
       "mode": "100644",
-      "sha256": "04a4e0c9ca1194316ea1b23261744fb7172fc90c3fb2b106bb82ffeffd5affef"
+      "sha256": "568ad6f895eaba462c6167cbaada70397d38af806bf4f211871a7860a8da95c0"
     },
     "OptiScaler/menu/overlay_telemetry.cpp": {
       "mode": "100644",
-      "sha256": "79da476ff81c59b845a62b021f8032054a8e4caab2eb870dfa4f68658fa097ae"
+      "sha256": "b7513638ab222768882e004b909f85b7e60e45c706434dba5f1d6313e5a27174"
     },
     "OptiScaler/menu/overlay_telemetry.h": {
       "mode": "100644",
-      "sha256": "887e6ef336c55230c179c6e26de4b7698b55eb527240c9b019944f26224a97f5"
+      "sha256": "b9786c04f6dab6f1e22d3e3421566ec26d3ad220aa21eb0f7c6fa09f298b9b12"
     },
     "OptiScaler/misc/CrashDumps.cpp": {
       "mode": "100644",
@@ -3601,7 +4019,7 @@
     },
     "OptiScaler/misc/CustomProviders.h": {
       "mode": "100644",
-      "sha256": "4ec14adca81f81c0e568dbdadc8dd1e215a10a6bd7ea545cec99db2ef19ce24c"
+      "sha256": "84e0686e051f87d9ab72e69ec87576fba42f6de36d6033f26cf821de0f3ce4d2"
     },
     "OptiScaler/misc/D3d12Binding.h": {
       "mode": "100644",
@@ -3625,11 +4043,15 @@
     },
     "OptiScaler/misc/FrameLimit.cpp": {
       "mode": "100644",
-      "sha256": "1adbf3123750c044a91e66ec4d4a68f94e27706e3f4c0f3bcf10d17f40e2d74b"
+      "sha256": "957feb83a5dfd5c4e39c532a5fcfe68287d230ff1bf0687af31c73d29b46b8cf"
     },
     "OptiScaler/misc/FrameLimit.h": {
       "mode": "100644",
       "sha256": "f554e94368292e837323318f6e23ebcec8a3ef4c5fb0aa26d754ebba99221cd4"
+    },
+    "OptiScaler/misc/FrameLimitClock.h": {
+      "mode": "100644",
+      "sha256": "e51406d985bf01ce40e039a0cc4a0f182e8a2130f815d6abb120f780af5b9f9e"
     },
     "OptiScaler/misc/Fsr4AsicRule.h": {
       "mode": "100644",
@@ -3653,11 +4075,11 @@
     },
     "OptiScaler/misc/IdentifyGpu.cpp": {
       "mode": "100644",
-      "sha256": "56abb4b0e3cb97d1f1e625e466dc2b8b3e485d1882db95fed3966c6be0d09919"
+      "sha256": "53b9d8aa76a3226d6c58dc2f631097cf700b4d3e783bcae476711b0856cc494f"
     },
     "OptiScaler/misc/IdentifyGpu.h": {
       "mode": "100644",
-      "sha256": "4e4a4448d4d52cee59a3fbda971b1cf67ff5225c8d949c209daff2f2f615009f"
+      "sha256": "502182d51f098a51fda69f94e664bb42dc52ebb420f1a2c9efd77793f43e304e"
     },
     "OptiScaler/misc/LibraryPathCheck.h": {
       "mode": "100644",
@@ -3677,7 +4099,7 @@
     },
     "OptiScaler/misc/Quirks.h": {
       "mode": "100644",
-      "sha256": "80bb8dc975f6605fd31542bdffa38971309701731ba7e016b4f127ad3c3c5415"
+      "sha256": "c684ed6bf935b345a2e313cf75d6cbcbc516525024e18354ee3ad1cbf3c0f4ca"
     },
     "OptiScaler/misc/REFrameworkCompat.cpp": {
       "mode": "100644",
@@ -3733,15 +4155,15 @@
     },
     "OptiScaler/motion/OpticalFlow_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "e8aab1fb1bdcda61e6fb9fa63f0ead05963697dd67de488d1a75a65ac8b20ced"
+      "sha256": "24646fb4df49cdb59c48eff1140b3f7a5b00a03e6a83b24d0f1d562b68727fbd"
     },
     "OptiScaler/motion/OpticalFlow_Dx12.h": {
       "mode": "100644",
-      "sha256": "16fea1d9e800873154c2a058e00d090b6ce319a4268aa4d015af12b7eea58834"
+      "sha256": "96bd5aee4d435c3dfd387a18aa5d3771211eaf2117d5bf7ac0840cbe624a8e0a"
     },
     "OptiScaler/motion/OpticalFlow_Hlsl.h": {
       "mode": "100644",
-      "sha256": "404c77d5279a854f635f53867589086560909ce73dbd65376141ec04a1d693c9"
+      "sha256": "da9fcd8e97e6649b68a00c09eee08102f6bd157b1b9ae1582250ce494cbe5bac"
     },
     "OptiScaler/motion/SceneCut_Dx12.h": {
       "mode": "100644",
@@ -3758,6 +4180,10 @@
     "OptiScaler/motion/TrustMask_Hlsl.h": {
       "mode": "100644",
       "sha256": "c90a102be2aa1a6d049e50d28db554a829c1f821f3348bee3f6c2228e3e4d1ce"
+    },
+    "OptiScaler/motion/precompile_vk/SceneCut_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "e409df09c1c396cd5bc068400fc7bbe80eab28de0e932f49598a31d88ccdba18"
     },
     "OptiScaler/native/DebugPreviewDx11.h": {
       "mode": "100644",
@@ -3817,11 +4243,11 @@
     },
     "OptiScaler/native/Dx11FrameSource.cpp": {
       "mode": "100644",
-      "sha256": "9dbcb166bf5464a35eece011f998381bf80cf6bd25923c8326556b0cbdb7968e"
+      "sha256": "c1b88f4474c1247a666229b86df6c8face7cd11ce87dccd448d292979fd4faf2"
     },
     "OptiScaler/native/Dx11FrameSource.h": {
       "mode": "100644",
-      "sha256": "35933b22f2af1c32a2f60148d82b9d642ed24e511575210a1d0d77c4c4f0926a"
+      "sha256": "d1208c8916406ec188f0c29d5f72618ebaa1c4c28807c7cb47e2f47d379d4ac4"
     },
     "OptiScaler/native/Dx12FrameSource.cpp": {
       "mode": "100644",
@@ -3831,9 +4257,13 @@
       "mode": "100644",
       "sha256": "c705d10e3d8ce4fa4b88e5dc7fc1f60f6130e5f50e28f08a18f27ce359f61331"
     },
+    "OptiScaler/native/DxvkSwapchainRule.h": {
+      "mode": "100644",
+      "sha256": "3d57fdee7b8ae931ddaf7fc2a090c86ac574926470a4ddb231c60e9caebf4204"
+    },
     "OptiScaler/native/F5LowShaderBytecode.h": {
       "mode": "100644",
-      "sha256": "ab637a6c4c2acf0b635778440f6c8af28bd5f7188df010e3482cbd449cbe5592"
+      "sha256": "9c63b48c7c2916b878e1c62ab7a4a855127a22d026cd3eb43b329c7dbe46b750"
     },
     "OptiScaler/native/FlowDebugViews.h": {
       "mode": "100644",
@@ -3845,11 +4275,11 @@
     },
     "OptiScaler/native/FpsLog.h": {
       "mode": "100644",
-      "sha256": "2d1c0db47ecab536abc3b39bcbc5da778cfa14e10e5a6c4e732de43036c0ef84"
+      "sha256": "3819a4db6fa9e5ef9f71fc1940e70e6d9b1e8db6f1fbc2090568e7025eddc116"
     },
     "OptiScaler/native/FrameContract.h": {
       "mode": "100644",
-      "sha256": "bf574acd29e85f00a48b46f24721547113031cb9da2bc890e83070381123efcc"
+      "sha256": "527fc5955fd7c4a070602218e61d96921ba90abd7de61162101599e3371098b6"
     },
     "OptiScaler/native/GpuMarker.h": {
       "mode": "100644",
@@ -3881,15 +4311,15 @@
     },
     "OptiScaler/native/NativeDriver.cpp": {
       "mode": "100644",
-      "sha256": "e81fbe2b4705fa85936d7b865e6d16113590527003fcc592177ff395890f659d"
+      "sha256": "b61424b5412457c8ac781eb2dc7a506eb874114b7b8eee942fe017a8526b7ccc"
     },
     "OptiScaler/native/NativeDriver.h": {
       "mode": "100644",
-      "sha256": "81db3e6ca75c3858797c0a90c040b1c5553f6ba32dddddc7de340a60227bbf09"
+      "sha256": "c37c6edd52524537a085d23d2e90c27566cffbf7e659dbc84f89a0a2f1b37fc3"
     },
     "OptiScaler/native/NativeDriverDx11.cpp": {
       "mode": "100644",
-      "sha256": "14996e8705617a1467f2f272bca327318895f7a92481e69d8fc3f160b31c05ae"
+      "sha256": "ead56f834dead2aa0e5dca178ddbf2169e0a3e3aba88cf270894ca217ce47a9a"
     },
     "OptiScaler/native/NativeDriverDx11.h": {
       "mode": "100644",
@@ -3897,7 +4327,7 @@
     },
     "OptiScaler/native/NativeDriverDx12.cpp": {
       "mode": "100644",
-      "sha256": "ab360da3685d2dbcc86bc4fac20d5849cbbed73ed8943fc3de8c818b57062ce7"
+      "sha256": "f1bc652a635192b31ab0ec80e0e6907c9278f5a46537197146ea0b002d85fab0"
     },
     "OptiScaler/native/NativeDriverDx12.h": {
       "mode": "100644",
@@ -3905,7 +4335,7 @@
     },
     "OptiScaler/native/NativeDriverVk.cpp": {
       "mode": "100644",
-      "sha256": "3262f5745479950b8064c71662c1e8906cfe5ffc8d537f5831269994a703b2c9"
+      "sha256": "bb269b68c5ac4c55054e7ac57114d97f8a2763940f720c07879ad4a5664fa0a5"
     },
     "OptiScaler/native/NativeDriverVk.h": {
       "mode": "100644",
@@ -3913,15 +4343,15 @@
     },
     "OptiScaler/native/NativeLowLatency.cpp": {
       "mode": "100644",
-      "sha256": "fd665ce4e81984280ed1c1972a3f245eeae183c1cdf7343d74f6837d53937db9"
+      "sha256": "21c609196154db7601c586568d139ba6703045e6651e0754b21bc293531b59e4"
     },
     "OptiScaler/native/NativeLowLatency.h": {
       "mode": "100644",
-      "sha256": "d1570e2026549cb2e24b94c5e6c6fbfc84f2932e576ed7a464248fb770539dbb"
+      "sha256": "f89aff75618b0d737f7b829373eae290a7637bd8d1eae0ce79f746ddf92dfb11"
     },
     "OptiScaler/native/NativeLowLatencyRule.h": {
       "mode": "100644",
-      "sha256": "ca6dffb01b77d5260ffb642422558ab74fe4de0fc124a22d15220c4eb54aed59"
+      "sha256": "f054cd159a048d1411dd9d107881328de66d3aeedbc7d1ce1d02f8e79783f350"
     },
     "OptiScaler/native/NativeLowLatencyVkSync.h": {
       "mode": "100644",
@@ -3929,11 +4359,11 @@
     },
     "OptiScaler/native/NativeProducer.cpp": {
       "mode": "100644",
-      "sha256": "4ee9dd1bb0080f0c27302a592f9d6d2b1b11bde8d61172daf434bd1a4be5d685"
+      "sha256": "888124cbcd5103302960888b3ddb32da9b062117fab095b1cf1da262ea50b6e7"
     },
     "OptiScaler/native/NativeProducer.h": {
       "mode": "100644",
-      "sha256": "3a62bd6af282dd70188eee5eda1b1961b43377ef47039c906b85882b10af313a"
+      "sha256": "974460cc114b7211fc15117246e1ef9984c3fe1e2c7c0226228fdb1928a2a963"
     },
     "OptiScaler/native/PresentStageTiming.h": {
       "mode": "100644",
@@ -3957,7 +4387,7 @@
     },
     "OptiScaler/native/VirtualUpscalerDriver.cpp": {
       "mode": "100644",
-      "sha256": "737b792d2e4f7d4ff107045845a2372a2c21113c96621a0e9dc239274f7c9b7b"
+      "sha256": "8bc710b5a0356bfe4da0ef4eeb9bb8bbe42f83eb66b20cf6e7e1758ea02583b8"
     },
     "OptiScaler/native/VirtualUpscalerDriver.h": {
       "mode": "100644",
@@ -4037,7 +4467,7 @@
     },
     "OptiScaler/nvapi/fakenvapi.cpp": {
       "mode": "100644",
-      "sha256": "ba7f8e69edb48be89509758f5eb13f60ff9f11221164bbbfcd94a497212e25a0"
+      "sha256": "51db4b041bf1ea95292c9c84e429c5f35ac13c016a95d1338752d038d7e4cfcd"
     },
     "OptiScaler/nvapi/fakenvapi.h": {
       "mode": "100644",
@@ -4061,11 +4491,11 @@
     },
     "OptiScaler/nvapi/fakenvapi/low_latency_d3d.cpp": {
       "mode": "100644",
-      "sha256": "44bc095db6ece0f9cda76ac1969c1088594ea06c73b8743eed1db65b40db7287"
+      "sha256": "29373d0d821ff465c3642ec88dec1f7c922faa52e7ef5678ee23d5558e5180dc"
     },
     "OptiScaler/nvapi/fakenvapi/nvapi_calls.cpp": {
       "mode": "100644",
-      "sha256": "8047cee255db6b08c7452a51dec8b00d36cf739fbdde6d217fe954898765fc92"
+      "sha256": "d4f54a72c27b588015d37c347b07b957355eb6024cd9ffae8925c9476411ea39"
     },
     "OptiScaler/nvapi/fakenvapi/nvapi_calls.h": {
       "mode": "100644",
@@ -4193,7 +4623,7 @@
     },
     "OptiScaler/proxies/FfxApi_Proxy.h": {
       "mode": "100644",
-      "sha256": "31cbed9c1f32321c31ba3f28fe15a1e84fa668daf1a8072103435a904c8b9f8e"
+      "sha256": "5e22dd959a2c79d94c4f1ec072e8275987651ad6530708384695ce3ad41e6d70"
     },
     "OptiScaler/proxies/FfxModule.h": {
       "mode": "100644",
@@ -4213,7 +4643,7 @@
     },
     "OptiScaler/proxies/NVNGX_Proxy.h": {
       "mode": "100644",
-      "sha256": "c31d8586ef114695da24cb12817c89a02d5240367c3643e23684beae3bcc0a27"
+      "sha256": "f83fd5eef5f2a7b45cd2eb8a4889345c9baed1fa73e0a02fdc8de8e05e6816b2"
     },
     "OptiScaler/proxies/Ntdll_Proxy.h": {
       "mode": "100644",
@@ -4241,7 +4671,7 @@
     },
     "OptiScaler/resource.h": {
       "mode": "100644",
-      "sha256": "50f9dca0a4e30e7d9488937cc0a10fff6a61032a7eaeb08b071009b2aa574995"
+      "sha256": "53e3957539a129883c3a2f3f9c884535c5bae3b10b7d328a6bb0521ae712ec97"
     },
     "OptiScaler/resource_tracking/GenericDepth_Dx11.cpp": {
       "mode": "100644",
@@ -4305,15 +4735,15 @@
     },
     "OptiScaler/shaders/Shader_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "3ed37ab122dbcc65c693453dd34b954b539fd0305196a947911d214fb08a6cb2"
+      "sha256": "15555d83d5ff8866bc5fe8b6efe470d80988bb9005c50742716ba9a657248601"
     },
     "OptiScaler/shaders/Shader_Dx11.h": {
       "mode": "100644",
-      "sha256": "c0b795b296c211ebad793277020d093bc21bcb086e2357281cf7d5742d12b927"
+      "sha256": "90089a635d61d7342e2ce3acaf57cebe55c1219a3f9c2acfb71e910899a3aa3b"
     },
     "OptiScaler/shaders/Shader_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "736c07ad1e4426c159f95c6f165c3f88aa0133475fd9c2f819e0378e297d4bf6"
+      "sha256": "e00c5a2c6a41b6753885b90898e46caf04a71938c8fa1c88b2793e2490ef078d"
     },
     "OptiScaler/shaders/Shader_Dx12.h": {
       "mode": "100644",
@@ -4325,11 +4755,11 @@
     },
     "OptiScaler/shaders/Shader_Vk.cpp": {
       "mode": "100644",
-      "sha256": "1066641e6c05c19d168165017d08bcba80bdcde1dcd986f8ae432f6178f8d989"
+      "sha256": "9eb978f76cb290ac908df3634ec026d0e4f1caa32ef6e70e9a5720ea3ed5d94e"
     },
     "OptiScaler/shaders/Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "54145324f709579634132ba976a678f1e7b91a76411f10555b497fe3cb459519"
+      "sha256": "d12c9ede46c0130594aa2bbdfd87c14763e7105c33dab38fe6eb7004490f5a9e"
     },
     "OptiScaler/shaders/Shader_VkUtils.h": {
       "mode": "100644",
@@ -4519,6 +4949,14 @@
       "mode": "100644",
       "sha256": "362b8e87ee540bbaf3414b787c427d0981ee5cc8040dbf9298414b7854f20053"
     },
+    "OptiScaler/shaders/dlssnr/DlssNrSceneCut_Vk.cpp": {
+      "mode": "100644",
+      "sha256": "0e025f4ed1ec299227eb3e147ca5f3dae6808537a762b97a90fb34b5d67df8fd"
+    },
+    "OptiScaler/shaders/dlssnr/DlssNrSceneCut_Vk.h": {
+      "mode": "100644",
+      "sha256": "34b17fe9d6b5bda48f8534c0f8948b48824e741cdcf9bf966a5c4e67355f8db7"
+    },
     "OptiScaler/shaders/dlssnr/DlssNrSpatial_Vk.cpp": {
       "mode": "100644",
       "sha256": "8ddb1f1e1a4cd4bc85f799ca9068c0d1d8117786429154176fc8fad083479128"
@@ -4545,7 +4983,7 @@
     },
     "OptiScaler/shaders/dlssnr/DlssNr_Common.h": {
       "mode": "100644",
-      "sha256": "8195f111c47105e163a4ccab8729b10ac5c7a36d19a61b5276b82b3f11177b58"
+      "sha256": "a59dc815b30591391c317995bf64ebca5ed6a23fe005fcac1b84391283f5649c"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_Contexts.h": {
       "mode": "100644",
@@ -4573,15 +5011,15 @@
     },
     "OptiScaler/shaders/dlssnr/DlssNr_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "117aaa15be2bbda8f2058a6c2f847df9dc459e8d909912363bd4fac8a02ef065"
+      "sha256": "8d0c4b85c7a42c3db0231f9ff00bad1e9ff44aaabac883c386b41070c9e997e2"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_Dx12.h": {
       "mode": "100644",
-      "sha256": "ed908d8a982c691870b6587fe86f36100ffec41ded6d0eb797572d887b6c66c3"
+      "sha256": "de8ba2ec1991c4a68738afe890656759f88426e4e6ba6bea7802b1d5b97ac2a5"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_EditCache.inl": {
       "mode": "100644",
-      "sha256": "623ca05717db2f66a8892cdd59cbfe23124309d04ecca08e235dc72c781b6aa2"
+      "sha256": "eeab4a9a5f84e2ceb322c90654ccbd8537d3316445f704b6b7db4095c70073f5"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_EditCacheConstants.h": {
       "mode": "100644",
@@ -4623,6 +5061,10 @@
       "mode": "100644",
       "sha256": "f0c66b9caeda82e92e8629101a2895769882d884a8576f988bc83c1b6a81578a"
     },
+    "OptiScaler/shaders/dlssnr/DlssNr_FinishedDx11.inl": {
+      "mode": "100644",
+      "sha256": "a216ebc07a69af08b5601fed05713f522e71f58a566ce71be8768561e32ef43b"
+    },
     "OptiScaler/shaders/dlssnr/DlssNr_FinishedRaster.h": {
       "mode": "100644",
       "sha256": "7d136b8bb268b5886e9bb5dd884e2a446f58e4017216cd21451e4306e37c4dd3"
@@ -4653,7 +5095,7 @@
     },
     "OptiScaler/shaders/dlssnr/DlssNr_Late.inl": {
       "mode": "100644",
-      "sha256": "409e28ce66649f9575cdbf941a5bd181dec5ae7afdc22d394edc995b1e961bd0"
+      "sha256": "68441a28d18c8da3c1ab7ebcbe823908fbb6c0c5f0f06020c597161fc231193f"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_LutConstants.h": {
       "mode": "100644",
@@ -4667,9 +5109,21 @@
       "mode": "100644",
       "sha256": "1b5d59918782c09ee750a1c57b5911864ada0fab69f5296f26c1c0a000a58914"
     },
+    "OptiScaler/shaders/dlssnr/DlssNr_MotionCrop.h": {
+      "mode": "100644",
+      "sha256": "cd289bfea26fa3e2538e6992f56e7c2b9bc1080d6e92d7c653d8220bbb896d95"
+    },
     "OptiScaler/shaders/dlssnr/DlssNr_ProxyCurve.h": {
       "mode": "100644",
       "sha256": "8170e44e55d21c9f5ed3160e4319be56460dbd7275e555f92b3782dc11b8fece"
+    },
+    "OptiScaler/shaders/dlssnr/DlssNr_RegionLook.h": {
+      "mode": "100644",
+      "sha256": "f6ba4f65e6b5ce131b40115e1b3dbc3d649946e19d6ead19dbda6c777b43d5ad"
+    },
+    "OptiScaler/shaders/dlssnr/DlssNr_RegionLook.inl": {
+      "mode": "100644",
+      "sha256": "0f8ae25b548f77bfbca13ea5f4e3c6f3b5bdbf478b4cf0ae60763e51c22d598e"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_Retire.h": {
       "mode": "100644",
@@ -4681,23 +5135,43 @@
     },
     "OptiScaler/shaders/dlssnr/DlssNr_SceneCut.inl": {
       "mode": "100644",
-      "sha256": "631af0292ca34cf6a083d482f17c08c7cf0d75f3173b703242fd2ae1e3f0c92d"
+      "sha256": "9bf3c71fbd87a36daae9a48a943a592db795118d8e6fa298b548ea190b7eb4fa"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_SeamClock.h": {
       "mode": "100644",
       "sha256": "b1e153af651ccfc3ac97d29d4520aa52a113814f5ff6a71df442c57c7c3faeda"
     },
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinMask.h": {
+      "mode": "100644",
+      "sha256": "1ed7f9430aed8474c428c2f0232d193642f06dd9021dd110eb72448fff217941"
+    },
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinMask.inl": {
+      "mode": "100644",
+      "sha256": "2038d65595310cff4052c8f9d50f1af9e250568dd346a5f141b1234dfa7d31e7"
+    },
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinPlausible.h": {
+      "mode": "100644",
+      "sha256": "10e3b1a4a695487706d3da60c5cd87698ae252b38722a4c46071a1d86edb6bfc"
+    },
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinScatter.h": {
+      "mode": "100644",
+      "sha256": "a1f18cc213c2ca93cde791dbde0b8e57d07ae9f51599b714909c846df42a742d"
+    },
+    "OptiScaler/shaders/dlssnr/DlssNr_SkinScatter.inl": {
+      "mode": "100644",
+      "sha256": "3acffb1b83fd2b357603f07dc86558c3f1edb4c657d37d0e55239f6cd13388e0"
+    },
     "OptiScaler/shaders/dlssnr/DlssNr_Spatial.h": {
       "mode": "100644",
-      "sha256": "511c3125a0666f69664818000e3c2d04759163fb11901c8fda31d65dce4813f7"
+      "sha256": "51f83fd0f8b84972510dcf9891a7767e803726e20a802df60871f07e2afd1031"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_Spatial.inl": {
       "mode": "100644",
-      "sha256": "d7e8abf616f41819159b1c8619fc72b3649227a17a855d92bdf8b4fc1955f1ac"
+      "sha256": "164b5119bd9fdad4d06e8d7d06fa8700e5bae4aabac8998ec345e35eb447e922"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_SurfaceFormats.h": {
       "mode": "100644",
-      "sha256": "7476517377459016626f22873625e8c92429350b73d6ec7a1b17c45913eaa77a"
+      "sha256": "26fe73240f0a4a40aa2284e4cffd1539a9bbadcc095a484b54c38ba9c3f478ee"
     },
     "OptiScaler/shaders/dlssnr/DlssNr_TrimAnchors.h": {
       "mode": "100644",
@@ -4721,23 +5195,39 @@
     },
     "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader.cso": {
       "mode": "100644",
-      "sha256": "27d6ad72db74ea15c01ce0c0137acb5630e10a17e1b088704ec1c9a5018e4353"
+      "sha256": "2cebebfb1ab9ad7958fd3e6b371d508fb017bcf95848d97d574b07df4194c469"
     },
     "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader.h": {
       "mode": "100644",
-      "sha256": "6f859b3a456f9761091fb5d0173718d3e037b5948f229f29cab48b4a9364777d"
+      "sha256": "7f61ae1cd1aec3e1ac7481d4bcbf11076a4bbf6be3550eb836ee987e441a0243"
     },
     "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "4b0493ac032a2349b6674368163d4d1c94aa3ce8c2df89d2afa6cda4641cf2fc"
+      "sha256": "a13724acc7e0d8321641e12ec7d7c3a3a6be3a2480fa4d2163400149fbde8115"
     },
     "OptiScaler/shaders/dlssnr/precompile/DlssNr_Shader_Vk.spv": {
       "mode": "100644",
-      "sha256": "803b02d6a2c68e7a2f24090cf1dffbc694b52695d494fccf6c86085eb536cd52"
+      "sha256": "4d314dc46a75c3dca711128da0c56972fe2f3994ec44ebef349c84ee7ee764fe"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/build_controlmask.bat": {
+      "mode": "100644",
+      "sha256": "610f5d0655eb86ca10e719ed7a28f0631265856e442e709b079f2187f35f8609"
     },
     "OptiScaler/shaders/dlssnr/precompile/build_finished_guide.bat": {
       "mode": "100644",
       "sha256": "1066b0594761605f9b69345c07938694727ca796001228ee301164f70f675509"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/build_skinmask.bat": {
+      "mode": "100644",
+      "sha256": "94013f9baecb13740094e872624921806792222693b6c71d65efb37c0fffdf21"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/build_skinscatter.bat": {
+      "mode": "100644",
+      "sha256": "ab6d2b53463ffdb21229538b5c2ede7af242aa8512b2a79586c2879a1527125f"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/build_skinscore.bat": {
+      "mode": "100644",
+      "sha256": "74ab113a91166199b3ffd0e782ef121209b45f3834779e09ad1255e5cbc32978"
     },
     "OptiScaler/shaders/dlssnr/precompile/build_spatial.bat": {
       "mode": "100644",
@@ -4745,7 +5235,19 @@
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr.hlsl": {
       "mode": "100644",
-      "sha256": "3d1613655516b0b8feb463dbd016dd0be9e50fc5aae05a9619add107cd3b0421"
+      "sha256": "299547b702eea3635b973fdb695ad988686a6f3cc642028a8605bd77325eac30"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_controlmask.hlsl": {
+      "mode": "100644",
+      "sha256": "8881391bf7e50374171202b18fa080d0341c57d850f506eed67a8c356e792e8f"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_controlmask_Shader.cso": {
+      "mode": "100644",
+      "sha256": "4ba3a996e5077f6e8f318e5c82985c4fb008e5be6611db308ab59793ac54a8e0"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_controlmask_Shader.h": {
+      "mode": "100644",
+      "sha256": "b86c2d641e81bd5e0b76f29e6d3f9b186be096f59522084a7077b8cac88f28c3"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_depthfade.hlsli": {
       "mode": "100644",
@@ -4931,53 +5433,97 @@
       "mode": "100644",
       "sha256": "4b981d83f2b02bf638d9177baf0d30fd2f1227d2276de41e9e50029233b566e3"
     },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinmask.hlsl": {
+      "mode": "100644",
+      "sha256": "0cd7eeb40769818ecd7f4c4261e3e615cfd8c2e2c32951fa041a7585eb92fe17"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinmask_tokens_Shader.cso": {
+      "mode": "100644",
+      "sha256": "96524912dbca4e7318355806299bca5c97e7bedb016c37ea8a09b1fdf5dbb651"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinmask_tokens_Shader.h": {
+      "mode": "100644",
+      "sha256": "f21d8db3687c49465159c851d3931e5f932b9d0e6731f16211e7ff54d15aa388"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinmask_up_Shader.cso": {
+      "mode": "100644",
+      "sha256": "cf8c4d841c373554f3dacc090492374857ac1b66592287971b5e26643b649259"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinmask_up_Shader.h": {
+      "mode": "100644",
+      "sha256": "f6b053e0ce0def070f73958e50c591a805e51a9750ffbc705cb4ecca98ea6fd5"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinscatter.hlsl": {
+      "mode": "100644",
+      "sha256": "6bbbfb6373e83cee5b33d4c1dd03a45fc31a6e4306f546f001687a1b3d21b425"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinscatter_Shader.cso": {
+      "mode": "100644",
+      "sha256": "b77f94a7fc118f28bf734d7cf59f0034a8214ee5f3b6f1b9a53683acb95af758"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinscatter_Shader.h": {
+      "mode": "100644",
+      "sha256": "5e22020a26318649e3c817388772c542f961523a1153bb65a9e2ddf1e50d16ed"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinscore.hlsl": {
+      "mode": "100644",
+      "sha256": "62e142cf92c6a2e6d564b641c3b850e8d3359d7d3108381fb1730b63ce43ba78"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinscore_Shader.cso": {
+      "mode": "100644",
+      "sha256": "9f1d68524ce586bfe787f96440ac46bc2bdc4bec0754277460482e03d0cc4be2"
+    },
+    "OptiScaler/shaders/dlssnr/precompile/dlssnr_skinscore_Shader.h": {
+      "mode": "100644",
+      "sha256": "c8e31e3ef4a4659993c2da78dfa2470391944324a32a70838d8922c2d8c6860f"
+    },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_smooth_canvas_Shader.cso": {
       "mode": "100644",
-      "sha256": "1c1f9806220886db6411b38d25ce7dcf27e48cf89f3a45a20b9c7014042d515a"
+      "sha256": "b1df01084bd1f562e48958b6eb67681655057aa98c6bd321c1deba762868bf36"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_smooth_canvas_Shader.h": {
       "mode": "100644",
-      "sha256": "eec2f4ad1a22507573be68a1d1c2df7f778b42ce6778171908fcd7022b2f4a0e"
+      "sha256": "7714f89d22ac46f3097648d8568260b619761a767ea57691f09c0c68000511ea"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial.hlsl": {
       "mode": "100644",
-      "sha256": "c5545df55132470a72496a94123d1968d35e6353ac484b1e5749b80757b124e5"
+      "sha256": "ebea7b42a3b459c45ded053fc5748487bb03ed351132a0f75ccd3427d4526cb0"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader.cso": {
       "mode": "100644",
-      "sha256": "954c25b845d05abc4761af4a85ecd52be246c9fc2b5e779fb60cdb617a574399"
+      "sha256": "a07611e0ec1144ad0ebdb265a3449dca403953aeb6c1325b5201043539827821"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader.h": {
       "mode": "100644",
-      "sha256": "abb1919a95081afbae08b2b757ef5106beb0ff132ace145b44356a6111d1f890"
+      "sha256": "c19fe4a797ff83410cb08bcfd4cb07b822b8dd0d97f3cbfa9b5b337648894edb"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "24420e7bb3ece0b0c5e860005add398cf8f294166299cf56c23abdd1d5c36cd8"
+      "sha256": "30f8593b58a415ff0324dce1b4266f4d26d1ffcde6a489640edd8283ae3b2386"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_Shader_Vk.spv": {
       "mode": "100644",
-      "sha256": "edd908908577df5084a4bdb733c8ed8216112c8ba053d5c31f6285d201c4e062"
+      "sha256": "b5f8e8ebd28b12d5310064e09548f6dc05351b73a35e9d622f7a9368cee95957"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader.cso": {
       "mode": "100644",
-      "sha256": "cf185cc2c4fe3fbf1e27daae2729300f2ebb27b1ce9f3e910faf79120777f41b"
+      "sha256": "098bedf2ed40d1a9cec76bdd6caffa13ecb222ff33421f3c00543d48a7390490"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader.h": {
       "mode": "100644",
-      "sha256": "8f8b528dd23f1a5127c70e4ff03e86def7bbec3ac6ab80c240eccd702cd07fc0"
+      "sha256": "108b686c39a12ca0633d9883763e5c38266b95c086206a368a91a7034ce01225"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "00923b6c7bcde4992d762cb8b4edf84140777ae82e1b0ca7522a221ffd805b48"
+      "sha256": "c05f07ebf50f379182234275319723e4195e1f79f054f153f4178a410e139cf6"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_guides_Shader_Vk.spv": {
       "mode": "100644",
-      "sha256": "37399dcafbd071d90ec18660187beae7e5a45d1643a922fc623f5200124b193f"
+      "sha256": "5b8bd77ac9c4695373bf97a21d49c112d3f27756357f609859edae3015dfd8e8"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_spatial_warp.hlsli": {
       "mode": "100644",
-      "sha256": "48ddda967e6e088c61861c2d30c3797acdb18ddb5f7cadfb614119c4d8811e2d"
+      "sha256": "dc35a6ffc6607ae35cfdb40afd25cbbfc950214d6f471f86218150bfd3d83249"
     },
     "OptiScaler/shaders/dlssnr/precompile/dlssnr_whitepoint.hlsli": {
       "mode": "100644",
@@ -5057,7 +5603,7 @@
     },
     "OptiScaler/shaders/dlssnr/superior/PrivateGuides.inl": {
       "mode": "100644",
-      "sha256": "8ba2cc52ea2a30569cd98f1e1be4b37cba0ae08099b7a931c421a4cc1c3b214c"
+      "sha256": "da8222176d869c9d022d5574a97af5d0260ca108e548d9e015d4382d2b5c808c"
     },
     "OptiScaler/shaders/dlssnr/superior/PrivateMotion.hlsl": {
       "mode": "100644",
@@ -5073,7 +5619,7 @@
     },
     "OptiScaler/shaders/dlssnr/superior/Shader.inl": {
       "mode": "100644",
-      "sha256": "47d7c5c31cf5ff8540be16d66e3b8be103c51e7c0a6454437c5b6f105013d853"
+      "sha256": "91ed56d71b59c631484110ab8bd97a8e7364873ddb8975dfbc1894a657f1b002"
     },
     "OptiScaler/shaders/dlssnr/superior/SpatialGuides.hlsl": {
       "mode": "100644",
@@ -5097,7 +5643,7 @@
     },
     "OptiScaler/shaders/dlssnr/superior/WarpMap.hlsli": {
       "mode": "100644",
-      "sha256": "17f75e317f27f985a8018f97a6d8b3da0bff2a2425f3ad7c739ee08f4e42f154"
+      "sha256": "3489b6a016c90296c4b0b87212e78a7ff6215b7b46a98e8c773695c02b6d15e6"
     },
     "OptiScaler/shaders/dlssnr/superior/dlssnr_vk.hlsl": {
       "mode": "100644",
@@ -5257,75 +5803,75 @@
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_hdr0_Shader.cso": {
       "mode": "100644",
-      "sha256": "38e5a69a6944e967daf2101e959c4ceda2d4f8ba5c4a4efe9de0498641662c58"
+      "sha256": "a1adaeca8afa1e1dfc9ed0be9171b9b095a307106a8297d2b748990356a591d1"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_hdr0_Shader.h": {
       "mode": "100644",
-      "sha256": "7f202bfda0bacf90659ad2ad187d10f701a474bf1ff2697d3a167921907f8b3f"
+      "sha256": "c75e86b7c4de7a4a5fd7b37d9a438efcd71c53ecdc6a5074d1704df91dcb46c3"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_hdr2_Shader.cso": {
       "mode": "100644",
-      "sha256": "2e9963a8bb8cf8014e3559a74a82a4662e07e62539da24fed821edce51e8c33e"
+      "sha256": "dae68226617b632582f39ff6e6349ee628c0fe08adf0ce7d02a03f4986d1037e"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_hdr2_Shader.h": {
       "mode": "100644",
-      "sha256": "a55acf1919aed0ba81d359b08b7d715e4be8281e09ce8e070c500008711dbe38"
+      "sha256": "8f8b46b27a2a6f8aab10cba73503447a2e44e50cb8a502071d484a896dc3050c"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_hdr4_Shader.cso": {
       "mode": "100644",
-      "sha256": "20d02e34af48675f115230bef0b6765560115ff8e8416d0b26d082f4788f4eaf"
+      "sha256": "a4f314a01b9ab0158965b39e50a9df2b5992f85a5561fb60b2aed033b34d7d2d"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_hdr4_Shader.h": {
       "mode": "100644",
-      "sha256": "22a2f54b164d4b0f3893ce37cf18168d7e7269009c6ac51587edf39c5207ea7c"
+      "sha256": "228715bae3d4ddcfe517003a37dfe850a02581cd8d7e5c70fa4f4dd057b1a5a0"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_hdr6_Shader.cso": {
       "mode": "100644",
-      "sha256": "dd5c366d4a4374d0ba1c2c769a6328b1d8c2fc071ef74579219840406f343e80"
+      "sha256": "0708ff0ce6029f999cc788e14f56c5caa65bd840aa87457686a1901f710cd504"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_hdr6_Shader.h": {
       "mode": "100644",
-      "sha256": "7b7ceedf40f2e1dee25957bf127030eb64a032148b5d796ff7b49ae24aeccd39"
+      "sha256": "3c1c54017e7a2376ac4daafbb93cff36bda7c682075ad45342e644cae353ac68"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_sdr_Shader.cso": {
       "mode": "100644",
-      "sha256": "7fd2bfa3ddf817c7789abed49da27076a57e800b2e97168e0b2492be89c9e4d4"
+      "sha256": "9bd7b65cb5f03cc94d8449b0048f799a98078b5bbffb489e2595645dbd71cc09"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_cached_packed_sdr_Shader.h": {
       "mode": "100644",
-      "sha256": "7cf96f2caab026572e40dd4878e4d7d379a00362e50313257cde142918fae67a"
+      "sha256": "1e60eeda09eddab79a949c6571674d9b7d12cc95f3e3a5e90f2853d1ec1efe4a"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_joint_guides_Shader.cso": {
       "mode": "100644",
-      "sha256": "5583cd86f6dbd63032ea3fea0a80d448c0c181c444d6b28e0b38a2162d9e3d67"
+      "sha256": "eff257df6e19530c244debb939fcd27399f3ea3385722d7d68a8cebb84838d79"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_joint_guides_Shader.h": {
       "mode": "100644",
-      "sha256": "fa5eac85fd7fef66958e08dbef312be34bba36024f59d81efb8713683e9a61f5"
+      "sha256": "9f9efaa90e6893e4cba78a811cbb280b5d2af77b787a184ba5c3c8ae2d25ef14"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_joint_guides_quantized_Shader.cso": {
       "mode": "100644",
-      "sha256": "7b474ce5fba1aad9be85c5014b2a0e687bf58a86667a7814d48f5307ca114817"
+      "sha256": "270cc820712c2f729869636ecb56dc009203c196da369ea762b44c98d8d16d78"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_joint_guides_quantized_Shader.h": {
       "mode": "100644",
-      "sha256": "e6e4fdb59c5b2fb0ddbc0917545eb6b8b3be22d98cf6e2a1ca4a9e9b844417b5"
+      "sha256": "716f5215c3fa5de21b4317a8991f8b458a7747818a353db3c2cb0c22294b6cda"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_joint_minified_guides_Shader.cso": {
       "mode": "100644",
-      "sha256": "34c9608db061b1e44a9769b602895d0b5c883b4dea3fa7a49fcb92a3349efc49"
+      "sha256": "e2cec78e999bae8346170d207f1c518e3d653024fc7d0efa45233332edf3cd22"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_joint_minified_guides_Shader.h": {
       "mode": "100644",
-      "sha256": "22411dd4bb861679bd22a6c52f8ae4bcf96c0e037378ccabc426b6eaba183679"
+      "sha256": "f76d78a78c28725cda2d343922f94e99c0a0dbf8cc12c0c95a85253a7b03e9d9"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_joint_minified_guides_quantized_Shader.cso": {
       "mode": "100644",
-      "sha256": "6e322f12c09b0a368b7d26b10077e1d8a6b065a99e6b0a751cae8e745d33af8c"
+      "sha256": "51a65e5570abe14125f4d2f61aae7cede2a91d673195176a3292b207fe63544d"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_joint_minified_guides_quantized_Shader.h": {
       "mode": "100644",
-      "sha256": "26d3a05d441a75e2810752a645a8f216789da26ec58c14aa197e508e5c0638fa"
+      "sha256": "52651ac2e2da6b07647efadc85576fe31ca972e9684f7d250d5cfa5e17fed0ae"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_low_raw_Shader.cso": {
       "mode": "100644",
@@ -5337,83 +5883,83 @@
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_hdr0_Shader.cso": {
       "mode": "100644",
-      "sha256": "1a6d7254cc24441029a60eb4b877e99046391eaf6425ad6a8fde7c146ef8b10f"
+      "sha256": "0b0d0c1b7813adeacb341bad290f8929de9dcbb77276c3f178397ce60294a1c0"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_hdr0_Shader.h": {
       "mode": "100644",
-      "sha256": "4fd2bde603d39176c8c6619cdc98ee339a8a24fee1a7cbb5b2100208ebbd7fde"
+      "sha256": "a03e06eda9fd29cee1078885f11436a6717e21dfacb0e4b17d5aedcc7da294bb"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_hdr2_Shader.cso": {
       "mode": "100644",
-      "sha256": "f23cc2efb8dfa1bd24e9bd1a78947025bbe9892246762459d72e710dfb0514e6"
+      "sha256": "c140367a6ce699eacf875f290296f3f78bc0fe98e1fe0868e648750a17d1265b"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_hdr2_Shader.h": {
       "mode": "100644",
-      "sha256": "b78a771cd5a6fb4d4b65e9bd51a4331591ea5c4790e7367871c5bf45cc436a66"
+      "sha256": "f13b0b8ad840675fd2b0fe85279a51ddb9524b5ff201f457d3ad53df948c2403"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_hdr4_Shader.cso": {
       "mode": "100644",
-      "sha256": "c6d4275a654e45ac75921d28ef83f25ac65bebf79cb1c6b5a580decedd92cfd6"
+      "sha256": "028cf27c63601d428306cb3b45e002acd9c169434ca0dcbd8fe58ea69fc3dc65"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_hdr4_Shader.h": {
       "mode": "100644",
-      "sha256": "7a94a9ce596299071df330d2ccb8fe12c6852b4a74258af0216dad10ae01de3f"
+      "sha256": "cf8e77646aa6a5f8dbe729c54dc4b2c8ffba5f964850271f26c4198d12cdd4b9"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_hdr6_Shader.cso": {
       "mode": "100644",
-      "sha256": "10b4d866dba738b6f93fa43f567c3b6314ed110cdcdc28bc1105a46c28d6cb0a"
+      "sha256": "ab04a832958971c5136cb01a4a010f3c08d9c8355dcd49ea8dfd245a76a9d9ff"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_hdr6_Shader.h": {
       "mode": "100644",
-      "sha256": "4b93cc5fa27d183dc3650e5416461bedc44f4d52ace6d11f4e46db31a2704415"
+      "sha256": "d22e49d79f35500d4a86ec75071298e6aec527ca3a4a60ddfb019cce4f990320"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_hdr0_Shader.cso": {
       "mode": "100644",
-      "sha256": "81f35629da8bfe0d543ac0026ac9b8a4a30e90b882e317f166ebc9621f0a5fb8"
+      "sha256": "b55ba386655bbd93a1f3ad9fadd147e7687c3f1537bcf8ed62a5615d59ba3bc2"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_hdr0_Shader.h": {
       "mode": "100644",
-      "sha256": "04c9646f2ce65db50d7504df734cd4b6fb196e926aed182dcb5005bcf8c6eebd"
+      "sha256": "98eb0681f9aeb3f6b2b709966fa7b48865e2557728868dceaea80da614ba984a"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_hdr2_Shader.cso": {
       "mode": "100644",
-      "sha256": "cbd3ba8fb31e66bd085ab1e692692c53a652c742e929c2755ccb3366d069a9b1"
+      "sha256": "fd935564df245d406f5a366b1156067d1e34ab9ff8d4dcefd0dca12cd698bcfc"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_hdr2_Shader.h": {
       "mode": "100644",
-      "sha256": "342c213d46c2eacf571553ed45d7df46893405f956e1d1dd3be5d68927a49f42"
+      "sha256": "12b9247b13a66854260b3345db1f0b706da278222b1f2d3f4117348ec138e3af"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_hdr4_Shader.cso": {
       "mode": "100644",
-      "sha256": "0088bd427971a64e9859f732446d7afcb5905f32041ce95c5db18df5346cfc3b"
+      "sha256": "d91655456262ea96721d7ffb090ddfcf6232b12bd413256356ef619c1b5e2863"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_hdr4_Shader.h": {
       "mode": "100644",
-      "sha256": "486a93978195ee7157cc3ef22757805c9c6ec381dff58ebeca7ad7940561edcc"
+      "sha256": "8c5ee764d1090f4303eef4a4392b547e5621aff506a8e890f3ab9ec6105a60ce"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_hdr6_Shader.cso": {
       "mode": "100644",
-      "sha256": "b96ffb382f565957a0a1a178d4ae9b4c114035d543cb778cae125e5a79e9eb83"
+      "sha256": "4ceadb08ac8a5dfd0b4b0c22e5b4dce8b587a2ba628d0af94b94d0d41476a73b"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_hdr6_Shader.h": {
       "mode": "100644",
-      "sha256": "ab50b4171659d61decc348301eada584a9adf19739da4ef85bc7c63f666dcb70"
+      "sha256": "475f4e6b1e0816437f6f441db33615e9348895f311a6096714b7db8327097f66"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_sdr_Shader.cso": {
       "mode": "100644",
-      "sha256": "937ca6ed3387e87db023eef8be6dd997015a6b3e211814ea5f737a8277a518da"
+      "sha256": "0c93f031dc99a98ef440e7c5fd87961679f34e2e63f9cf30a7cc6cf6d6c10c0c"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_packed_sdr_Shader.h": {
       "mode": "100644",
-      "sha256": "1cc88ffa54ee4b35dcec3dc4a5a0c5c350cfaf4d6e9de62cd9a35c62a9e344db"
+      "sha256": "b62cbce5558f575dcafaca61fc306d3df9fa56170876310fc664e2f412143951"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_sdr_Shader.cso": {
       "mode": "100644",
-      "sha256": "6803bd434ffbf42a200293247d2acb854a9fcbc3dfd34417ce1c1ac0280e6141"
+      "sha256": "acca67e6efda65572e55d82b6cbd49a3788c99213959b522425a187b8d214be9"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_normal_sdr_Shader.h": {
       "mode": "100644",
-      "sha256": "5f5c1fd8a44c41a6bd6dbfdb02470bc18382025759bdcb493ec7d0449620f0ca"
+      "sha256": "4ad96a08bbe4d762b85b11cd583517e8afb5a9d004685cd5e09065ce496a122c"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_private_guides_Shader.cso": {
       "mode": "100644",
@@ -5433,75 +5979,75 @@
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_cached_packed_guided_raw_Shader.cso": {
       "mode": "100644",
-      "sha256": "3fcfc887067ee23ae1c514137390268b0dfe5b1c917d4707fcf82aa29ee209e9"
+      "sha256": "a4f040f16e459bb492d2ebe8599662598d1cc6d9e1240ffea59e4d6b6b5fcc5b"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_cached_packed_guided_raw_Shader.h": {
       "mode": "100644",
-      "sha256": "36db8949e611965528144e3bcd795101c76779dd5ec9c66d2dba7047ed8faead"
+      "sha256": "bedf94079e8443d9324fa425b7b5084b31e474699665dd7b2333ac2b4d0162a2"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_guided_raw_Shader.cso": {
       "mode": "100644",
-      "sha256": "10b912783b4e1cf66cbc3b965cb3f1793ac791594f318f68506bb60cc37ad1e2"
+      "sha256": "badedbbca7fea8efd47717f7c4819684202f010789d704f6483f0dedb32a444f"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_guided_raw_Shader.h": {
       "mode": "100644",
-      "sha256": "e13dc97ce5aef45b2580a79cab8d5743763b0cb9dbb38008a069d3272a4ad665"
+      "sha256": "6b66624b3465fe7180bbe0a95e9b31bd88f1c4adb15bbe3c770fe15cfce50bd3"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_hdr_Shader.cso": {
       "mode": "100644",
-      "sha256": "7d440e1041130d7a050f6845f13636f0997c319a987bd67603d28cdb56a1bbfc"
+      "sha256": "621d529829790370fd69fff4c3a7cd97807ed28b128aeb17e099f479ffbb86c2"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_hdr_Shader.h": {
       "mode": "100644",
-      "sha256": "cdb50c147fea46ac06d75c110ea243b3d14022bb3b5b3eb3303afc0e8cbee710"
+      "sha256": "1e16f95e8c6e250d8af6711b62f717e6e85bad6a1e2c7fd7bd0c3a65b39783f2"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_packed_guided_raw_Shader.cso": {
       "mode": "100644",
-      "sha256": "624cbc2467ddf74379dad00ee1e3ecf4348e735a71c35e51f3ce9dd23faccec7"
+      "sha256": "ecbe9691d982cbdad35b1e67d3fcb73b65b475f5d82e5e3d5899bac9ec49d611"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_packed_guided_raw_Shader.h": {
       "mode": "100644",
-      "sha256": "d2a7694f0e3e162d0c218ee65850da3c35af37197fba0ce6ebd57e75e1ea40b5"
+      "sha256": "22ffa988c3d02cc0cce775b3aeae7601c4154cd97d86d596889b7db9d51f5c51"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_packed_hdr_Shader.cso": {
       "mode": "100644",
-      "sha256": "986381f8b5174bb050058e7687190bb4e9a3fb3fba93dc75ddd421ffe6dd74e4"
+      "sha256": "e81c3dab3a18cf71f108a9b68ceb1868bd3909a79ba0662c85ed0b2006effdfe"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_packed_hdr_Shader.h": {
       "mode": "100644",
-      "sha256": "fd233085ae9d7844048995621c1d961e4e72a10104b14e32624ddb462f97ee7e"
+      "sha256": "05cea80d3047751a483fbd6405e0bff899547ba792af38a673823e7a4de86aea"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_packed_sdr_Shader.cso": {
       "mode": "100644",
-      "sha256": "420064f7cf9905f3b05066d5b82c13be2d86c94413b77505d773708e18ed12b0"
+      "sha256": "ddff6cba87452f22faaaedb3d752f000115d1208595550b9df78ce851b2baf04"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_packed_sdr_Shader.h": {
       "mode": "100644",
-      "sha256": "3e3f46258ace8e598f6f6f43b2cd1b5eb74543e7ecbbee6d50ac4f826381d753"
+      "sha256": "2be51731057e63d1b18a43d8af3d949632298e83283e020fdfd4b92cea4ca8af"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_raw_Shader.cso": {
       "mode": "100644",
-      "sha256": "592010dc51e7cbd99209a4e7d0bfa7761105b8e97c6ce9ef820947776d4dec3a"
+      "sha256": "70298464f58bf8268ba86bb812ddc727415f64973e40a9775c6224dae873add0"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_raw_Shader.h": {
       "mode": "100644",
-      "sha256": "ec972f20e9944599122f47abf97f18ae2e70ae750ff0c3d4e9cf4e0a3fc6ad96"
+      "sha256": "6b2a9ce396c6eb6ee60c4f7ab123676cf257fba3ae168493e1a7af28ec1caadc"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_sdr_Shader.cso": {
       "mode": "100644",
-      "sha256": "b3894dcc1122f36302069ed3c5d94afffe965adacb73dd1d7c8cd0d065fd784c"
+      "sha256": "39ef70cb119f7a15e601c241488ca076ff4f52dc61a70aa9b5d93ae6fa45b82b"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_resolve_sdr_Shader.h": {
       "mode": "100644",
-      "sha256": "a3caf506b5af03e1b1cb316596aa01424172ae327fc00e4efce0a9cf51b2757d"
+      "sha256": "260711646f5bb46844fc5a7c4c1234cc93afa4f154583c0a4fdb8e7b52367a4b"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_surface_guides_Shader.cso": {
       "mode": "100644",
-      "sha256": "e47ce075180c63345fdac6655972b6c2647c2e926c4db6539db0fc66f265cd02"
+      "sha256": "e846630dafb6ec5f8d5ecfe16fb6d87d0a9b11405e4e7950eaa2991306e1021a"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_surface_guides_Shader.h": {
       "mode": "100644",
-      "sha256": "978e73998078c29fbf72cfdbc62f072cabad96554b4db71e79258300d650d67a"
+      "sha256": "711d5455b109f34507576a629eaf76e493769ec85a364bfc383f03ddde3c362b"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_uniform_joint_guides_Shader.cso": {
       "mode": "100644",
@@ -5537,19 +6083,19 @@
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_uniform_surface_guides_Shader.cso": {
       "mode": "100644",
-      "sha256": "f45a40945033efb1b7432e55aa29ed6810971d099d340efb81bc8b02a8b42335"
+      "sha256": "c6a05e8d8036ed19e98b5e09144a31a19a964680032347dd672816593bdfca2f"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_uniform_surface_guides_Shader.h": {
       "mode": "100644",
-      "sha256": "d168a45854d1e0b81b7142a0a4942693d725c571d13262f288ad6ae7e9a62cf1"
+      "sha256": "fba6718f90f24728bdeded23f1e145190ebfe8340dc5edd4b09a647e7da45b5a"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_warp_cache_Shader.cso": {
       "mode": "100644",
-      "sha256": "28aba7179f22c4106028b5d00fde845a43fec11cc2e7dee9e0dee2777a7550ec"
+      "sha256": "66f3c16bcdfcb866c5a503b97b1ded0467e63989dde236ca791f7bbbf5531b6f"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/host_warp_cache_Shader.h": {
       "mode": "100644",
-      "sha256": "0fa9e506f0451ce07e21088fb3c365e1f86077814e1544758eaee7702175a894"
+      "sha256": "147abd4b98ba82096fdb152c8c576b221b88cacd55c66618df13d90eeca3d491"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile/private_cnn_motion_Shader.cso": {
       "mode": "100644",
@@ -5685,43 +6231,43 @@
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_normal_hdr0_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "89a278c6a905a9988c6f1084253350ae4d049087f0c2ccfe5607004f6bd46a77"
+      "sha256": "c0295dca80aa7b8f56da017d2697b89b787425e607ed8fdbb7310e0cfb46ac37"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_normal_hdr2_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "3b3f5a08ba74c4fa20753d0e7236e69c32498773a846050d2a8c3db403401a39"
+      "sha256": "70cc6bdf59a821a28a9291fc77420315f69712a4b665a2916e3755d0c45cb64d"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_normal_hdr4_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "1ba473ed6d9233329a85aaa5f55888324cd749131e732ffe1cd9d414bdf9c30c"
+      "sha256": "b4125946dfe6eb3ceec8d0b0a915b236a773f7a978b58f9b288fba18580191e0"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_normal_hdr6_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "36b36ae167b07ba9a68f6c5c51e1aa39c489175423c14e929112312e2a874737"
+      "sha256": "5aab2a0546551ebf531193b8b782844b36d3630efc3ed9e489c3d2f4f4f04ce9"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_normal_sdr_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "0f32bb2113d3711592d8aa58f1944d3d62696a0b0517169faa0c96540dd5d81b"
+      "sha256": "b556ce7fed968ba20fc47c4df1663dba8e848df8bf2416f4c78887880cd28f9b"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_resolve_guided_raw_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "5fc13e7c48ab09f0b1307cb778b02496878dad18a8d9f65f63147d83d29fbc1b"
+      "sha256": "e2fae6c2b945dec8273dd8cb68066aa5430cef333e71a484707d20d93c851cfa"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_resolve_hdr_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "5ff3b695decf9be4189a9ad0bb6cc41135d4f816d181715bfc35694ac7cbed64"
+      "sha256": "9ba27c6e50ff2440cbdeb3aca7e4d59f5eb2d3850f401d2c0291bb1436957cd1"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_resolve_sdr_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "fdad2b6345465c1f2173619d04bf87bf3b73180363957e538801bce7a2eaf701"
+      "sha256": "1986ebc8233b49f813616c837d4a720fb358140d32bc0da8d298963b5c6b29ec"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_uniform_joint_guides_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "7af295ffcfb14d17c3cb6e07cc5339afe19f803530f61068d98d3be3b6166b72"
+      "sha256": "273b4528c2086a73f38b5586e7273cac18299baaab6ddfef4dedfe4e14a48c82"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_uniform_joint_guides_quantized_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "a2fe2dbc338b260b1e637fd41e57bae0f646e8380bce8229c246b8d7e421ef7f"
+      "sha256": "495b210afc523136360fe1a2a54a1cd304b762fc2b8cfe18f1de9c76f6379cce"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_uniform_joint_minified_guides_Shader_Vk.h": {
       "mode": "100644",
@@ -5733,7 +6279,7 @@
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/host_uniform_surface_guides_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "6147e4850fc12c251a6cc120b9f5dfc0ea805df17a2ef4afdc608cc9ac8ce335"
+      "sha256": "3d9cc21d5faf225197340e92caba3084d5b859d835535978d7cb9391a8253111"
     },
     "OptiScaler/shaders/dlssnr/superior/precompile_vk/private_cnn_motion_Shader_Vk.h": {
       "mode": "100644",
@@ -5811,6 +6357,70 @@
       "mode": "100644",
       "sha256": "331db007feaabfe3a4e53898d2c001d8f7c83cffb79ffa0d3df202c49bd39c11"
     },
+    "OptiScaler/shaders/fakehdr/FakeHdr_Common.h": {
+      "mode": "100644",
+      "sha256": "1afa76866fc8d0343a4898a4bd39978e8c964d77f1c1bbe32f966105a3e03b65"
+    },
+    "OptiScaler/shaders/fakehdr/FakeHdr_Dx11.cpp": {
+      "mode": "100644",
+      "sha256": "e073dade8ee9c9e1217dfb6596750dc0382f0aa929ae7dd0a0586d379787df16"
+    },
+    "OptiScaler/shaders/fakehdr/FakeHdr_Dx11.h": {
+      "mode": "100644",
+      "sha256": "9568565f0e0205cf7c0c4fea857628c2497b6e27d3bbc8bb594842ca145a1ce8"
+    },
+    "OptiScaler/shaders/fakehdr/FakeHdr_Dx12.cpp": {
+      "mode": "100644",
+      "sha256": "c639a1da0618e8293a41de5e8d7c9749af2232ca81c713374ad56b73d86a4540"
+    },
+    "OptiScaler/shaders/fakehdr/FakeHdr_Dx12.h": {
+      "mode": "100644",
+      "sha256": "15c25bcbad4ff4f91bc64812b90eaa5ee2baede0e95c2a8a6773a9f5a159a68c"
+    },
+    "OptiScaler/shaders/fakehdr/FakeHdr_Vk.cpp": {
+      "mode": "100644",
+      "sha256": "cd17479cdc9606a7aee6d0375b0ba9bfc1c10d8226bf0e36a659126dcf74ce65"
+    },
+    "OptiScaler/shaders/fakehdr/FakeHdr_Vk.h": {
+      "mode": "100644",
+      "sha256": "95d9b1f5fd979e2f0707ff459a45b75709c6cf44cb36e639dca987279467f96c"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader.cso": {
+      "mode": "100644",
+      "sha256": "8000f2f10bf72cd31711b6a8a53b6a7b2aa11f43f3019e711c25a66db03d95c9"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader.h": {
+      "mode": "100644",
+      "sha256": "c92b5002d2acca473e8fdd90de1c1bbbf8d027e6b3ad2533b5b2ca4324ac3718"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader_Dx11.cso": {
+      "mode": "100644",
+      "sha256": "45269f43d8b4e9952faa03f62c0a40f5c6d3d270c566ba0cd2ccea1c261da24f"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader_Dx11.h": {
+      "mode": "100644",
+      "sha256": "24a653601a33f858769c13ca3b5ea0a0398b31874cccf7b9d21f69dd7b76569b"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "077f8dfd0db114d84876961dfbc8b1335229dd53ae6100f18aec90ed1cdf34b7"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "97d8dfac3871bc539cc9ee81ed5a4663498e8ded43cfffd6ac6588f919f2d86f"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_anyformat_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "00f370eae531611fbff12340fad1f18492019d0e6d418bd78c9d56175367679b"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/FakeHdr_anyformat_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "649b09a204c85bb0380a7a59cfc8b297bf716840cbe6bedfbcea91442005df5d"
+    },
+    "OptiScaler/shaders/fakehdr/precompile/fakehdr.hlsl": {
+      "mode": "100644",
+      "sha256": "fc7038c2dfb06e0a489dbe17b022070a1c08bd3f4d3800e0e386e12218b3e34b"
+    },
     "OptiScaler/shaders/format_transfer/FT_Common.h": {
       "mode": "100644",
       "sha256": "ed732ce80a635f954ee1d6be7f38d8203eb045c44ddbcdd0ba38b3aa1820613d"
@@ -5849,7 +6459,7 @@
     },
     "OptiScaler/shaders/hud_copy/HudCopy_Vk.cpp": {
       "mode": "100644",
-      "sha256": "f92cc2db5537b092f33fa5938dedfe9ebe5732121c1b506c377fef0fe774d582"
+      "sha256": "9794b39b846822c3d4888bd66ac0a7a4975db36eacae1f02c9c02e8c77cda703"
     },
     "OptiScaler/shaders/hud_copy/HudCopy_Vk.h": {
       "mode": "100644",
@@ -5969,7 +6579,7 @@
     },
     "OptiScaler/shaders/magnifier/Magnifier_Vk.cpp": {
       "mode": "100644",
-      "sha256": "449029347f697ecba393f032a928cff1177537ce7b5f4c286a1f3d78b589b8b6"
+      "sha256": "0d0979325ef59ee68ce4e5b00a285f5136dca6fbffd9d86f692f86badf4113b5"
     },
     "OptiScaler/shaders/magnifier/Magnifier_Vk.h": {
       "mode": "100644",
@@ -6005,11 +6615,11 @@
     },
     "OptiScaler/shaders/output_scaling/OS_Common.h": {
       "mode": "100644",
-      "sha256": "3c82ebf58fdba5a268c919b36de9d8ea3187ff5d376dc41214eda97c0880c506"
+      "sha256": "b9cbae35d5fd855909180337f44c86c880efbee14a21b75ec52e43e70f5cf9e0"
     },
     "OptiScaler/shaders/output_scaling/OS_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "c6699340bca15d43165365c6afb6ab864bd8ad269dd15552b3b208e3109c7753"
+      "sha256": "a73435c78009d06ae9d64e6d5b93f88c36e2c61ba845e80b56f7a8088569cee3"
     },
     "OptiScaler/shaders/output_scaling/OS_Dx11.h": {
       "mode": "100644",
@@ -6017,7 +6627,7 @@
     },
     "OptiScaler/shaders/output_scaling/OS_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "05525945a966ce162943113f64b30709188b84653ad9ad0bfe6b5043dee99909"
+      "sha256": "79d812d67e013b9bfb3ebb99b9198bb8227e5eab4fe4f7dfdc86e7d8f379ece0"
     },
     "OptiScaler/shaders/output_scaling/OS_Dx12.h": {
       "mode": "100644",
@@ -6025,7 +6635,7 @@
     },
     "OptiScaler/shaders/output_scaling/OS_Vk.cpp": {
       "mode": "100644",
-      "sha256": "591691c2a6fb2905549051ef989c72054c04b3034efe9b598b6df809222dde64"
+      "sha256": "485be83fe3b34293c9bae72774b66967a9b8f3e4790d525488358ebae0aca77f"
     },
     "OptiScaler/shaders/output_scaling/OS_Vk.h": {
       "mode": "100644",
@@ -6150,6 +6760,34 @@
     "OptiScaler/shaders/output_scaling/precompile/bcds_catmull_Shader_Vk.spv": {
       "mode": "100644",
       "sha256": "5de62230c9fd7fdb3d72295d851eb623bab9a2601af3838b15499d93164b7bed"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux.hlsl": {
+      "mode": "100644",
+      "sha256": "2190fd22a8d40c6f2b762728737e6534b7525cfa35c4aebdf2636565996f1252"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader.cso": {
+      "mode": "100644",
+      "sha256": "7a71b9d07c59f4764b74fc76980dee3ac3a6633ba41041aaa7c058f7a7a88cbe"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader.h": {
+      "mode": "100644",
+      "sha256": "7103114eccd9e39dfefbd486d312d963ccadcee04f63e1ab35da261b51eca39d"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader_Dx11.cso": {
+      "mode": "100644",
+      "sha256": "7a71b9d07c59f4764b74fc76980dee3ac3a6633ba41041aaa7c058f7a7a88cbe"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader_Dx11.h": {
+      "mode": "100644",
+      "sha256": "7103114eccd9e39dfefbd486d312d963ccadcee04f63e1ab35da261b51eca39d"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "00b43843d2eca6f135769eead2ccf2c676e452e9907911c80f0d92644fea7a89"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_ewa_robidoux_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "6576c702195f2806a84ce9615d8e3f0754f3a901c9e0f7d76b2ef6de5997fff8"
     },
     "OptiScaler/shaders/output_scaling/precompile/bcds_kaiser2.hlsl": {
       "mode": "100644",
@@ -6291,6 +6929,34 @@
       "mode": "100644",
       "sha256": "7a144ff7c067c4e4d9002e997f8a4f93407e3a4f36b2afc80ff6ba3b7c780f19"
     },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell.hlsl": {
+      "mode": "100644",
+      "sha256": "1875fbc88da401758a8012001242fba5d5a33dee97d631e5a3bb706f6659be55"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader.cso": {
+      "mode": "100644",
+      "sha256": "167d17fc281e5e2e6f80d71145d609ca8d8212a28c04821d9c1f03ebfcd97a74"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader.h": {
+      "mode": "100644",
+      "sha256": "a1d0c31ba2cb7444844f2676f536970778ba1d7f864fdd2a9fa37130e6c8fb4f"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader_Dx11.cso": {
+      "mode": "100644",
+      "sha256": "167d17fc281e5e2e6f80d71145d609ca8d8212a28c04821d9c1f03ebfcd97a74"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader_Dx11.h": {
+      "mode": "100644",
+      "sha256": "a1d0c31ba2cb7444844f2676f536970778ba1d7f864fdd2a9fa37130e6c8fb4f"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "a5225137641e1a60563f4f44ee2c3548a2cf83771cb023d522c5d87efed49322"
+    },
+    "OptiScaler/shaders/output_scaling/precompile/bcds_mitchell_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "5d4e93ce01841dcbaf457fe6d0979c24541fdd7cca65b330da3b1a3b066e2c37"
+    },
     "OptiScaler/shaders/output_scaling/precompile/bcus.hlsl": {
       "mode": "100644",
       "sha256": "a2c0d83a34dff92ad02fbc53c5a4733201d107823b550ab8777ec4a4319fc57b"
@@ -6305,131 +6971,263 @@
     },
     "OptiScaler/shaders/rcas/RCAS_Common.cpp": {
       "mode": "100644",
-      "sha256": "4bb19a417d81f7e09b940f870a3cc4f6fbd4d33c4f7e4b7d3f19c2dd70e33f0e"
+      "sha256": "f671beed974fa46e1a3d5c3c931c32144137c731df04b758dee7ce6773b06914"
     },
     "OptiScaler/shaders/rcas/RCAS_Common.h": {
       "mode": "100644",
-      "sha256": "94d426b99b5da7eeb5d0acb232d8da780696b850ff849c02efc58804b429409f"
+      "sha256": "6c29a741f45f2f9b95aa0cacef5ca55dcb6ed420414126fa746a5ea89a4432e6"
     },
     "OptiScaler/shaders/rcas/RCAS_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "bb03d6f165b63501b928b6c0105c8b60c6891dbaff1e4ba2ca5dbe8013495082"
+      "sha256": "4b1e387ad2ffc039bbfee507c89dc0450c500d7381141b660e31c48b89479b00"
     },
     "OptiScaler/shaders/rcas/RCAS_Dx11.h": {
       "mode": "100644",
-      "sha256": "aae42576b36f21d6ee13a273580f8609f3f5615255ef36fdab766130927a3856"
+      "sha256": "11d6ce1dff03b9ae827c849df0a9f6e277ca88e5546c24cccd89ef6a464165e5"
     },
     "OptiScaler/shaders/rcas/RCAS_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "1ddac98385bb5c9e822472031c2f9e53a6f65f79230ffbd81c7d1348c53f1644"
+      "sha256": "ba0263513f431ed81fbe51523f0803270023a01ab9155e5a4415e25300ff1152"
     },
     "OptiScaler/shaders/rcas/RCAS_Dx12.h": {
       "mode": "100644",
-      "sha256": "959543f0814f100173a2f40ec62009cd6c356c40211267046f3be9d361cd8936"
+      "sha256": "f7d2289c7eb8d57943341e1ccc1d4993725a161ecfa260e06664d093302f4d8a"
     },
     "OptiScaler/shaders/rcas/RCAS_Vk.cpp": {
       "mode": "100644",
-      "sha256": "cb5b1581372dc955b79808b56b77d8dbc913c430584909fae31693bc072b5009"
+      "sha256": "64bf7d1bfd48d8e62f90f9a5b41017031e598cafd3b89712f1365c678568d371"
     },
     "OptiScaler/shaders/rcas/RCAS_Vk.h": {
       "mode": "100644",
-      "sha256": "741a817342e55b45310a46f2f0c7272d0ffe6788431d5f6cec85f171d8356699"
+      "sha256": "5946e5e7b50a74d2eb817def732ccb3f7fd55a60087686c331c3f4a2740f4bf3"
     },
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader.cso": {
       "mode": "100644",
-      "sha256": "ecfde2eb465a012274a1b3cb7fa342ae4c17b419da44043249eaa3926c484460"
+      "sha256": "336f1120f2ed243d0a282f4c7ec944f13507ac513fb908ad89b1872566720c4d"
     },
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader.h": {
       "mode": "100644",
-      "sha256": "951868117dc02e6cd1f5699a2bf05805e5f90c88d0ad167bbc447dfbd94345d5"
+      "sha256": "c886646b8bf1c7613d1274356e0b5066979fd6c838b73e52ce9390c12c91f167"
     },
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader_Dx11.cso": {
       "mode": "100644",
-      "sha256": "1e3851f92284949ce2fc26e66ff6cd41b74dc33017c83930202dac50781c4772"
+      "sha256": "336f1120f2ed243d0a282f4c7ec944f13507ac513fb908ad89b1872566720c4d"
     },
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader_Dx11.h": {
       "mode": "100644",
-      "sha256": "7648399db9befa1ee6892c4ff34f55f4f12fea3a59bcd1772f8ca4c18f396dc6"
+      "sha256": "c886646b8bf1c7613d1274356e0b5066979fd6c838b73e52ce9390c12c91f167"
     },
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "9164ee6f9f2c03e089aaaa128cc17d25fd4243af85dca68589156093860308f7"
+      "sha256": "e8a1280c447e137b1b7e37989fc1888efd506939f38bb4df2f85ffc43753777e"
     },
     "OptiScaler/shaders/rcas/precompile/RCAS_Shader_Vk.spv": {
       "mode": "100644",
-      "sha256": "be29681bc2f1824dade6fbebb508499bcf8ba951938fbd5e172bff1a12f92465"
+      "sha256": "fb96d1a63645345f8dc19104e796fe05894e1e90a9a93259dc18d18fc8a16cce"
+    },
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen.hlsl": {
+      "mode": "100644",
+      "sha256": "a3f361e11b01960d0612c6fecbb00b494ed9336aa70611ecd5d21c47e7d07fb2"
+    },
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader.cso": {
+      "mode": "100644",
+      "sha256": "b6f7987ef113bf538a44efd59ae4918bd78218297dd9e76a6c104d12f5432a1d"
+    },
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader.h": {
+      "mode": "100644",
+      "sha256": "28297801821fd6a61b8524789f1cf62084de01ad7b7598ebaa8ff0fe795209fb"
+    },
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader_Dx11.cso": {
+      "mode": "100644",
+      "sha256": "b6f7987ef113bf538a44efd59ae4918bd78218297dd9e76a6c104d12f5432a1d"
+    },
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader_Dx11.h": {
+      "mode": "100644",
+      "sha256": "28297801821fd6a61b8524789f1cf62084de01ad7b7598ebaa8ff0fe795209fb"
+    },
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "c12094a9efa9f02c923ab2798120fe63e95387a700ed6d47b572c650c6f06151"
+    },
+    "OptiScaler/shaders/rcas/precompile/baba_neural_sharpen_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "894300746e9ea2f8193dca4d220ff4f14704623ca4d431c6b72886a105158d40"
     },
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen.hlsl": {
       "mode": "100644",
-      "sha256": "406778c1ec35317ddc9635bf30821398d0509b02d43c67f71e9eb4c182465c6a"
+      "sha256": "cefd6a1eb4036a7994f1711cd16b9a29b36aea8ce9a46f7d7b854c3abb6237dc"
     },
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader.cso": {
       "mode": "100644",
-      "sha256": "4ed77bf9ffdb537be5add44b4fe720c292c6769be3ca0d8c899e67772d8a5c65"
+      "sha256": "e147e4343c18d5b6127203ab573520e25dac171f21785ab30836a48ac87bdecd"
     },
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader.h": {
       "mode": "100644",
-      "sha256": "ef224008b5584684f7c62958f14ed3b8a6005ff660f20793ed29f379f38c07dc"
+      "sha256": "abbae1da53211302a321aa60eac60061d44707162104fac0a516bd08a0454021"
     },
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader_Dx11.cso": {
       "mode": "100644",
-      "sha256": "4ed77bf9ffdb537be5add44b4fe720c292c6769be3ca0d8c899e67772d8a5c65"
+      "sha256": "e147e4343c18d5b6127203ab573520e25dac171f21785ab30836a48ac87bdecd"
     },
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader_Dx11.h": {
       "mode": "100644",
-      "sha256": "ef224008b5584684f7c62958f14ed3b8a6005ff660f20793ed29f379f38c07dc"
+      "sha256": "abbae1da53211302a321aa60eac60061d44707162104fac0a516bd08a0454021"
     },
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "9963997571a5e1026ad948de2262c9cfb6b04e63cb5cbcbf89a87c1dd00bd98d"
+      "sha256": "d237553bbe98de6415693566bae4a7a04a8d7d0247b78e53a2b1d5c72b97c735"
     },
     "OptiScaler/shaders/rcas/precompile/da_das_sharpen_Shader_Vk.spv": {
       "mode": "100644",
-      "sha256": "281f6736acd58f24b8d5597c11f4559b872151b13a8ca400fda06d2413fe3e92"
+      "sha256": "c95e0342e288a72b1a1a36e2acfcf95ab2936be50d34c820bcefc98dde92c2d0"
     },
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen.hlsl": {
       "mode": "100644",
-      "sha256": "13ebc5e91ad6238772b09f70b65da9afd20515ffbbd860bebc02eb37a932c06b"
+      "sha256": "717dfebe78059c9532053c2206be07395ca15e395964298a91618a7eb52e83db"
     },
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader.cso": {
       "mode": "100644",
-      "sha256": "0fc255576dda515623b8a4b221cdbed01846d308abe807a16f9fb27818a57655"
+      "sha256": "5b75c33afbefd32e80dc6d50fd31933d586730b3d7e74b394bc7520a21200774"
     },
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader.h": {
       "mode": "100644",
-      "sha256": "9ccb22441c6fbf7a824eceb701f3198af1f2674ddc250ec0d2d1ed903c716869"
+      "sha256": "d8574710baf7fe07c8cee3037ae8ff5ee4a8e541bdc86781e53a8e41b588a9f6"
     },
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader_Dx11.cso": {
       "mode": "100644",
-      "sha256": "0fc255576dda515623b8a4b221cdbed01846d308abe807a16f9fb27818a57655"
+      "sha256": "5b75c33afbefd32e80dc6d50fd31933d586730b3d7e74b394bc7520a21200774"
     },
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader_Dx11.h": {
       "mode": "100644",
-      "sha256": "9ccb22441c6fbf7a824eceb701f3198af1f2674ddc250ec0d2d1ed903c716869"
+      "sha256": "d8574710baf7fe07c8cee3037ae8ff5ee4a8e541bdc86781e53a8e41b588a9f6"
     },
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader_Vk.h": {
       "mode": "100644",
-      "sha256": "2bc8fa10dcf60cc5368f904a87fb80cd36ebeb82af9de4dcb571fce88605f2c3"
+      "sha256": "8dcad60d31ba07080ff7af8814fcaa3f24d870091d612bc69c313cab795c7606"
     },
     "OptiScaler/shaders/rcas/precompile/da_rcas_sharpen_Shader_Vk.spv": {
       "mode": "100644",
-      "sha256": "c7b6e61db51bfb5bfbfd73997375f193c854d53794227dbf4a4ed3dd931ea16a"
+      "sha256": "50e247063b62c75a11f59d5d0a8c4aa752e1f9f7a08513105cf303ed3166489c"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p.hlsl": {
+      "mode": "100644",
+      "sha256": "36d99e73f19b0511a33b18700a5ecedffd60b4ef0c98d194fab922804b1d3d0c"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_crisp.hlsl": {
+      "mode": "100644",
+      "sha256": "43f94d3c534c6d1eeefbaf2d89547aae9f69da2411c0b6e2b32978bb508c0319"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_crisp_Shader.cso": {
+      "mode": "100644",
+      "sha256": "23cdb84817387b81fefb99e8811ae55a52ad52262b9319a7faf4ec5ff3560fa4"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_crisp_Shader.h": {
+      "mode": "100644",
+      "sha256": "c5f528358a39daf465123c0e16cb3f592e1f713acbf8de490d069e021bad3ddb"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_crisp_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "f4f2c895aaa29064dfec9b12ca8282a7798c22b62470a52caa9351fbf26af484"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_crisp_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "f781d80e173353db2a1c4d724eb77d6a7b378d37fdd7bcaf395d2055d86f5248"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_natural.hlsl": {
+      "mode": "100644",
+      "sha256": "15ced7d5431e04c009df4ea09f00801385588a33d6999de0faedb46bd999f6f2"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_natural_Shader.cso": {
+      "mode": "100644",
+      "sha256": "4635bcc77d6e0a41bf36637968869fe1742c1cce2d434fd6ec6b69cac9f7ac6d"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_natural_Shader.h": {
+      "mode": "100644",
+      "sha256": "df7af0c13669cc8a40c9f123bd9209ddcd1b0ddcca7b132a2049b90e23f0ce90"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_natural_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "9bf840ce4ead0bc041178d39c0ee04ae689ebbe1bbd70ac96ce89ac6b9ec1bd8"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp16p_natural_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "f138a2753e7e8be38ea3268c1261cf91fb82b38832d83170ac2b2f5bc149ce5c"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32.hlsl": {
+      "mode": "100644",
+      "sha256": "bb09958544a494357ee8397e0ed6c2ea05b5e1855fdff2f64185a0ab71d8dfae"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp.hlsl": {
+      "mode": "100644",
+      "sha256": "9dcba760662b644024b2b24a4c16a1251de8320fc65e689af061124a099a4f1d"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader.cso": {
+      "mode": "100644",
+      "sha256": "9f441b84b9bffacc72b7fd3003a1ec146106e56780743fdb4edf03d47128bb72"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader.h": {
+      "mode": "100644",
+      "sha256": "01235b7cbc7b02f46689e412b70630f2e5d63dceb28cf98b1aaa5127b7f82271"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader_Dx11.cso": {
+      "mode": "100644",
+      "sha256": "f41af9638f0c10fe01176f2330c5e0c03d9ca1bd28d59c596132b97715327dee"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader_Dx11.h": {
+      "mode": "100644",
+      "sha256": "9011af33b5e1a18b3d7d2a69da630bcce12b592dd357140677089aa9ef53b1ea"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "55ebd6758d15cd3a9be6c574bef06c69d1da1fe6cf91edf5ace0ae9676b3dbc5"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_crisp_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "666a7cc5e20a4e5a26ccb727238ba9cc1417484ccdc2171171bc92135d1a0043"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural.hlsl": {
+      "mode": "100644",
+      "sha256": "9535cafc189116342d3a08c92725c4989e5561ffe3e16bc5a52d09b1bcbdd870"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader.cso": {
+      "mode": "100644",
+      "sha256": "81892706abdc0203e75f3be0c4a8f76c7053a986e1cad8ac577517ca3a96e8f0"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader.h": {
+      "mode": "100644",
+      "sha256": "09fa80b26309ac7aa315f27e0515376bf27c1bedc13136787cc6803d8db6ff8e"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader_Dx11.cso": {
+      "mode": "100644",
+      "sha256": "1861b2ffdba8461810bf23241e7260e77a67040600f091ecabfb642033c4f6e6"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader_Dx11.h": {
+      "mode": "100644",
+      "sha256": "12aea5e07d88c39eb1afa7c4ba02f57cdc38ea637662805e5a634db98abaab8e"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "75a36e93c65af4013d3e34a4a75fd04848e0836de5e1837017f43924301648ff"
+    },
+    "OptiScaler/shaders/rcas/precompile/opti_sharpen_fp32_natural_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "084bbd386ab676412fe2df1471a959ff26e0f175463bd7662a0ca8815bb5eb9f"
     },
     "OptiScaler/shaders/rcas/precompile/rcas.hlsl": {
       "mode": "100644",
-      "sha256": "349cfb7260f83a857f3c1e8175269064c5ebe19178f685a89b9429d112c64b81"
+      "sha256": "61cb5c1c5be2f4a0184ddfaf608f9fd6db6a0854574c44506e92ff68f7593574"
     },
     "OptiScaler/shaders/rcas/shaders/DA_DAS_Shader.h": {
       "mode": "100644",
-      "sha256": "b596b7c330989c5a9df3829d20e6366246aed10c32e59ab132fb12d5d3cfcf1b"
+      "sha256": "a550dc7e8e0c85c34e8060653dc6685cad1b54d2c9cdede4e49d79736b4575b8"
     },
     "OptiScaler/shaders/rcas/shaders/DA_RCAS_Shader.h": {
       "mode": "100644",
-      "sha256": "cd48bc6e1e944ad4069ba6b9e9d00d2f9137c8f2018d0b543db282893cd72106"
+      "sha256": "5a623ef707728d9e5ed39d6d200e5f8ca877f730bfee6759a401cc709ff644e7"
     },
     "OptiScaler/shaders/rcas/shaders/RCAS_Shader.h": {
       "mode": "100644",
-      "sha256": "e555b6fe4bea7bb5b3048ce0343809bdb37dfb435bfb59baa7fc63ff54c10353"
+      "sha256": "a5b13041d257cd84a94eb549f700c738de22d388659cd9a60f60499c1bc23f23"
     },
     "OptiScaler/shaders/render_ui/RUI_Common.h": {
       "mode": "100644",
@@ -6483,37 +7281,73 @@
       "mode": "100644",
       "sha256": "64588feb6475a2fc4189df279b203141b90ddb3913d48b77a708b78dc5b48561"
     },
+    "OptiScaler/shaders/resource_copy/RC_Common.h": {
+      "mode": "100644",
+      "sha256": "ec9dfb23f873e5e762364ac8050e4622b7ed44553073370a820a15ce02781fa3"
+    },
+    "OptiScaler/shaders/resource_copy/RC_Dx11.cpp": {
+      "mode": "100644",
+      "sha256": "f91234c6122fd98d2b911c6e2370c67f2d51dd41a76e7972d9360f47c7e51849"
+    },
+    "OptiScaler/shaders/resource_copy/RC_Dx11.h": {
+      "mode": "100644",
+      "sha256": "20f2d5087dcee1080d47572d80d9254d6e3650a0b2a1b500a37faa212364c989"
+    },
+    "OptiScaler/shaders/resource_copy/RC_Dx12.cpp": {
+      "mode": "100644",
+      "sha256": "ce0f6c14998f671c1500d08ed5c8eda3c939682863212790e5fd6bed5550085c"
+    },
+    "OptiScaler/shaders/resource_copy/RC_Dx12.h": {
+      "mode": "100644",
+      "sha256": "34d1d11bcdef5fe2bdfa1e4fda19ec73df88d07059617d7d4f7dc489cf471767"
+    },
     "OptiScaler/shaders/resource_copy/RC_Vk.cpp": {
       "mode": "100644",
-      "sha256": "1ea2cfed534d6895eb254f9145e3969d4b89f4723ba4138a17893bd9b0f05bbe"
+      "sha256": "6a0f08c127fff81cbedda1bf40bab04006d98cc00e2f993330576e065cdb9851"
     },
     "OptiScaler/shaders/resource_copy/RC_Vk.h": {
       "mode": "100644",
-      "sha256": "4b80bad80e7cf4a05008750091a8c4a0f962306e65112ca006d4b7ecb997971f"
+      "sha256": "2d0b40ba83836678ee342604d3baa652a0d028fbf9383c003ef1e473e3d17cf7"
     },
-    "OptiScaler/shaders/resource_copy/precompile/rc.hlsl": {
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset.hlsl": {
       "mode": "100644",
-      "sha256": "0d6c57dc7efcefd17ab6479cfbd1b026340d1d5c0e8e1b2b2b67daed10c03902"
+      "sha256": "50cec0750489b8cf2ec72fd1b952cd45bdc3abb4485ac89e210fedcb3850b90c"
     },
-    "OptiScaler/shaders/resource_copy/precompile/rc_Shader_Vk.h": {
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader.cso": {
       "mode": "100644",
-      "sha256": "b447e1523981841f5bb23d75da818a3ba7e47f3984f9020a6c40138dc2ae7b1a"
+      "sha256": "11094eab0e52348037653fb419e8cca241fa074002b430d277002e6395a0fa81"
     },
-    "OptiScaler/shaders/resource_copy/precompile/rc_Shader_Vk.spv": {
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader.h": {
       "mode": "100644",
-      "sha256": "03495301263a0373ff444ea888f045450b53673df4455e05e1002b2942e82932"
+      "sha256": "46059c5590885953575f4642625916a8bb3d80660e839d2b39830dbe315cbe05"
+    },
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader_Dx11.cso": {
+      "mode": "100644",
+      "sha256": "0ab4388b6507b4166e618edcdab137f93d0e620a90f667c9ebf2e135fc045fbe"
+    },
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader_Dx11.h": {
+      "mode": "100644",
+      "sha256": "afd2fbc9be6a005179f5c70cff763e22895f8f531801d8ddfa3ac4e3c0209188"
+    },
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader_Vk.h": {
+      "mode": "100644",
+      "sha256": "9b73806b0edfeb69e184528bf4bbc6cf724c2cf0dfdd3f4900bdba68ed0f560b"
+    },
+    "OptiScaler/shaders/resource_copy/precompile/rc_offset_Shader_Vk.spv": {
+      "mode": "100644",
+      "sha256": "bdf5b54d97df3925a69042ee664e2c6bf3d1c67d525da9517eb8818abc9c847f"
     },
     "OptiScaler/shaders/resource_flip/RF_Common.h": {
       "mode": "100644",
-      "sha256": "62a7b48f70dc0a92595413a04bc3055bb14a521016336259f255a124ed9c0dda"
+      "sha256": "61768b846e853c09b368d39313a325e19103761801a5f480a877bba54170a742"
     },
     "OptiScaler/shaders/resource_flip/RF_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "e3bd92b36ed86b2cdad616aa538ada319ca7e7a85f7edc0888bf5726279d4256"
+      "sha256": "4608e656f2f12eaf62b5faecf961ace4ed19b57d9509b1869f6f747dc947af25"
     },
     "OptiScaler/shaders/resource_flip/RF_Dx12.h": {
       "mode": "100644",
-      "sha256": "488bcdfa543ba36fa3688a94b28005abd03003fadbd492ea61af033b52e097f4"
+      "sha256": "32831f648589e39aff52c448afe8313a0af2e7d2a3a68f35437ba026e4231514"
     },
     "OptiScaler/shaders/resource_flip/RF_Vk.cpp": {
       "mode": "100644",
@@ -6525,15 +7359,15 @@
     },
     "OptiScaler/shaders/resource_flip/precompiled/RF.hlsl": {
       "mode": "100644",
-      "sha256": "e651bc79434337df3d52af44553deb16d1dfefa74dfd40844d5e8ba7d8bc6ebd"
+      "sha256": "e374670cc338c9552c1b9c92eb555a8f93e42ac3becaf721bdbe3501959a4901"
     },
     "OptiScaler/shaders/resource_flip/precompiled/RF_Shader.cso": {
       "mode": "100644",
-      "sha256": "8d813831c4ba95f0d59c76927176746f249167537770307e5fb363d5d5a234f2"
+      "sha256": "74052f4e7a95e20bf5e04fe4d71820688d4fd3b414578ee6634c956dfd60e209"
     },
     "OptiScaler/shaders/resource_flip/precompiled/RF_Shader.h": {
       "mode": "100644",
-      "sha256": "c5f4469f1f9e2e1c233ba2c0accbc709a6f98a6c3e6a05b378d4b98545b92ff6"
+      "sha256": "ba92680380301494a15261f7092f2dd1a71c96316f768709a85d474ba8e16bef"
     },
     "OptiScaler/shaders/resource_flip/precompiled/RF_Shader_Vk.h": {
       "mode": "100644",
@@ -6553,7 +7387,7 @@
     },
     "OptiScaler/shaders/sgsr1/SGSR1_Vk.cpp": {
       "mode": "100644",
-      "sha256": "4a010eeaa2577baf52bbd63b52a2c03860bd694898eb3233317a410bf202469c"
+      "sha256": "f8687dacdbbe90baa70b823240a6814e5f8638af7cf6cdeb7e14edc3a91228f3"
     },
     "OptiScaler/shaders/sgsr1/SGSR1_Vk.h": {
       "mode": "100644",
@@ -6593,7 +7427,7 @@
     },
     "OptiScaler/shaders/shader_tools/build_precompiled_shader_vk.bat": {
       "mode": "100644",
-      "sha256": "15a804ad2b6caff343d0d04561404c88892cdf451503a2d8197c8d31b8361c54"
+      "sha256": "be8a99ab3b2e7f36b6a3957310cdadb5f405870c9685cae12ca405383e32229f"
     },
     "OptiScaler/shaders/shader_tools/create_header.py": {
       "mode": "100644",
@@ -6637,7 +7471,7 @@
     },
     "OptiScaler/shaders/velocity_convert/VC_Vk.cpp": {
       "mode": "100644",
-      "sha256": "2e8efa11646bf8b66a5985d8ac416411ed85415ca1b570b202fbcd98f1457c37"
+      "sha256": "d1496f50b746355c6cecf9b5e3cbeaed1ea85c10900a9d0ee7373c3cb422b604"
     },
     "OptiScaler/shaders/velocity_convert/VC_Vk.h": {
       "mode": "100644",
@@ -6657,7 +7491,7 @@
     },
     "OptiScaler/spoofing/Dxgi_Spoofing.cpp": {
       "mode": "100644",
-      "sha256": "c087385eab144bbce3e8e397fde874b47aca819437d8d5447d81c169a90b340d"
+      "sha256": "162766e0b438ef00cd410c37124708707743d904a312f5b15af756b7eee6327e"
     },
     "OptiScaler/spoofing/Dxgi_Spoofing.h": {
       "mode": "100644",
@@ -6689,7 +7523,7 @@
     },
     "OptiScaler/upscalers/FeatureProvider_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "0c44131d43bd2197631a8f78896232b39852ddc5a280608fd7347fc3dab13fc7"
+      "sha256": "48886f533c00022ba8fe7ddff5bdf4c999f141f995638b8ee89c7b08a018d2d7"
     },
     "OptiScaler/upscalers/FeatureProvider_Dx11.h": {
       "mode": "100644",
@@ -6697,7 +7531,7 @@
     },
     "OptiScaler/upscalers/FeatureProvider_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "23a81706fa59373e21fad747f2c80470d6b47c91ca324fbe99d9698a884700d8"
+      "sha256": "bfaf63d8f3ef7e5240b2d09cc4268f82d2a9eeda9f886663f4326e7528e15ba6"
     },
     "OptiScaler/upscalers/FeatureProvider_Dx12.h": {
       "mode": "100644",
@@ -6705,59 +7539,63 @@
     },
     "OptiScaler/upscalers/FeatureProvider_Vk.cpp": {
       "mode": "100644",
-      "sha256": "60be7b811b6a1b5d5f6a79a69df00003be63b1877c6b34aeb61b675377735dce"
+      "sha256": "78838d1c3d3a04e9af050c328e9ff8063e33d018d0fe8e91a7c9b0160631c3f8"
     },
     "OptiScaler/upscalers/FeatureProvider_Vk.h": {
       "mode": "100644",
       "sha256": "21f61768c2962665da339724b3c441b8ba51ea73b5271c4f986d77a5925718bf"
     },
+    "OptiScaler/upscalers/ForwardedTransitions.h": {
+      "mode": "100644",
+      "sha256": "0d8e073495cc38b60dc6f1cb9d54f797e3bb9b964391b53959301f998af491ea"
+    },
     "OptiScaler/upscalers/IFeature.cpp": {
       "mode": "100644",
-      "sha256": "537e590289cc3d907ea407ebb5da5e45e3d2f82aab2aa7df3d398f7c86c39ad9"
+      "sha256": "f04055adbd83e3a8eb7c0962b11ce2f8a12f438de97742e4b89cd054c8301eae"
     },
     "OptiScaler/upscalers/IFeature.h": {
       "mode": "100644",
-      "sha256": "89d4f2d6412edd3943683689ec67a3563148edf6a0f1ecc124022719bd9b70ae"
+      "sha256": "1c20a905fdbde59a31138602045ed716cb45757dca78a4a568d21e63d1b37f88"
     },
     "OptiScaler/upscalers/IFeature_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "f11cbe2a8fec84663153c093476c6b120ce577f9fdb044219d3c54081f1ae360"
+      "sha256": "0a20e2fc11abce2e6ab350c245b6ebe19d777aa32717812593df7a070dc010c5"
     },
     "OptiScaler/upscalers/IFeature_Dx11.h": {
       "mode": "100644",
-      "sha256": "9d86908f60b5badd95def81384e95b9de44df70bc115a00bb9de8a6b4786f88e"
+      "sha256": "0abc6679537b8b28f86bfa3a29fb379e693448b0c99b0926966229110fa5d4a9"
     },
     "OptiScaler/upscalers/IFeature_Dx11wDx12.cpp": {
       "mode": "100644",
-      "sha256": "d35c378ad8502a3b63f6317ef1b440f6c60d359aefa04f5991573aba385bb5dc"
+      "sha256": "bb11eb09812276730fed04db6efa4d15e9021f9717cc5a5783ee5f81a91467dd"
     },
     "OptiScaler/upscalers/IFeature_Dx11wDx12.h": {
       "mode": "100644",
-      "sha256": "06569f5d1331ad85d7f71471f98d2729bf4043c583a6b4cdd494fc67c9658b99"
+      "sha256": "473757955430bb4a1f9eee598051512a759eaa1b920aaa54750ce6649da5b3f6"
     },
     "OptiScaler/upscalers/IFeature_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "d69651feb84da8dc67190dea43bc014f1930181f97830801bef42ecddbcb8d2c"
+      "sha256": "122a6b5a8581746776412cf03701658dd46a7731ae8614a0c37649eaf9f3e550"
     },
     "OptiScaler/upscalers/IFeature_Dx12.h": {
       "mode": "100644",
-      "sha256": "c5e0e91c8dc136258a103fda96f1059a81264f00cd922e0c075568b4d2a05eeb"
+      "sha256": "bdcbc41a2a69e17837c0f08169793108044d696cd7ddd196f2a12bebc8a0fb68"
     },
     "OptiScaler/upscalers/IFeature_Vk.cpp": {
       "mode": "100644",
-      "sha256": "4aa2e70313ece467f64e1156c0d88324c3ca899b983d96afcdf8a449934a3374"
+      "sha256": "9f307ab4a32b41c1e6151acff95d8b85cf1d8f4081b2dc0f6006c021fafc5411"
     },
     "OptiScaler/upscalers/IFeature_Vk.h": {
       "mode": "100644",
-      "sha256": "678204d1b8d4694888c104950f87080012a95630149e1fd8b45cf3ee7782f382"
+      "sha256": "9a101bf2d2813222861a59ec80848d314aea0fe1567a45105b709d4d7131b507"
     },
     "OptiScaler/upscalers/IFeature_VkwDx12.cpp": {
       "mode": "100644",
-      "sha256": "31c260237b009c298c967c49dd7d6f4f41004fb35b928c6a377fc2f0fb7963bf"
+      "sha256": "40a4b1a3a05311af7a42542fc547320eee9b9d98e14a689fb9660791c7eec789"
     },
     "OptiScaler/upscalers/IFeature_VkwDx12.h": {
       "mode": "100644",
-      "sha256": "4771738044f5fbea710182067c2db7fc7eb405d4d9188ffc6d19eca3cad8aadc"
+      "sha256": "03a99555956f6b6d34d4fa072b3efe042c4959dfca70e175f21cf7be362342b5"
     },
     "OptiScaler/upscalers/NgxOptionalDx12Inputs.h": {
       "mode": "100644",
@@ -6773,11 +7611,11 @@
     },
     "OptiScaler/upscalers/dlss/DLSSFeature_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "b2e6b62a56b4bc480e5e00c2e14702539484743f5455363642a10a579fd4689d"
+      "sha256": "a9bef9e73ea0089f5a004abb82aeb28f7a57982e8a84f5ecace4df0f8efc87c0"
     },
     "OptiScaler/upscalers/dlss/DLSSFeature_Dx11.h": {
       "mode": "100644",
-      "sha256": "9b19748e28a0645d0037e8badb088ce7efa9f8dd61ebbb7f0f00dbdeb2aab917"
+      "sha256": "6a778f74dac37c1a5026e78f6ba355f19074f17062dffd6fad4fd287431615b7"
     },
     "OptiScaler/upscalers/dlss/DLSSFeature_Dx11On12.cpp": {
       "mode": "100644",
@@ -6813,11 +7651,11 @@
     },
     "OptiScaler/upscalers/dlssd/DLSSDFeature.cpp": {
       "mode": "100644",
-      "sha256": "bd15409d08b216e6e18b6520b131e01c834bd6ba23c7b364089e94c8aef8d51b"
+      "sha256": "239522adfdd6f9a722f103913095e115bb14388a2cb68d6df9bd324d7db599b4"
     },
     "OptiScaler/upscalers/dlssd/DLSSDFeature.h": {
       "mode": "100644",
-      "sha256": "6600fb66ba547d8aae6a328b660def81ecac99ae8ec71d165c9e7da6f6e9ea1c"
+      "sha256": "18c9fea8d7f5438b9c656e18b717a3f5dd4da51b9fa0d0f32afbd353e9aa562e"
     },
     "OptiScaler/upscalers/dlssd/DLSSDFeature_Dx11.cpp": {
       "mode": "100644",
@@ -6829,7 +7667,7 @@
     },
     "OptiScaler/upscalers/dlssd/DLSSDFeature_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "06b889de127a692bbb281d1ff511438c2142f2556b3403166cc3e7916a55faf5"
+      "sha256": "750565bbecc38434f7a57b6e74c702f69303d1bc2eee18e8937b0b0ae82c01a9"
     },
     "OptiScaler/upscalers/dlssd/DLSSDFeature_Dx12.h": {
       "mode": "100644",
@@ -6837,7 +7675,7 @@
     },
     "OptiScaler/upscalers/dlssd/DLSSDFeature_Vk.cpp": {
       "mode": "100644",
-      "sha256": "d774f8658ba03e7d49abae72c80598e8bc1a702e1543c4b169c04f439ca1a5e4"
+      "sha256": "7ad7e944ed90d101d4f6ee21c917106c722354f605d81eb347180d74d428c076"
     },
     "OptiScaler/upscalers/dlssd/DLSSDFeature_Vk.h": {
       "mode": "100644",
@@ -6845,7 +7683,7 @@
     },
     "OptiScaler/upscalers/ffx/FFXFeature.cpp": {
       "mode": "100644",
-      "sha256": "34cdfc2730d6a90af5ec09fc86cef56a13d4145c0908f343ed38c6f3d580d887"
+      "sha256": "efcec4c2463ef2abb518ab650ba9c07278cde15a1d8ffea7381a884cfa93e710"
     },
     "OptiScaler/upscalers/ffx/FFXFeature.h": {
       "mode": "100644",
@@ -6861,7 +7699,7 @@
     },
     "OptiScaler/upscalers/ffx/FFXFeature_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "73b5d46e49bf70f77373ffd0172ee2d15e22ff26c42bf19462b2b52691c9d7b3"
+      "sha256": "c3c741fdf561947c338e5bf5276978002493bbe5afc3b7712ca1ae7426096645"
     },
     "OptiScaler/upscalers/ffx/FFXFeature_Dx12.h": {
       "mode": "100644",
@@ -6869,7 +7707,7 @@
     },
     "OptiScaler/upscalers/ffx/FFXFeature_Vk.cpp": {
       "mode": "100644",
-      "sha256": "d1442d4227a4aeeec44e401d47b570858a524a069180d7f460f715db04dc5206"
+      "sha256": "c0649a472841005ea14e110ac28fb03391a4e2d53f9543e78cd00ece05d1254d"
     },
     "OptiScaler/upscalers/ffx/FFXFeature_Vk.h": {
       "mode": "100644",
@@ -6893,7 +7731,7 @@
     },
     "OptiScaler/upscalers/fsr2/FSR2Feature_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "38c3159e0fd907fd025b3cb9fce634e3bd2ea021d74903fb1f4925d9c5cf30d8"
+      "sha256": "cb3c9a249eec668c1926a8d768a8ce0bf8f59d8a09a62906ff89e16bb0197a4e"
     },
     "OptiScaler/upscalers/fsr2/FSR2Feature_Dx11.h": {
       "mode": "100644",
@@ -6909,7 +7747,7 @@
     },
     "OptiScaler/upscalers/fsr2/FSR2Feature_Dx12.cpp": {
       "mode": "100644",
-      "sha256": "7a4f83e94065a0d0e51a93a37a633695591df4abf94fd0382122e2b01aca1537"
+      "sha256": "0819f848d4aff0120de2871b0b81ed6d5ada032b2a33645ea7eb516a8572ea1a"
     },
     "OptiScaler/upscalers/fsr2/FSR2Feature_Dx12.h": {
       "mode": "100644",
@@ -6917,11 +7755,11 @@
     },
     "OptiScaler/upscalers/fsr2/FSR2Feature_Vk.cpp": {
       "mode": "100644",
-      "sha256": "b81e3bbb1026a06f243c6c96b29d50ff01f96b9fa1d19be87e7bc82ed1b3ad0b"
+      "sha256": "c65ab6500bea4bb78a693d214c2082f26e28c8e1356694e4a85059a34b2d1438"
     },
     "OptiScaler/upscalers/fsr2/FSR2Feature_Vk.h": {
       "mode": "100644",
-      "sha256": "8e58107f6cae23213d53ef1232f1e0d1560afadf1a053d414b52fad846b5e00f"
+      "sha256": "516b6707b17cfb92c6a24ae9fea182b3a6a9c54a9edb2e455574b343067081ef"
     },
     "OptiScaler/upscalers/fsr2_212/FSR2Feature_212.cpp": {
       "mode": "100644",
@@ -6941,7 +7779,7 @@
     },
     "OptiScaler/upscalers/fsr2_212/FSR2Feature_Dx12_212.cpp": {
       "mode": "100644",
-      "sha256": "cc0a5bfdb9567548e0ff7f132b9479ad9838d6f53fcd371393721902811700ae"
+      "sha256": "e8a1a0dab3b480c47183c0a77630992fca6dd48ddfa9c40d300865a0a59b4eea"
     },
     "OptiScaler/upscalers/fsr2_212/FSR2Feature_Dx12_212.h": {
       "mode": "100644",
@@ -6957,11 +7795,11 @@
     },
     "OptiScaler/upscalers/fsr2_212/FSR2Feature_Vk_212.cpp": {
       "mode": "100644",
-      "sha256": "ee175499ec3d2acd2dda117867cb910d4d439269069418b3acacbc337e4b204a"
+      "sha256": "cb6e7fd9db0d63bdca8b5e86290041986291ae4e25971e86edff3273004ea830"
     },
     "OptiScaler/upscalers/fsr2_212/FSR2Feature_Vk_212.h": {
       "mode": "100644",
-      "sha256": "9a7063ca5095e511493cd61316a90aa7f17dc89dfc687ac293f479d89f62cca3"
+      "sha256": "fdc6fb53c04d961a0aca55cf655b4610b2ea9790abe1591c6d45cbf336d2da38"
     },
     "OptiScaler/upscalers/fsr31/FSR31Feature.cpp": {
       "mode": "100644",
@@ -6973,7 +7811,7 @@
     },
     "OptiScaler/upscalers/fsr31/FSR31Feature_Dx11.cpp": {
       "mode": "100644",
-      "sha256": "681f6767a630d5dcdc96d343e22d2b55f878a4e3847c8b87331bb187ce4f473b"
+      "sha256": "09497e6122f6640189158a00ef2aefec5d8b35a5383d70fd8e2caaf689e726b0"
     },
     "OptiScaler/upscalers/fsr31/FSR31Feature_Dx11.h": {
       "mode": "100644",
@@ -6981,7 +7819,7 @@
     },
     "OptiScaler/upscalers/nvngx/Nvngx_RR.cpp": {
       "mode": "100644",
-      "sha256": "555697e90ee15c9780508e4e83bab2f780b8de0eaff50a2cd30f8230651457f4"
+      "sha256": "383e0346c8e62880608e15f6a009b6ee11233900ac155ce09a2b572ebb9b215e"
     },
     "OptiScaler/upscalers/nvngx/Nvngx_RR.h": {
       "mode": "100644",
@@ -6989,11 +7827,11 @@
     },
     "OptiScaler/upscalers/nvngx/Nvngx_RRDllProxy.cpp": {
       "mode": "100644",
-      "sha256": "d15b92d7ee9e9b821251727ef35fc6eda7c9b44dbc899245460e546a17cb394d"
+      "sha256": "4aa33b1e215c94e7bcd90e0c2a356c9e38a7720ff3af635e8793026734645dd2"
     },
     "OptiScaler/upscalers/nvngx/Nvngx_RRDllProxy.h": {
       "mode": "100644",
-      "sha256": "e5557ae916c328f91b0477fbc5cd6428e7fa6592d16a76b44061ac2c85e051e5"
+      "sha256": "89afca6b9d1cc63d51c80266e733eb1b8470d219ba8940c393324a710dd9bebd"
     },
     "OptiScaler/upscalers/xess/XeSSFeature.cpp": {
       "mode": "100644",
@@ -7045,11 +7883,11 @@
     },
     "OptiScaler/with_dx12/dx11_with_dx12.cpp": {
       "mode": "100644",
-      "sha256": "37235938de2dacf03832bbd29fd9974596c00d12e34be02f5772a1e9608fd2fc"
+      "sha256": "c3f9ecc9e0cb1198aa63154cc1f5a2d272f60599cabc724d3b70f3c73c70974e"
     },
     "OptiScaler/with_dx12/dx11_with_dx12.h": {
       "mode": "100644",
-      "sha256": "43f51908c240a440917d457fe87c816f0971896e190fd7c75b573a60606d85fc"
+      "sha256": "b8a738160c2d61d87a48db297f021de952dc8b93dc47daf6c7bb6c22cd5043a4"
     },
     "OptiScaler/with_dx12/dx11_with_dx12_sc.cpp": {
       "mode": "100644",
@@ -7065,7 +7903,7 @@
     },
     "OptiScaler/with_dx12/with_dx12.cpp": {
       "mode": "100644",
-      "sha256": "0278b263a7d087bbd5d14fb833e4f49017edb076ecdfa9079aae6e17975a7bcc"
+      "sha256": "3921a1ea9664085bcc8becd7b04175efd4468d8843ae7f7fa5e8203bed3df3f1"
     },
     "OptiScaler/with_dx12/with_dx12.h": {
       "mode": "100644",
@@ -7081,7 +7919,7 @@
     },
     "OptiScaler/wrapped/wrapped_swapchain.cpp": {
       "mode": "100644",
-      "sha256": "d09d55f107961e210e15ccf67a7d483fd23d968308fbb25928b786097220dc7f"
+      "sha256": "a7f77ee87aaed55b4e8fe50852eaaa5949d0901fa1d0148f238b814d17dac29b"
     },
     "OptiScaler/wrapped/wrapped_swapchain.h": {
       "mode": "100644",
@@ -7453,7 +8291,7 @@
     },
     "external/peripheral_warp/SpatialWarp.h": {
       "mode": "100644",
-      "sha256": "3a26e9c772084e30dc1125b18541a11ebe5b27ebe68e7474878f31d05788ae83"
+      "sha256": "01e05c17e93e71827408656ec67373f17ee78c2b8a32e47eaabd21a5b8037e1f"
     },
     "external/streamline/sl.h": {
       "mode": "100644",
@@ -7669,7 +8507,7 @@
     },
     "package_release.ps1": {
       "mode": "100644",
-      "sha256": "f9fe902074d273bc9f35089581decefceb841172da219df98a1bdfe46a0684cc"
+      "sha256": "13eb4fb5b4c2c194cfb934b7fb179de8f5b7bbaae710bc5054cf4dae1db72ec2"
     },
     "plugin_sdk/LICENSE": {
       "mode": "100644",
@@ -7705,7 +8543,11 @@
     },
     "setup_windows.bat": {
       "mode": "100644",
-      "sha256": "c4575c6e45b28c77bbd25cd0002cc6811b8bd6b20d9d1e6d9e03fc37530598da"
+      "sha256": "6d320074e4652d52c10ce1446faffe1b1cd94b3e1c81249abaeafddbd528ac4f"
+    },
+    "tests/baba_sharpen_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "f0e6971476a8cddd802b57cf62a6fda309a75c1be5e5191930774c14ce6aa084"
     },
     "tests/data/exposure_scan/cyberpunk_interior_daylight.csv": {
       "mode": "100644",
@@ -7722,6 +8564,10 @@
     "tests/deferred_module_scan_smoke.cpp": {
       "mode": "100644",
       "sha256": "c073296c9e81b13981812bd353f5ec47fa0d89a191cf44c0aac198ced82f52ee"
+    },
+    "tests/di_filter_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "9f506da0368c4815ec282627dec3d591ed3517c7c3280e012f4d185435b6fd8a"
     },
     "tests/drs_caller_rule_smoke.cpp": {
       "mode": "100644",
@@ -7775,6 +8621,10 @@
       "mode": "100644",
       "sha256": "18901ff7a4e5e9bc10643931bbf93e813847ee034d6603b17febb85bf77bb22a"
     },
+    "tests/fakehdr_rules_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "289b322acc8a21246bd0caa40276d3ff51aaacc0f2626aab863db00d2f2fe11b"
+    },
     "tests/fg_follow_game_smoke.cpp": {
       "mode": "100644",
       "sha256": "a7b404b0c930d63b705683f10332409312c4c7df47ac280f6e782a0dcc3e1fde"
@@ -7799,9 +8649,13 @@
       "mode": "100644",
       "sha256": "d515346e6d760912424e2ed120258f8ab9d6db044866a50e445b879e2339621f"
     },
+    "tests/host_tests.txt": {
+      "mode": "100644",
+      "sha256": "4b6991565f241b8b807eb6241eee1241e8e5dbbc7dceaa96d58cb84f068a0bc5"
+    },
     "tests/ll_output_rule_smoke.cpp": {
       "mode": "100644",
-      "sha256": "67a4dbfcde516fc88d44bfbde52ce9f61cea8c43457de541d317967434624a1e"
+      "sha256": "1effbf933378b9a74fa9ab31a1d0f4ab968a07e7d4d379ae6d30bf0d8ba2bf52"
     },
     "tests/loader_consumer_contract.py": {
       "mode": "100644",
@@ -7841,7 +8695,7 @@
     },
     "tests/menu_pages_smoke.cpp": {
       "mode": "100644",
-      "sha256": "014ef3fca28472f1356e832682ae9d53dc1ce913a9156ac51b6f4b566105feab"
+      "sha256": "72fe9982a49f312bd36ceaee313c8fa4be2aba2fd36752c6295c23af6721ab9d"
     },
     "tests/mfgunlock_check.cpp": {
       "mode": "100644",
@@ -7874,6 +8728,30 @@
     "tests/mfgunlock_turing_probe.cpp": {
       "mode": "100644",
       "sha256": "fd2a3bc158f61a6b2a12c34df2e8e02d3e451c875492e3396db12863ce198857"
+    },
+    "tests/model_tap_core_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "35281570c638f962445d17cd14c746c25eca177fd054f01ae7c3cc1ad7a6a34f"
+    },
+    "tests/model_tap_gen_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "3092ef72a9d548780f750563054d0cb795836fec472922ea82f137adbeecc40e"
+    },
+    "tests/model_tap_glue_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "5df6479c1c1c24877d288347cfd0f3912162d555291de11ab47e1e8ad6c582be"
+    },
+    "tests/model_tap_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "a7f54b95b29ff3abedb6917e3c15c7df26dad93623914929cd51cb3bc974c63a"
+    },
+    "tests/model_tap_stub/State.h": {
+      "mode": "100644",
+      "sha256": "72201698bd0189053a7619822f88f14672ba5c4a6b26d669b8cec2b64cedcdc7"
+    },
+    "tests/model_tap_stub/pch.h": {
+      "mode": "100644",
+      "sha256": "930d682031b18d572bb4c2e835a42db780b3c543bfd5993ec8e6a7f97ea24cfe"
     },
     "tests/no_tls_guard_smoke.cpp": {
       "mode": "100644",
@@ -7943,6 +8821,10 @@
       "mode": "100644",
       "sha256": "02bf853c0baab08b92066b3dfabb35eef0628eab90b61b4a81c9cdf5193c8854"
     },
+    "tests/nr_dxvk_swapchain_rule_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "05acacd925a40acccf2a097130223ed9155a588bb30ecd0f844928b5fb98c3c5"
+    },
     "tests/nr_edit_cache_shader_smoke.cpp": {
       "mode": "100644",
       "sha256": "3b3025545e5996c439dcbb3df1187d68182678bdd42639f2f6f13a903b4ab888"
@@ -7950,6 +8832,22 @@
     "tests/nr_edit_cache_smoke.cpp": {
       "mode": "100644",
       "sha256": "7db61fe7605ad9dc17a4d7d41495e34f95b9a9c4f297e93f1af0a19d70341f47"
+    },
+    "tests/nr_engine_lists_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "044ff73754285abd66c81fbd146b6ea65b3667811a31d26d3035bd163fb90756"
+    },
+    "tests/nr_engine_router_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "c52f7c765b2a679c196a554c6d6a4338a61e701842a15c814fc97acd5fcfe63b"
+    },
+    "tests/nr_engine_rules_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "71b821b7da68093e92d58e4d828876c5e7bbbfa7a2a0b5ca198e122366b3c6a2"
+    },
+    "tests/nr_engine_state_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "0b3593ccd07cdd65c03cc379295bf020780f14d49d07a0b248e0fd37ec2b9c28"
     },
     "tests/nr_exposure_adapt_smoke.cpp": {
       "mode": "100644",
@@ -7979,6 +8877,10 @@
       "mode": "100644",
       "sha256": "71081898774b5f69f5d9c10d96645b18c7f11bbbe1d46d3f359f1a454851fcec"
     },
+    "tests/nr_exposure_scan_gate_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "30556ea1596381bee3191f66c9c6f20eb7e092a5c04f5818c146cb31a97d68d1"
+    },
     "tests/nr_exposure_scan_record_smoke.cpp": {
       "mode": "100644",
       "sha256": "9837eebe06818ae0cefdf3e396e0562f691966cfc715e4fb50068ab8f05e8fea"
@@ -7995,6 +8897,14 @@
       "mode": "100644",
       "sha256": "346ea9cb72608d0e70e55589bfabbad4fd0bd0c942cff6a107bd6a3a619c467f"
     },
+    "tests/nr_finished_dx11_capture_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "0b1d15bcc1ba86c467e951621d69c1b9070d9f7f35bc3ece1e3bbf0742774330"
+    },
+    "tests/nr_finished_dx11_rules_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "2788d773d93838cad0c2ea07489a6a0f62266446b71a80d9d153e024892d90c0"
+    },
     "tests/nr_finished_gate_smoke.cpp": {
       "mode": "100644",
       "sha256": "1a3badf0c70d556923e5d54115a214b6d63fee6d55e5037a1cb7921e36af9064"
@@ -8005,7 +8915,7 @@
     },
     "tests/nr_finished_vk_rules_smoke.cpp": {
       "mode": "100644",
-      "sha256": "16846b509e36d7919ece413b4d706ce398f4449b5048335c7e64a33862e3918b"
+      "sha256": "0f379e76a0f2877fcd2d536fb69b95afeceb5d453e86583a3b8383c41898b200"
     },
     "tests/nr_flow_edges_gpu.cpp": {
       "mode": "100644",
@@ -8014,6 +8924,10 @@
     "tests/nr_flow_genres_gpu.cpp": {
       "mode": "100644",
       "sha256": "5e0108c1f7045bf7da0e6588a38fff5e22cb23d2c050239cec0932365f90a39c"
+    },
+    "tests/nr_flow_motion_fill_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "2d587e7b11c41e3a85ebf0e405b72bd6fd758c2950f9f45e7df7ee083b6f9349"
     },
     "tests/nr_follow_game_smoke.cpp": {
       "mode": "100644",
@@ -8093,7 +9007,7 @@
     },
     "tests/nr_gpu/nr_finished_evaluate.cpp": {
       "mode": "100644",
-      "sha256": "d86ebe4fd9bd85f10852a6c3ff9388ebea75b00b397227c5282180fbf22c8119"
+      "sha256": "dba086ced58cff5416cecc7659b1b327893ef0f31a063ea60c5796fbdfa07e03"
     },
     "tests/nr_gpu/nr_finished_native.cpp": {
       "mode": "100644",
@@ -8105,7 +9019,7 @@
     },
     "tests/nr_gpu/nr_finished_production.cpp": {
       "mode": "100644",
-      "sha256": "51f648485f0a9199f341a653b1d34a571d995cdb1caeaebfe64916f8bf7403a1"
+      "sha256": "3355666643691562e2816b5016da3f8c7d4ea012c9a4c337373f30ba4e073c04"
     },
     "tests/nr_gpu/nr_finished_routing.cpp": {
       "mode": "100644",
@@ -8245,7 +9159,7 @@
     },
     "tests/nr_gpu_lifetime_gpu.cpp": {
       "mode": "100644",
-      "sha256": "cbbe1548c65c5e3d1c607375d693553d7585ca3814ded030a6af45e10e1085d9"
+      "sha256": "8e9cf4c89196e37434a5b6501a6dc7343e30f637158724023fcf38a411fe6e60"
     },
     "tests/nr_gpu_time_smoke.cpp": {
       "mode": "100644",
@@ -8270,6 +9184,22 @@
     "tests/nr_interpass_clamp_smoke.cpp": {
       "mode": "100644",
       "sha256": "0950fa4fad00f000c10849c40c0b074386a785e9b539aa5db2f343e416f15acd"
+    },
+    "tests/nr_kernel_fail_files_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "afdd5af79f336d25a08bf60553a4c3dd3cc9de9cff8095788fd092279271d24a"
+    },
+    "tests/nr_kernel_regs_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "f2a6258d301cfaf8918cafe7fabd63bde4b10b0e8a83f356b85134845dc129f3"
+    },
+    "tests/nr_kernel_set_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "3ca7f4a47325750468a3d5922481c7d6f0c7d2da5e1a5e0f9e766e591b87105b"
+    },
+    "tests/nr_kernel_weights_pick_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "edf3d12cf8fd16582eb99e0b62151b1b5c7b1aa4a408ed6fe403604eb35dfa86"
     },
     "tests/nr_look_presets_smoke.cpp": {
       "mode": "100644",
@@ -8321,7 +9251,7 @@
     },
     "tests/nr_native_low_latency_smoke.cpp": {
       "mode": "100644",
-      "sha256": "52029383c7c3c9e8acf5526d9ce8839c612c755b27d933838195dad13af68ee8"
+      "sha256": "0915ae3af39d0ba4af46092b2848c3bb2df50bc34c596aa29c38505a0fb7f81e"
     },
     "tests/nr_native_mode_smoke.cpp": {
       "mode": "100644",
@@ -8329,7 +9259,7 @@
     },
     "tests/nr_native_producer_gpu.cpp": {
       "mode": "100644",
-      "sha256": "d726d6669615530a78bf9713d8d93a998a671bfb2ade802c3fe7dad7fb7bf73e"
+      "sha256": "933d7a07cb4a2d8ac01dff2e68bd6adff857b11d3d990ae3dd9219c3d4610203"
     },
     "tests/nr_ngx_routing_smoke.cpp": {
       "mode": "100644",
@@ -8337,11 +9267,11 @@
     },
     "tests/nr_optical_flow_gpu.cpp": {
       "mode": "100644",
-      "sha256": "8474ac17341371c8465e3a83d0fd5771bc1705848ee95a8740c89ecc7369badf"
+      "sha256": "0e60a847863478f44fa00ceba9477f7bb6686d206562ba04f9873741ea051ced"
     },
     "tests/nr_optical_motion_smoke.cpp": {
       "mode": "100644",
-      "sha256": "33a8440f65faf3ea1849697be3a7a52c92adaa11c3482f4dca91cf21aaabe12f"
+      "sha256": "e29d73b3cb0471b215016eeeaabf62b32756116cea0db6319cb7987ebca1accd"
     },
     "tests/nr_present_epoch_smoke.cpp": {
       "mode": "100644",
@@ -8362,6 +9292,14 @@
     "tests/nr_proxy_curves_shader_smoke.cpp": {
       "mode": "100644",
       "sha256": "a06af647e32fca0d52aa34b9cea12dff349dda1f4a51672d1959ede9b25dbbc1"
+    },
+    "tests/nr_region_look_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "c0ed7c40096860c3d4401848eb068c7f1ac953286bf69c32a568158d1f6bb0c7"
+    },
+    "tests/nr_region_look_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "ba43e8634edb4470caa4d1d2e840ed8c2bddbcd300cfd951d20b57ccedf1306b"
     },
     "tests/nr_residual_compare_shader_smoke.cpp": {
       "mode": "100644",
@@ -8387,13 +9325,21 @@
       "mode": "100644",
       "sha256": "0a755dc78f96b3a4aa59f44b539c4a9eb8528f2362b86595bac01d6c396caf15"
     },
+    "tests/nr_safe_start_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "284498b65b1ba54f69aa53bd0e90562bda8b895b37057bcd9f690f5956a6ee69"
+    },
     "tests/nr_scene_cut_gpu.cpp": {
       "mode": "100644",
       "sha256": "39f9b6b9a0c0dde37b6b58d97d66d1be0709ad8091dd2beea08e125a14a1711b"
     },
     "tests/nr_scene_cut_policy_smoke.cpp": {
       "mode": "100644",
-      "sha256": "0a37a01c4d9f8d9d4033d93a45cb5553033b9677f55d3e5e8061608a810afce7"
+      "sha256": "afe91084a2fcae5034fe9aad5f9e0492a2396a85e96ff21802ecdd4da7dd2f20"
+    },
+    "tests/nr_scene_cut_vulkan_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "3eda56864c07c73d77bb91d802e074e370c43cf4c93dfaeabb3d5cc1a40df836"
     },
     "tests/nr_seam_clock_smoke.cpp": {
       "mode": "100644",
@@ -8401,7 +9347,7 @@
     },
     "tests/nr_shader_bytecode_smoke.cpp": {
       "mode": "100644",
-      "sha256": "3d152842588164f67e92d32e7fcb0c10661956d3452a5249c040d8e4ac8783a5"
+      "sha256": "ab3f5fa6ae46781c3db5aa6a55c6027d781e7b087c877cad10ceaebb856b4fa8"
     },
     "tests/nr_shared_frame_gpu.cpp": {
       "mode": "100644",
@@ -8411,17 +9357,49 @@
       "mode": "100644",
       "sha256": "355d0e281e941d5b5bcc844a1941fc333d2aa6ac21fc6fc60eef7ddd7a7467bd"
     },
+    "tests/nr_skin_mask_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "12f9f095fd12de7c9973b83f718468808043414c449906ce23f6f1d91187cbe5"
+    },
+    "tests/nr_skin_mask_shader_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "27bcd0f63937cf8724712122f303207715cb6e22c0bf420d49fd922065073b70"
+    },
+    "tests/nr_skin_mask_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "695b1a0dd1efc6caa83a2c68975a7c0324a5e664b21a1d5e1a77f5f1c2d3926e"
+    },
+    "tests/nr_skin_plausible_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "908c6d33045daaea06e9fa6cafa12f8b81d4fe53dfc2dc1ee24bac712e2e3788"
+    },
+    "tests/nr_skin_scatter_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "52cf909ca92a901e58e00ee687cdbdea6d81936053106d70e1c57d8a78a6dddf"
+    },
+    "tests/nr_skin_scatter_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "76a92ffdc5af6d378754af33f3647d65aee5e5275f7f9ed4572b25e64a3a9f0c"
+    },
     "tests/nr_skin_shader_smoke.cpp": {
       "mode": "100644",
       "sha256": "f818c5c7e37930549a3fff070175f4d83ce7d5141c68e6f0915389965b0f8514"
     },
+    "tests/nr_skin_stability_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "f9d06d844589fc09f69dba215ba748608b8fdc70539445f27033305cf6ddb549"
+    },
+    "tests/nr_skin_stability_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "6c6eaa6fca7b6a63faaa1c20d77ab598af806bbbe4de562117ae9354e3215c64"
+    },
     "tests/nr_spatial_dx12_gpu.cpp": {
       "mode": "100644",
-      "sha256": "89af777715da4efb9f35b87541fa48f0306facca77911bff52a68b150f9f53fb"
+      "sha256": "d3a62bf8322850d1f69bf88a1643d7a92eb32958269cd8a232e84712915874ef"
     },
     "tests/nr_spatial_mapping_smoke.cpp": {
       "mode": "100644",
-      "sha256": "7bccbbcc87a84114e3fb806f117ca5e68367c6d33907e022dbae2aa0b68fb6df"
+      "sha256": "eae96cef5aacb9dfa96530b5389201660c1f9ccb2f119a03885496ac7ad1952f"
     },
     "tests/nr_spatial_vulkan_smoke.cpp": {
       "mode": "100644",
@@ -8445,7 +9423,7 @@
     },
     "tests/nr_surface_formats_smoke.cpp": {
       "mode": "100644",
-      "sha256": "f9416b1b4787c66809e2c9b21d4f031a6eeec9c50f3ed2f32ff2311f5c4e5296"
+      "sha256": "eee0644c1e33fedda1696acee355e02e0982a94d99c9ebb2f06b7b617d433045"
     },
     "tests/nr_tier_placement_smoke.cpp": {
       "mode": "100644",
@@ -8459,6 +9437,10 @@
       "mode": "100644",
       "sha256": "88ae48b25c821aef7f64c4347c47f9a8fc11f108bd7392044268cc9c537843e9"
     },
+    "tests/nr_view_swap_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "958a42a85eca560f47c46a99620d72b8a839fe65dcfe8ac0c0891a6b0c717818"
+    },
     "tests/nr_views_smoke.cpp": {
       "mode": "100644",
       "sha256": "fcdde40193e114c420153334fc4ee21152bfb15a7506bda10b8575891f10a923"
@@ -8469,7 +9451,7 @@
     },
     "tests/nr_vit_reuse_smoke.cpp": {
       "mode": "100644",
-      "sha256": "aa3c334459ca1fd4118b31352fa536840d779f593954151d2ccb6b5e5910a488"
+      "sha256": "9ea5763f482e57ddd2d32adf5bc7bcf794c54da35cafd037049ffd6c239bde5b"
     },
     "tests/nr_vk_copy_rule_smoke.cpp": {
       "mode": "100644",
@@ -8495,13 +9477,25 @@
       "mode": "100644",
       "sha256": "91b463aa37a8736bce8402481da3a9b62c9c601be563093462e1f74026596482"
     },
+    "tests/nr_weights_convert_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "3ca9273db19a55b0a39fcf0ba377869aa4e9206e573064402021489c25d3a015"
+    },
+    "tests/nr_weights_diff_smoke.cpp": {
+      "mode": "100644",
+      "sha256": "e394b8029e5802f471d70c935076bdadd7b053585448692888f659744f063b0a"
+    },
     "tests/nr_weights_per_model_smoke.cpp": {
       "mode": "100644",
       "sha256": "0dbbdc56182742a4d290909b2ba0f1875a6c24883a2ae797a06d104665933b0f"
     },
+    "tests/opti_sharpen_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "bcc37f68a955e008360f07531a24dc645bf30842a8d68fb87bb965b0349075a6"
+    },
     "tests/overlay_sensor_parsers_smoke.cpp": {
       "mode": "100644",
-      "sha256": "95723815e984cc14fdbe2dd036a377b33e8ee5cc0d6c1709eaa4382851557716"
+      "sha256": "dd68fc7ec4ea9290df3c0c4f6b0f053e5de607dfd2ade2fc861509e30f5e0510"
     },
     "tests/path_under_smoke.cpp": {
       "mode": "100644",
@@ -8533,7 +9527,7 @@
     },
     "tests/run_nr_finished_fg_tests.ps1": {
       "mode": "100644",
-      "sha256": "bb3e3d11fe181b6fd6edaa2cb5bd6d44be2496022fc7e4aad98e2682a67ada8d"
+      "sha256": "7bcfd82478fb5a6ab547e41a2a38d2939c183d169d457e0a0ed339882352e9bb"
     },
     "tests/sdr_to_hdr_dx11_gpu.cpp": {
       "mode": "100644",
@@ -8555,6 +9549,10 @@
       "mode": "100644",
       "sha256": "1f56dc5c37fcff055c092c3fe71dc87ce8b3c12b6ae6d576fff9a6fdce9ef2e8"
     },
+    "tests/sharpen_deferred_barriers_gpu.cpp": {
+      "mode": "100644",
+      "sha256": "5008520931efd36a0df13577cfefc5dfdc0f071b964c62a8e4d764e62bdc4ae9"
+    },
     "tests/shim/gpu_lifetime/Util.h": {
       "mode": "100644",
       "sha256": "4246ebb7e01e3e0c0a30f550b0ffc5785d977190ed9128dbde16736f704b3e55"
@@ -8565,11 +9563,11 @@
     },
     "tests/status_page_rules_smoke.cpp": {
       "mode": "100644",
-      "sha256": "b9fb8393941bee52163a94e6c7715e40623be258f3db82bbfdec51f704258f15"
+      "sha256": "ea1d49f9ca7e1f0ed2ae918bfc22b27794d3e93621a92c898d0127aa74bd0a60"
     },
     "tests/streamline_detours_race_stress.cpp": {
       "mode": "100644",
-      "sha256": "f9bb543233a2c07b36743d34d80f12b0199470fc84c1dfc481f8df7acb5a975e"
+      "sha256": "b6e3064fa7e8be412711f958003daeee502af5810d7a9e1dead50cc91afcfd67"
     },
     "tests/streamline_dual_runtime_smoke.cpp": {
       "mode": "100644",
@@ -8589,7 +9587,7 @@
     },
     "tests/vulkan_route_rule_smoke.cpp": {
       "mode": "100644",
-      "sha256": "a2af427aec92873b41d70f16702287392e8265c9d6bbfa44d22f3b480a24649c"
+      "sha256": "b45cf4613a32177c942b06eb3b2d7a30c568826af2e32b363d29be17f56bf32a"
     },
     "tests/xefg_dynamic_count_smoke.cpp": {
       "mode": "100644",
@@ -8607,6 +9605,10 @@
       "mode": "100644",
       "sha256": "74b84d5f6e08699b02c698f33464877a66b9af69f04b0497b82816e977a60f35"
     },
+    "tools/compile_scenecut_vk.ps1": {
+      "mode": "100644",
+      "sha256": "3ea61418adf18e0b7563e6b811b07071f5b087dee4405b215512659640ef2b90"
+    },
     "tools/compile_superior_vk.ps1": {
       "mode": "100644",
       "sha256": "c1c6770d295e8602ffd6c04c9506c6ad9df8a5b9edd123eb64cab44c6c5eb05a"
@@ -8614,6 +9616,10 @@
     "tools/device_burst/device_burst.cpp": {
       "mode": "100644",
       "sha256": "685fb74a6a5ba951fd9f8b57ec3ac172b68d303dbd8bbc730bf7b21a571c059a"
+    },
+    "tools/engine_package_checks.ps1": {
+      "mode": "100644",
+      "sha256": "0d13efce435b7ff5b37a99de5771cb44b7b3ef08e7a55fb874594fe3dbed8a24"
     },
     "tools/finish_release_zip.py": {
       "mode": "100644",
@@ -8623,9 +9629,25 @@
       "mode": "100644",
       "sha256": "1cb2e2c1f0b163bd39e09ce470277a70c4240dc12178beb027cb7e6a83c1054a"
     },
+    "tools/gen_baba_flat.py": {
+      "mode": "100644",
+      "sha256": "f55fd0091a95fe053c17a604d5d19a8e5598b1848fd1f64574f85434e361e676"
+    },
+    "tools/make_engine_lists.py": {
+      "mode": "100644",
+      "sha256": "dc56c574e76907c6db3aed26684e9c2aed26d9b9ab845e57ce37cab1849afc57"
+    },
+    "tools/model_tap/gen_data.py": {
+      "mode": "100644",
+      "sha256": "0cb35619983b7113d13b312d4a1e9eefa096de417acbe18f226bae23c76b9c50"
+    },
+    "tools/model_tap/gen_kernel.py": {
+      "mode": "100644",
+      "sha256": "de90acdc58ed1b1a3e50b6d6451de116ebd87191aa78e29c7bb9e7e669c304cb"
+    },
     "tools/prepare_finished_tests.py": {
       "mode": "100644",
-      "sha256": "53db253d9098f0b3fa577208bcd2a44831d5f839b2f023dd705ec9702b35a4e5"
+      "sha256": "b6deab58329b24440b1c5fd3edf857af850ef8c38ee72ee64e6c18f79c89fd9e"
     },
     "tools/prepare_superior_candidates.py": {
       "mode": "100644",
@@ -8643,9 +9665,17 @@
       "mode": "100644",
       "sha256": "1b07aad4d5debe323b91f0bde8e5e7b673224a0957d00c12488b95fa0d7d9cf8"
     },
+    "tools/run_host_tests.ps1": {
+      "mode": "100644",
+      "sha256": "20871d05002afcf139aefc7d181eaac9dd16c07b1b0cc1e94c5a0b3cef52ea2a"
+    },
     "tools/summarize_superior_candidates.py": {
       "mode": "100644",
       "sha256": "6e35d288ee7252680bbb4ff58e715a25c3d4829fa6760d30ba6d0a6f2ef517ff"
+    },
+    "tools/test_engine_package_checks.ps1": {
+      "mode": "100644",
+      "sha256": "c0ac22042abf8d7559c9a74cef4434d6249694609df6697ed348b58736f84b26"
     },
     "tools/test_superior_port.ps1": {
       "mode": "100644",
@@ -8675,14 +9705,6 @@
       "structure_sha256": "9922312478ec3cd335690a81844c86cf47130e63244d071a03be9d8151393fd8",
       "literal_sha256": "91ec86c6ea0dbcc7265fa0cbd9bd2def15cbb8a614d5613fb344f2ef8c410bdd",
       "literal_count": 18,
-      "mutable_literal_ordinals": []
-    },
-    "OptiScaler/dlssnr/DlssNrVitReuse.h": {
-      "mode": "100644",
-      "sha256": "5b60d681b4481b8fb9cdd73eb59f413d3d40b6af05f0653afeba7865f21e5496",
-      "structure_sha256": "dec6dbc2f3a52fbbe3861a6eee87d1b99fc5f236744b0d40a9e9fa0de613b61d",
-      "literal_sha256": "112010d1d59c6be5d96ae782637763cf8d881cc12cb293077e8b19644508ef62",
-      "literal_count": 11,
       "mutable_literal_ordinals": []
     },
     "OptiScaler/dlssnr/DlssNr_LookPresets.h": {

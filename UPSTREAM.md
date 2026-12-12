@@ -32,13 +32,9 @@ F5 新增了整树显示来源清点、`.inl` 与间接状态来源识别、显�
 
 上游项目继承 OptiScaler、Dagherbou、wilsjo2 等项目，并采用 RenoDX 等组件。完整贡献与来源说明请查阅固定上游的 [CREDITS.md](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/fadc3bf67f6c8548e94914baec3f2e551ba8d8a4/docs/CREDITS.md) 和 [Licenses 目录](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/tree/fadc3bf67f6c8548e94914baec3f2e551ba8d8a4/Licenses)。打包保留上游署名、许可证和依赖许可；中文说明不取代这些文件。
 
-## Hybrid 资源与可选运行库
+## 内核组与可选运行库
 
-固定上游的 hybrid 取材流程使用 [wilsjo2 v0.7.5-nr-fixes ZIP](https://github.com/wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass/releases/download/v0.7.5-nr-fixes/OptiScaler-DLSSNR-v0.7.5-nr-fixes.zip)，其 SHA-256 固定为：
-
-`3e735f825b85872d20c35c0d75404c1a28b7b6e11ca28ef06243a18225191037`
-
-打包校验整个来源 ZIP、15 个资源及其清单，并在 `Licenses/HybridSource/` 保留来源包中的许可与声明。资源路径和逐文件哈希记录在构建元数据中。
+v0.1.42 不再分发旧 hybrid 资源；v0.1.40 的历史许可目录为 \`Licenses/HybridSource/\`。仅分发上游三套引擎清单与对应的自建引擎 DLL，不分发权重、内核或执行计划。
 
 构建产物包含固定官方 F5Low 1.1.0.210 kit 和未修改的 Intel XeSS-FG 1.3.4.95。`downloader-only` 仅指既有 NVIDIA 可选运行库策略，不自动启用接受 NVIDIA/Ampere 许可的选项。专有 `nvngx_dlssnr.dll`、可选 DLSS/Streamline 和外部 vendor-neutral port 不在本包交付范围；运行所需的独立下载与许可由使用者按固定上游说明处理。
 
@@ -48,6 +44,10 @@ F5 新增了整树显示来源清点、`.inl` 与间接状态来源识别、显�
 
 ## 2026-11-11 固定版本
 
-当前固定上游 `v0.1.40` 标签，提交 `257f2030e8e35b20790686aca1d8a1f0e2149694`。上一维护版 pin、兼容性契约保存在 `audit/2026-11-22/`。
+历史固定上游 `v0.1.40` 标签，提交 `257f2030e8e35b20790686aca1d8a1f0e2149694`。上一维护版 pin、兼容性契约保存在 `audit/2026-11-22/`。
 
 本次修正先前显式排除 F5Low 的打包选择，改为上游主包相同的官方 kit。只允许固定 SHA 的 `OptiScaler/plugins/f5low.dll` 和 Intel 1.3.4.95，保留 GPL 第7节附加许可、Intel 许可、zstd BSD 许可、MFGUnlock 通知和对应源码入口。所有十个子模块 pin、四份安装脚本、既有许可与 Streamline 清单未变；构建阶段仍校验子模块原始 Intel 字节，最终包另行校验 kit 版本。见 [组件与许可核验](docs/F5LOW-DISTRIBUTION-AUDIT-2026-11-11.md) 和 [源码审计](docs/UPSTREAM-AUDIT-2026-11-11.md)。
+
+## 2026-12-12 固定版本
+
+当前固定上游 v0.1.42，提交 6a873cca03d57f9887f6ecee9111d338a9d950b6；上次契约保留在 audit/2026-12-01/，十个 gitlink 未变。

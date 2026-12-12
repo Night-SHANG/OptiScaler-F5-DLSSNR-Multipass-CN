@@ -698,17 +698,9 @@
       "text": "Edit cache (set in the ini): not running",
       "source_hash": "32fd138cc051c066497052094df917568590edb328dc48e38c98614d9a098b6b"
     },
-    "ui.auto.f2421b3cf48f": {
-      "text": "Scene cuts the game does not flag: D3D12 games only",
-      "source_hash": "bf39073d50b33d9962e4690d07be3b59d3f026fc7e897668e095a27f70b9cab8"
-    },
     "ui.auto.96e8a1753bc1": {
       "text": "Reset NR on scene cuts the game does not flag (experimental)",
       "source_hash": "7c8acf94e6033c245d6f0d8c4d2fd52a5fe0a20b66d0600eabf99dd59a2d5426"
-    },
-    "ui.auto.1dffe2794bba": {
-      "text": "Restarts NR on camera cuts the game doesn't report, so the old scene doesn't fade through. Off: cuts are only counted below, to show whether this game needs it. D3D12 only.",
-      "source_hash": "449a3c7e1ee7aa205317af852f95797949ae432c3d13cc5eea7625c6a39deae4"
     },
     "ui.auto.7c31c7ffcaed": {
       "text": "Scene cuts: off (SceneCut=0)",
@@ -1566,14 +1558,6 @@
       "text": "Raises local contrast (brightness only) so NR has more structure to follow; high strength blurs with a composed curve. Strength 0 to 3.",
       "source_hash": "235a7a70335039c721b04c3f1cf47d079f3eccb62d2e5d8719dbf66f24c78588"
     },
-    "ui.auto.4a1893c65acc": {
-      "text": "Faces only (skin colours)##inputstyle",
-      "source_hash": "6f06c2ebd178673dc08804360aadea48299a1d96b9b4217d8fca737849e64c7c"
-    },
-    "ui.auto.6a45637d0db4": {
-      "text": "Apply the input styles only where the colour looks like skin (the same colour test as Skin protection; warm materials can match too, coloured light can hide skin).",
-      "source_hash": "cbf2efa97f38932c44e81fb8bfd24b59aa2004ff4783ddd30cc300f5421c9eae"
-    },
     "ui.auto.37a57cdb0de3": {
       "text": "Upscale Mode",
       "source_hash": "70d6964803f3af07352f059bd7f5fd0a4f8d32bb8bc334594787041066bd713d"
@@ -1698,29 +1682,9 @@
       "text": "Pass settings apply to SR and RR on DX12 and native Vulkan. The driver-proxy backend supports one pass.",
       "source_hash": "48d505380f64d79d6155d272ef206fe3cf4ec53f1b962ccfc16ef403db189e25"
     },
-    "ui.auto.b06cd57c4717": {
-      "text": "Select skin by colour and adjust the final NR effect separately for skin and scenery. Selection can be inaccurate; check Preview.",
-      "source_hash": "819cd7453ed61f8c07f1d77e0e781e04df7e7b0cf1ba8dc66f6898dc7baa3df1"
-    },
-    "ui.auto.2dbd51db2e3a": {
-      "text": "Separate skin / environment controls",
-      "source_hash": "caa3f20beb50e2d05a5dd38591bd8103e3b21c2f17bc863579be4b88de98a643"
-    },
     "ui.auto.0cf6de12e804": {
       "text": "Allow skin tone / colour changes",
       "source_hash": "112b141227a08114e5c0dfb4c25754e9b939e74ce8d1f4b760c2d5b83f7e3fe9"
-    },
-    "ui.auto.657eacb22194": {
-      "text": "Allow NR colour changes in the selected skin region. Turn off to preserve its colour; detail can still change.",
-      "source_hash": "0260fbcb9f445f5ab244cdc1c698d6560ceca95792f9e920762c8d8a4c86fd34"
-    },
-    "ui.auto.abfc926ee6b2": {
-      "text": "NR strength in this region. Higher: more effect. 0: none. Default: 1 (full).",
-      "source_hash": "a5cba4d80956b6e4d11484dc7dfc578c4174949da2ba5178ac13852e6b7c8967"
-    },
-    "ui.auto.e7852702b35a": {
-      "text": "Preview colour-based mask",
-      "source_hash": "1a440284236f628df0c2a45914693efea3f0d5bb29a5f134ee38c1d1c5aa9838"
     },
     "ui.auto.8d105cf44d39": {
       "text": "Compare",
@@ -4250,10 +4214,6 @@
       "text": "Clamp Output",
       "source_hash": "79dc22e6ed3847c8ad58d2465a5b2897aa5d9033fdf3f4b131d51621133273f7"
     },
-    "ui.auto.9d8fc6c0b56d": {
-      "text": "Clamps the final image to the [0, 1] range.\n\nPrevents overshoot artifacts such as bright halos or negative colors.\nRecommended for LDR pipelines; optional for HDR depending on tone-mapping.\n\nWhen not set OptiScaler controls it via upscalers HDR flag",
-      "source_hash": "34d3a69e6b2ccf073927ecfb39ce696ec2bdbeeb84eaf60b3d8bfcc11cb7e599"
-    },
     "ui.auto.6b6da2054f9d": {
       "text": "Depth Bias",
       "source_hash": "99ee4dbed889ef8195e757802090fc3e8fddfa894d420aae5a6c1c19ec6f1c7e"
@@ -6609,14 +6569,6 @@
     "ui.auto.45995842b538": {
       "text": "Skin colour",
       "source_hash": "569ec800ed70fabfa2bcfacff382bfb47a400ab509a94162bfb309f0af932322"
-    },
-    "ui.auto.b06ec3ce4db0": {
-      "text": "Environment detail / lighting",
-      "source_hash": "91fb7c0e07d89c339b7fb2cd71e48092bb284069c8f3aa58827766aa11344b9e"
-    },
-    "ui.auto.d8109e7e5a13": {
-      "text": "Environment colour",
-      "source_hash": "46b27ce2cb731f4a4b2cfc2733c1664a400c0a8b7e146436a7c933d991db8ac4"
     },
     "ui.auto.5f65cb44b228": {
       "text": "Side by side",
@@ -9202,10 +9154,6 @@
       "text": "Final image",
       "source_hash": "10940ff072747f1def7c041d3b760a393696ff788286b81f24bdf7b7a268c168"
     },
-    "ui.auto.9abb5c176510": {
-      "text": "Colour: skin and environment (final edit)",
-      "source_hash": "b0c9506902a82f2d49a494a28364d8d5fcd57b4dad4df1c04afaf34c6fc50367"
-    },
     "ui.auto.e69c39def7c9": {
       "text": "Compare##card",
       "source_hash": "08f8714ea916b661497883018e59c879916b5b54688389568fc7c1a55faabe46"
@@ -9489,10 +9437,6 @@
     "ui.auto.69e55aa462ae": {
       "text": "Unblend UI",
       "source_hash": "91cecd39833d79e338c0cd3fe8e68b9df06231a75020ab7bf9f68706ecc1d342"
-    },
-    "ui.auto.70b4aa1752ad": {
-      "text": "Rebuild the HUDless by removing the UI texture from the frame\nFSR-FG gets the UI only this way, DLSSG also takes the UI texture directly",
-      "source_hash": "b67d35f740877ccf2595cd51ad9b909f616975db02d1bbb8862b152cb2cf5c17"
     },
     "ui.auto.2746980f532e": {
       "text": "Shows SDR games correctly on an HDR display: the picture is converted to HDR at the end, with the brightness and gamma of an SDR monitor. It does not add highlights the game never drew.\nNeeds Windows HDR turned on for the display. Off by default.\nApplies at the next start (or at a resolution / window change, in most games).\nDirect3D 11 and 12 games (no Vulkan yet). Works with XeFG and FSR frame generation: every frame, generated ones included, goes through the same conversion before it is shown. Not available with DLSS-G (OptiScaler's DLSS-G output, or a game that uses DLSS-G itself). Older swap chain types are made flip model for it. Stands aside for games that already output HDR and for exclusive full screen with an older swap chain type.",
@@ -11742,10 +11686,6 @@
       "text": "No effect here yet: DirectX 11 only when bridged to DirectX 12.",
       "source_hash": "55a8a7833f6ad1cd44ff3de6425f6584b20d18f1883f32ef758b64d34ad09e52"
     },
-    "ui.auto.9f4016fab9bc": {
-      "text": "These sets need the forwarder from this release (nvngx.dll_dlssnr.dll); both models run stock.",
-      "source_hash": "821a59a6c724486f67f7174f0b51c791196066606e8cf5c10d996ea60a7d8266"
-    },
     "ui.auto.92274b055670": {
       "text": "2 Passes",
       "source_hash": "821ada67844aae1d8d809eb658575ea7890404e9cbc08fbeec8a3bc0c6aa0452"
@@ -11858,10 +11798,6 @@
       "text": "Shows NR's result as it is, without OptiScaler's own blending. Runs NR on the finished picture with Replace, and turns off Separate skin / environment controls and Restore Sharpness. Use NR's Intensity for the strength.\nGreen and marked > = on; click again to put your earlier settings back. Changing the placement, the composition or one of those controls, or pressing a quality tier, ends it and keeps your change.\nIt cannot run while the game's own frame generation is on; use OptiScaler's frame generation instead.",
       "source_hash": "008fe242564c1860c3210429938bb400a82e5b320e06f111a5a1c00b582f8689"
     },
-    "ui.auto.cca18b3216e8": {
-      "text": "Finished Picture needs a native DirectX 12 or Vulkan game.",
-      "source_hash": "106c98e3d55a151273b528513f701cd605bc0eb88fc23f679f9267b7cc9b035d"
-    },
     "ui.auto.33dde38694c6": {
       "text": "Reset##meterlow",
       "source_hash": "0a81ed48d4fa6e218121b2767040dd175b91beda75becde541429fac4ff314f1"
@@ -11885,10 +11821,6 @@
     "ui.auto.0f738652e6de": {
       "text": "NR Pass at",
       "source_hash": "49bded0bef41243545a0c6a69cdaf4b3aa9f26c92b2da0429c3212cd6512cdb1"
-    },
-    "ui.auto.889fc4546bae": {
-      "text": "Where NR runs.\nAfter Super Resolution (default): on the upscaled picture.\nBefore Super Resolution: on the smaller picture; cheaper.\nFinished Picture: after the game's effects; may help green noise, but also changes HUD and menus (DirectX 12 and native Vulkan). On DirectX 12, with native Streamline 2 frame generation and a registered application-picture handoff, NR runs before interpolation; otherwise it pauses. With Optical F5Low's upscaler pass and XeFG or F5Low frame generation, NR runs on the pass's output instead, before frame generation. On Vulkan it needs frame generation off, and does not run through dxvk, the Vulkan frame generation bridge, or a screen in HLG, Display P3 or A2R10G10B10.\nWith Ray Reconstruction, NR always runs after.",
-      "source_hash": "62ead0dc89a6693fa4f39cc6c93c3f46d4e478e4e21b6c3c3bdab72348a02182"
     },
     "ui.auto.760835490e18": {
       "text": "Reuse bottleneck",
@@ -12902,10 +12834,6 @@
       "text": "Finished Picture could not start on this device (a D3D12 command list).",
       "source_hash": "3afb6d9c5043fd52a8546e2305ce55bacd540667301736185c9040e2f9ca9688"
     },
-    "ui.auto.45e772994e57": {
-      "text": "Finished Picture does not run on the Vulkan frame generation bridge yet. Turn the bridge route off, or pick After Super Resolution.",
-      "source_hash": "ac6b4dce2a90a33a5d6fa9f9be8948a029dcb165ab9592c393ffca43a08c1ba8"
-    },
     "ui.auto.908799d1ac32": {
       "text": "This screen colour format is not supported (Vulkan ",
       "source_hash": "3e167a9bf98c32f0443a1b3945d3cb08f6a0c54c1d12255a99e29222c34fc8bd"
@@ -13382,10 +13310,6 @@
       "text": "Hardware (Simple and above)",
       "source_hash": "2aed94797aa697b413523cb855ea3275c573b300198bd500e848049427c1139c"
     },
-    "ui.auto.5b5bf377ed53": {
-      "text": "GPU: the driver (temp, hotspot, power), Windows' engine counters (usage). CPU temperature: HWiNFO, MSI Afterburner, Core Temp or an AMD APU's driver. CPU usage: Windows' CPU times.",
-      "source_hash": "7c8a3d33a13c05b76c283d6553ba837cbbff61e93ad4535f69e8d48a89b8784d"
-    },
     "ui.auto.b0a05d548702": {
       "text": "GPU Temperature",
       "source_hash": "aa7e9ade9c01c820275f8890a210cac74e7c1a6e98596a5e16feb28b6d89574a"
@@ -13541,6 +13465,1402 @@
     "ui.auto.79710f42feaa": {
       "text": "too old",
       "source_hash": "cb0e032934a5672cbccf4ca281edb45d7405de99ec73d1eed61492c08e1d26df"
+    },
+    "ui.auto.824c696d019f": {
+      "text": "off with Finished Picture (it keeps its own white point)",
+      "source_hash": "540a1eecc43eef8d65add72dc64aa9431e603efca4ba94051b80b132d5e66fd4"
+    },
+    "ui.auto.e0fccf64a528": {
+      "text": "The vendor-neutral DLL does not use weights sets.",
+      "source_hash": "4f7303b4b3973308a7ceab630037ee4ba5e1d49c1174cf84ff09e1b100c22a19"
+    },
+    "ui.auto.f130c7e27f23": {
+      "text": "These sets need the forwarder from this release (nvngx.dll_dlssnr.dll); both models run the DLL's own weights.",
+      "source_hash": "30d0ec8817f372702a69f6e9c183c096803fac4c9bdaa2224ff733be7b02f73b"
+    },
+    "ui.auto.855c81ae213b": {
+      "text": "Not in use: this set needs the forwarder from this release (nvngx.dll_dlssnr.dll). The DLL's own weights run.",
+      "source_hash": "63ab80cb19415ad9f8e0a8fe5abebe6434e7669233d220aaf37c3c641dc7df36"
+    },
+    "ui.auto.ec6fd104d1de": {
+      "text": "set.txt",
+      "source_hash": "f61aacbd457ad8d3e28160b0134aea22a16bc8f75a1ecdcedcb27777ce64f996"
+    },
+    "ui.auto.aa2110da385d": {
+      "text": "NVIDIA ",
+      "source_hash": "63e9862d6e4cf2cc542b05c14af10f8f5c1d6f9aabbaf3ecb508f6355dc31946"
+    },
+    "ui.auto.51d0eb0e18d4": {
+      "text": "NVIDIA GeForce ",
+      "source_hash": "437b00e6699cd6a5d7cd7bcae3b2d8555825c811dc037d5be9fef199b2419cbd"
+    },
+    "ui.auto.077fe9c54ed5": {
+      "text": "Base",
+      "source_hash": "7b47361aad19bb483aeab081a7df0a55f7cb0fdb3327efe6dd016e6353a17880"
+    },
+    "ui.auto.782df7780c6a": {
+      "text": "Parts##card",
+      "source_hash": "87d013a4a9f8e93a78db61ebf60fb9ad908bd42f9c52a778a3a49de18c9850d6"
+    },
+    "ui.auto.3695b533b69f": {
+      "text": "This set has no list of parts.",
+      "source_hash": "980635e127e7abdfc07d5c574b0bde13342a039cea615fed971f23c0685c7782"
+    },
+    "ui.auto.1edf13149e07": {
+      "text": "What each part of the network runs.",
+      "source_hash": "80b26568b9c27e06cf132f39407da61d81bab68f3f7e6974f321f28d8f31824a"
+    },
+    "ui.auto.abfbfd431af9": {
+      "text": "What each part of the network runs. Registers are the only setting here.",
+      "source_hash": "4e46c12eddb43bcca2c9fde5cafb59cf100288f5340df1f4741ec89e42713524"
+    },
+    "ui.auto.c2c5055006bb": {
+      "text": "Registers: fast memory each thread may use. Used and Spills are what the compiler really did; Blocks is how many fit one core of this GPU at once.",
+      "source_hash": "4c518e0ca6fc5ec972403b6899fb6724b22d6bc3e664c99e0fe55bdc91749752"
+    },
+    "ui.auto.6ecdb9f2d4cf": {
+      "text": "How to use, and is it safe?",
+      "source_hash": "0cbfce42814e9734621bc32ec8b391d6e75dd9cd9e8aec4c876f75ed5b3fd189"
+    },
+    "ui.auto.2ffacecd0d40": {
+      "text": "1. Turn Neural Rendering off.",
+      "source_hash": "34df4bfb6d6d83c6354ffcb22f890a2018f2d0aa5d41a48b36d449aa2bd8cb29"
+    },
+    "ui.auto.91090eb10629": {
+      "text": "2. Type a number in a row and press Enter (64 to 255). It is saved as \"My Base\"; Base never changes.",
+      "source_hash": "11e846762cf661f2e878a18c74bd4480033a13252f7537d5af5fac922f024195"
+    },
+    "ui.auto.03003f0ff03f": {
+      "text": "2. Pick a Registers preset, or type a number in a row and press Enter (64 to 255). It is saved as \"My <set>\"; the shipped set never changes.",
+      "source_hash": "672810c8b96e93dae964f84215f6cebecf915fa9c66a78025ae12d275cee63b0"
+    },
+    "ui.auto.4d88e08f0707": {
+      "text": "3. Turn Neural Rendering on and wait for \"Edited kernels are running\". Used, Spills and Blocks then show the new result.",
+      "source_hash": "44e23679f9ff4a5ba0ac7fb0112ba9d89088e6cd5c9834db779dfb985c50a699"
+    },
+    "ui.auto.5b63beefcdd3": {
+      "text": "4. Compare the GPU time in the same scene. Lower fits more blocks at once but can add spills, which are slow. Higher is the reverse. Reset puts a part back.",
+      "source_hash": "722a1536b8fe381e44eba1112c2b01a5e5fd5011098a2de15de4711b4c80a52b"
+    },
+    "ui.auto.b0d2c84e0cf8": {
+      "text": "No danger to the GPU: clocks, voltage, power limits and fans are not touched. No file is changed; the model DLL is patched in memory, so do not use this in online games with anti-cheat. A bad value normally only runs slower, and a part rebuilt from close (not exact) source can change the picture a little. \"Kept the old value\" means that row could not be used (it did not compile or fit) and the previous kernels still run.",
+      "source_hash": "c46d86b9f13c834acb8699668ba78086de0ec94d9864a5d82dd71bd0d0c68118"
+    },
+    "ui.auto.51255bf9bc0e": {
+      "text": "Worst case is a game crash or driver reset, so save your game first. If that happens right after edited kernels start twice in a row, the next start runs Base. If it happens later, choose Base yourself.",
+      "source_hash": "5be6f5cc6899c58a67b86e38dab7f05724ad68de9502d0adfb70e3e6851ef5cb"
+    },
+    "ui.auto.a6b946ab48b6": {
+      "text": "This GPU's own",
+      "source_hash": "ce82b042a14988c9f49ea014419c904c3d4944f746f3ea2cd73553600259e6c3"
+    },
+    "ui.auto.5c887e2756a2": {
+      "text": "As ",
+      "source_hash": "fda3f24f1094744ba2a7826dcfaecfd3b9b78657c8da562450a469d76ec4fb6b"
+    },
+    "ui.auto.5f74dc0ddee9": {
+      "text": "Registers",
+      "source_hash": "048713a5001fc80fa6dcd0871998cd44763e05a48d9065c83d2cbdfae3f27bd6"
+    },
+    "ui.auto.8d39be8eca14": {
+      "text": "As RTX 30 / RTX 20 / RTX 50: every kernel of every editable part gets the register limit the same kernel has on that GPU generation, so a part that is mixed there stays mixed. The code is still this GPU's own. Writes \"My <set>\". Typing a number in a row changes that part only.",
+      "source_hash": "7221fd0fe20c9b248cd19b44a6150cba70f44796bd37174cdb42d3abfc0f3690"
+    },
+    "ui.auto.88be9d62d71b": {
+      "text": "Part",
+      "source_hash": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
+    },
+    "ui.auto.041a5dec481d": {
+      "text": "Format",
+      "source_hash": "2f343666aaa88c44430b12e6ab8a29591a069de76541125e83ff1b5acc367bf2"
+    },
+    "ui.auto.02c0e4a1da64": {
+      "text": "Used",
+      "source_hash": "ae7d8dfac9ff5e0fc9aee0d70b174a16d556f7759ed94b7a9f7b88c3dd3230a9"
+    },
+    "ui.auto.ec6a237d2aeb": {
+      "text": "Spills",
+      "source_hash": "b1b5cc93177b1dd2f4c70ad6298b82588d8fd6428b6b7cf28463f4200bb88cee"
+    },
+    "ui.auto.54c45c033f5e": {
+      "text": "Blocks",
+      "source_hash": "1cd5a6687bb76e3926f8c89a9fb290cd17d893ca944899952322d3fb5c9896d3"
+    },
+    "ui.auto.f614b4a88ac1": {
+      "text": "Rebuilt from close source: the picture can differ slightly from the shipped set.",
+      "source_hash": "50d5b08890a15309c5ff5b6eadfb61b603cc0fbe56c04e1a529d5319b39adfbe"
+    },
+    "ui.auto.88f4a99451ee": {
+      "text": " (locked)",
+      "source_hash": "d990ae36083de25d936a4736951dd4e23df75d26a83ad5a9c300070678c0fc23"
+    },
+    "ui.auto.c7e853338c25": {
+      "text": "No source for this part's kernels in this set: it cannot be edited.",
+      "source_hash": "041db4308a8b7b447383c7fb8369ff5c78e63d90d64b4e8dd33fdca5da5a84a1"
+    },
+    "ui.auto.d639a2b59d97": {
+      "text": "(stored: %s, not applied)",
+      "source_hash": "ba7898a6201a3119d001147054277bfdbfff0b6fe2d38e80778463c254fe91a4"
+    },
+    "ui.auto.fbf63c6adba5": {
+      "text": "own",
+      "source_hash": "5b3975651c3cab92d044c096dc30a1c2d9525497457472de48c51ecb363d1f4a"
+    },
+    "ui.auto.b3bde3fa18d9": {
+      "text": "own, mixed",
+      "source_hash": "fc83711d2af05f9d27fe899c7658ea9efdaabb0c2f66f48dbba37ff362104b8e"
+    },
+    "ui.auto.e3357bf80695": {
+      "text": "Turn off Neural Rendering to change the kernel set.",
+      "source_hash": "28265b997ad703767d35aa0b18b38dacbe53b4cbc52c7515626ce61e9aaf2b58"
+    },
+    "ui.auto.042c862e4467": {
+      "text": "Try again",
+      "source_hash": "d8b8392e2c542950ca64867168e4ef87d4ad606882d5898f826b51c6d553988f"
+    },
+    "ui.auto.6d1e86892fad": {
+      "text": "Edited kernels are running.",
+      "source_hash": "944cb57017e8c7ada8b8800468e31de0debf47e3eacff8aa68680ffaf8980d71"
+    },
+    "ui.auto.40ae2544b6dc": {
+      "text": "Kernel set##card",
+      "source_hash": "3e925e79c6fa263656de4f1b08f14f48ad1b7b67dc889e38d1d7b109a6865be4"
+    },
+    "ui.auto.6b99c48e1f22": {
+      "text": "Base (the DLL's own)",
+      "source_hash": "eb6272ccd30731396c2c15a7841d4469d232c30adc047f0ff29c348271806d11"
+    },
+    "ui.auto.03dc08a74594": {
+      "text": " (folder not found)",
+      "source_hash": "241ac7f869fbb8e775a61437f9a647c0fe39638ca0b364de11590d577efec586"
+    },
+    "ui.auto.250066631306": {
+      "text": "Kernel set",
+      "source_hash": "38f1eaf60b67c2df223e2c2d0ed3e5281017fef66cfc6df1a62e037eb5e258ac"
+    },
+    "ui.auto.ab6a71d821cd": {
+      "text": "Which kernels and weights Neural Rendering runs. Base: the DLL's own. A kernel set is a folder in OptiScaler\\nr_kernels, run in memory on the model DLL (nvngx_dlssnr.dll); the file on disk is never changed. It can only be changed while Neural Rendering is off and is used when it is turned on (a short hitch); every pass uses the same set. The model DLL is patched in memory, so do not use a kernel set in online games with anti-cheat. The NVFP4, INT8 and FP8 sets run wilsjo2's engine: they need the nvfp4 folder from wilsjo2's OptiScaler NR v0.10.3.2 in the OptiScaler folder. No file is opened until you choose one.",
+      "source_hash": "9f7aad0ee9929f26a66bfba2b635789f4f198efd09334285d2d836bfa8a28d7f"
+    },
+    "ui.auto.7644afe3c22a": {
+      "text": "Preset A runs this set; Preset B and Default run the DLL's own kernels.",
+      "source_hash": "442afc65b085467a3af3c92712f40b6a10f0f2a725827ad68441d9ccab48c8a2"
+    },
+    "ui.auto.0b95b0b33499": {
+      "text": "The set's own",
+      "source_hash": "c34a95d41a837039dd8c798e3357e5425b3fe9cc2de867a4d253707901d96212"
+    },
+    "ui.auto.6194d6d51c51": {
+      "text": " (not offered by this set)",
+      "source_hash": "d8fb0642a47305e4a44eca77385890320a30fea63df3181abe5a6dc45c74ba1c"
+    },
+    "ui.auto.813dbd186c4f": {
+      "text": "This set offers its own weights; a name it does not list runs the set's default weights, the first entry of the list.",
+      "source_hash": "532575870c1e8f268721f810756fcb34c0a92f078408c1434aed26b2839a0e7c"
+    },
+    "ui.auto.e11561b10f0d": {
+      "text": "A weights set is a folder in OptiScaler\\nr_weights. Every pass on that preset uses it: Preset A is the main model, Preset B and Default the small model. Stock: the weights of the DLL or the kernel set. A set needs a file made for this DLL (the 8-digit number in the file name); without one the stock weights run. V7 and V8 can use that file too, or one of their own. Can be changed while Neural Rendering is on (a short hitch).",
+      "source_hash": "c1c70d26060c51af5aab61558dbdf7a794cf417f65d75fe2c337c8dcdb14d4b3"
+    },
+    "ui.auto.5da0f0a1cb0b": {
+      "text": "no file for this kernel set",
+      "source_hash": "44d413bc5bbf75eff768c3abe31bc2726d4103da6f02f73fce5806bfbb3d0fc8"
+    },
+    "ui.auto.906e3317d1b4": {
+      "text": " weights set not used with ",
+      "source_hash": "a9f07e1f601e3d00a371e68ba78fbb5436e18067ca59b825bd9d7c43fd878dc3"
+    },
+    "ui.auto.7776671ac7e0": {
+      "text": "Model A",
+      "source_hash": "d3f4ae42faffcb3cb2bdb3f5c577c837018b574982cac0dfce0b3def007f3eaa"
+    },
+    "ui.auto.2d63f458f091": {
+      "text": "Model B",
+      "source_hash": "75653e0977b82cf489b02c4937373ef3b364cf46b5cf7f63be52ddd5978e8823"
+    },
+    "ui.auto.e27353afb9fa": {
+      "text": "): its own weights run",
+      "source_hash": "c9f4dda319c3f44d25e4990e90b22470540f30c504414f8dc03c0cfd1d38d730"
+    },
+    "ui.auto.c9355d4f35d4": {
+      "text": "Test feature: a game that builds its own Neural Rendering at that same instant is not guarded.",
+      "source_hash": "b2eaa1d913913ea8d02837c38ce0d48107f5249b9c847508c5eae2d777ca1d8c"
+    },
+    "ui.auto.3537c5996f11": {
+      "text": "Finished Picture is not available on dxvk.",
+      "source_hash": "05ad69362b66a1b6dd4424b7d8ebe1184435e5538bb18db51c63d7fed05a2570"
+    },
+    "ui.auto.c04ffe7660e1": {
+      "text": "Finished Picture needs a native DirectX 12, DirectX 11 or Vulkan game.",
+      "source_hash": "fd714025930f5bdffb87c200350939de6c77dc4b6a6a099315792a7ce9b253c6"
+    },
+    "ui.auto.b65313f9e354": {
+      "text": "Restarts NR on camera cuts the game doesn't report, so the old scene doesn't fade through. On a Vulkan game with NR at its DLSS call the detector runs only while this is on (not checked in a game yet).",
+      "source_hash": "e1acd168587c5ffbd12e4437f2b88a14afa97c6891a477ca6bed65e9d645edd9"
+    },
+    "ui.auto.6296af91d740": {
+      "text": "Restarts NR on camera cuts the game doesn't report, so the old scene doesn't fade through. Off: cuts are only counted below, to show whether this game needs it. D3D12 and D3D11 games, and Vulkan games with Finished Picture.",
+      "source_hash": "f4cfd7fa5caccc83a605fdff8b7431c508232bcab0b7bb47d559be7c60a4ff01"
+    },
+    "ui.auto.797f26f94629": {
+      "text": "Scene cuts: not looked for on Vulkan until the box is ticked",
+      "source_hash": "b569f46314ba1b89462a2c0b819f5d933bbd603ed27ea42f74818a6a5518a5eb"
+    },
+    "ui.auto.250ef1b6c03a": {
+      "text": "Optical F5Low motion for Neural Rendering needs a native DirectX 12 or Vulkan game.",
+      "source_hash": "dec111762078a35830ea4c3efa19d7e70b800b281eb64b22fb4e37661763f428"
+    },
+    "ui.auto.46348c286a05": {
+      "text": "Optical F5Low motion for Neural Rendering does not run through the Vulkan frame generation bridge yet: Neural Rendering follows the game's motion there.",
+      "source_hash": "28a41ed6ad90203c9e8f3d965d7986332360cb20f216f5252a05825a54b2a545"
+    },
+    "ui.auto.ae7d698b85e9": {
+      "text": "Optical F5Low motion here is for a Vulkan game that runs its own DLSS (on in the game). Without it, use the Mode card above.",
+      "source_hash": "177279094b55afa944e0b2118d53f4dd5167d00accacf8f6c9a13e24555642ba"
+    },
+    "ui.auto.738e4b58579a": {
+      "text": "Where NR runs.\nAfter Super Resolution (default): on the upscaled picture.\nBefore Super Resolution: on the smaller picture; cheaper.\nFinished Picture: after the game's effects; may help green noise, but also changes HUD and menus (DirectX 12, DirectX 11 without OptiScaler's frame generation, and native Vulkan; not on dxvk). On DirectX 12, with native Streamline 2 frame generation and a registered application-picture handoff, NR runs before interpolation; otherwise it pauses. With Optical F5Low's upscaler pass and XeFG or F5Low frame generation, NR runs on the pass's output instead, before frame generation. On Vulkan it needs frame generation off, and does not run through dxvk, the Vulkan frame generation bridge, or a screen in HLG, Display P3 or A2R10G10B10.\nWith Ray Reconstruction, NR always runs after.",
+      "source_hash": "f4c67ced0b89882412e17ea10ed1afd16f36cf23b026d51904ac651241c3bbf2"
+    },
+    "ui.auto.6050cf5634b0": {
+      "text": "Reuse bottleneck##engine",
+      "source_hash": "0f19743fee458dedb7f5b64c4836a5a9913c8c2be350660b7d087ce2f64c321f"
+    },
+    "ui.auto.e65eac8ef142": {
+      "text": "Reuses the model's slowest-changing stage every other frame. It does not apply to the INT8 and FP8 sets: their Preset A passes run in full every frame. Passes on the DLL's own kernels follow it. On by default.",
+      "source_hash": "279ea070afd600dd4abd9460e243ccf080c78d471aa40b41d85c8c703b388ab0"
+    },
+    "ui.auto.3cccfcde8274": {
+      "text": "Not available: every pass runs on the %s engine, which computes the whole model every frame.",
+      "source_hash": "00e517d2908aa8b57562396467234381bc5d89b0191ab2e2012955381d459681"
+    },
+    "ui.auto.5276558e8821": {
+      "text": " engine (Preset A)",
+      "source_hash": "baaa8775ca327e7e2f1c02c0cacde8eff6688b7dae39ced4d0e96fb400cd950c"
+    },
+    "ui.auto.f5542b1103d0": {
+      "text": "Bottleneck reuse (%s): %s, %u reused, %u computed",
+      "source_hash": "03f0432ac731f49dd9b3c303a8494524047d3c2cb14917109e33a236a811794d"
+    },
+    "ui.auto.ee4692425486": {
+      "text": "every other frame",
+      "source_hash": "3b5cf3c3baf308f3dd72d4c47f83145b2fddc6a5ddcb901972800962f1056c2e"
+    },
+    "ui.auto.7580b19c70c9": {
+      "text": "Bottleneck reuse (%s): not available, every frame runs in full",
+      "source_hash": "9d7318fff76b433875373a3e44e6f0455ac235f2bd1408bb4fe3d0dd3cb5cb5c"
+    },
+    "ui.auto.72558d915b89": {
+      "text": "Smooth curve##edgecompression",
+      "source_hash": "c7676c7462c5293018a4d801c956e7621be047c43170f1109e3b09ebc4948ae1"
+    },
+    "ui.auto.9add2cf32fd7": {
+      "text": "The squeeze starts gently at the border of the sharp middle, so there is no visible box or step in fog, haze or smooth skies. It squeezes the outer edges harder, so the layouts use a smaller sharp middle with it (Balanced: 50 instead of 80).",
+      "source_hash": "3f92cde5c3c02b4002e4f612127457a73218dc190dd2bb686a7f8e6ed8edd357"
+    },
+    "ui.auto.9c76818de1f7": {
+      "text": "Smaller middle for the smooth curve##edgecompression",
+      "source_hash": "34e4ecd04abdab705ac155753458447a0ded650da91c93c53ee4cfbeba8b1e28"
+    },
+    "ui.auto.f3f68ae8beed": {
+      "text": "On: picking a layout uses its smaller sharp middle for the smooth curve. Off: the layouts keep their usual middle.",
+      "source_hash": "5078f142eae0ae87213336b18dc4e6284e82f65ecc3c5fef80901c1cf390a8a8"
+    },
+    "ui.auto.ab1fdec46c14": {
+      "text": "Area packing##edgecompression",
+      "source_hash": "424c69dbafc4d52300dc75767b0aea9a8f0a0a87c85cfa84e1010c6f6e71310b"
+    },
+    "ui.auto.5b88c4527def": {
+      "text": "Each pixel of the squeezed picture averages all of the frame it covers instead of a few samples. Less shimmer on fine detail near the edges, a little more GPU time there.",
+      "source_hash": "84fd61f3e135df0cfb2d7f992d73b0a45ba9d871a7f9fc6511a051b2803eb496"
+    },
+    "ui.auto.d2c66570e82b": {
+      "text": "EWA Robidoux",
+      "source_hash": "aefaa50102f584794e7bdb55a2c6853dd9de38c9e1730976c2120ac3d93b3401"
+    },
+    "ui.auto.78e9894a2c60": {
+      "text": "Mitchell-Netravali",
+      "source_hash": "6a8d69ab8a2178044f11ca192d5f91191667c8e8ed52f41eea618eb8fb16dba4"
+    },
+    "ui.auto.5ea3dba8d9d1": {
+      "text": "Faces only (skin mask)##inputstyle",
+      "source_hash": "51285ba8b2c84536f6e775b3311b0825fec96ffc297171b786a06f2ef01ec6b2"
+    },
+    "ui.auto.2b4bdd2ae467": {
+      "text": "Apply the input styles only on skin, by the same mask as the skin controls (Colour: skin and environment, mask source). By colour, warm materials can match too and coloured light can hide skin; the model's mask (Direct3D 12, needs \"Read skin from the model\" on the Passes & Colour page) follows faces, arms and hands. The model's mask here is the one made one frame earlier (it is made whenever Faces only is on, with or without the skin controls); with Compress screen edges on, the styles use the colour test.",
+      "source_hash": "45f944aaacf22baafbf9aa5995c6c6639bf27a69c397868197a432578f6b5b14"
+    },
+    "ui.auto.94365a52e5aa": {
+      "text": "%s%s.",
+      "source_hash": "7b755261201ffd6de4590330a4261111fb8fedc4db80a7f31d11ee7b85130fb3"
+    },
+    "ui.auto.46ae96d51d54": {
+      "text": "%sRestart the game: \"Read skin from the model\" is on now but was off at start.",
+      "source_hash": "3bb4a76c3691147a9e2c0908548bf5fe27f7079be7d6767bd2de341c89e25be6"
+    },
+    "ui.auto.a979345b0916": {
+      "text": "Not used on this pass while Tone and structure per region is on",
+      "source_hash": "6fe96f4bce7b8c6ab647c79b5f764ef250afdb4004efd0658cb86cd0c3f5e86f"
+    },
+    "ui.auto.9061e5da04f9": {
+      "text": "Skin mask",
+      "source_hash": "1e0248f0964d1d1993af1d2215ee264aa0f415ef15c297e945a2fd8196b31213"
+    },
+    "ui.auto.fd51e9a171ef": {
+      "text": "Read skin from the model",
+      "source_hash": "8dacac6bc74e0bd8d0f5e43fc80937f57c44458d1341b15c73205d0af0a60239"
+    },
+    "ui.auto.783a3bf4ec11": {
+      "text": "Reads skin from inside NVIDIA's Neural Rendering model instead of guessing from colour. The model's skin mask, Tone and structure per region and Skin softening all need it.\nDirect3D 12 only. Needs a restart: press Save Settings and restart the game. While on it runs every frame, even with Mask source on Colour test and the skin features off.",
+      "source_hash": "4e05dbdbec102dd80072221f9930fff8ca3b9ee0ba96ce99584df909c0aae117"
+    },
+    "ui.auto.667adfafdf9b": {
+      "text": "Direct3D 12 only: not available on this API",
+      "source_hash": "603d15e24c23c94ab0e3848f8e01fc7c5782cbc6d3d2b169c96feb99dc2ec074"
+    },
+    "ui.auto.e4f8d1dac70c": {
+      "text": "The model reader stopped after a fault (see the log); restart the game to try again.",
+      "source_hash": "84617d55c3a352a5fe042b74ddfe7faeef46c91afae2c20e3d8ab56746b4685d"
+    },
+    "ui.auto.dbb36878d111": {
+      "text": "Press Save Settings and restart the game to turn this on.",
+      "source_hash": "b0b4ecacf329662e41543d283b4e7aeed4de2262bdd9ab899b209b3328050ef4"
+    },
+    "ui.auto.0899b3100832": {
+      "text": "Press Save Settings and restart the game to turn this off.",
+      "source_hash": "984b9b269f7a991a8c173a19b1433b98143cc28e2d4777d8bc35ab412fdd66c2"
+    },
+    "ui.auto.721a19c38bf1": {
+      "text": "Colour test",
+      "source_hash": "7ada0df2aab76aec80cafaf698e933e154cbeb4cd5fe6813963ac522ff3e7ce6"
+    },
+    "ui.auto.351be5d5b94c": {
+      "text": "Model's skin mask",
+      "source_hash": "51f5eaf145ff33df94893a6959293fa1fa7de22b61ccf8ecf50d4391e1a1eb38"
+    },
+    "ui.auto.d486a2021add": {
+      "text": "Mask source",
+      "source_hash": "038466865af7058ee3f2f72dbde96cc898bb8cab34f4b9d6d0ba2fdcce4ba9fa"
+    },
+    "ui.auto.e9de242853c5": {
+      "text": "Where the skin / non-skin split comes from, for these controls and the input styles' Faces only. Colour test: a guess from the colour (warm floors and walls match, dark skin can miss). Model's skin mask: read from inside NVIDIA's Neural Rendering model, follows faces, arms and hands. It is Direct3D 12 only and needs \"Read skin from the model\" above, on at game start; without it the colour test is used, said below. Auto: the model's mask when it is running, else the colour test.",
+      "source_hash": "2e6492649908ed8a276ce473d002364766cbb2d45206947a4b239f61eac222c1"
+    },
+    "ui.auto.f327365ebf2e": {
+      "text": "Model mask unavailable: the %s engine set runs Preset A (colour test is used)",
+      "source_hash": "f6c6d3cdbdd582648aaaa2986ae5470fcf671aea13301bbae539ae0636af9898"
+    },
+    "ui.auto.4ed048050e47": {
+      "text": "Model mask unavailable: %s",
+      "source_hash": "0a636315ab52ea084a31351d1e7b29974e2f3d1eaf87f1cac8413c6b3c69c136"
+    },
+    "ui.auto.93475c9773c5": {
+      "text": "Direct3D 12 only",
+      "source_hash": "c3204bcebbb456d14f1acfbf6b44661ae866c1d1f170047fbc8456cf2ba23778"
+    },
+    "ui.auto.5287fe191cae": {
+      "text": "Mask in use: colour (model mask: Direct3D 12 only)",
+      "source_hash": "ba94e38eb6e2d931e15a4548e3314f41476b5fb7018556568be5f832cb0ded52"
+    },
+    "ui.auto.755c59e46d11": {
+      "text": "Mask in use: %s",
+      "source_hash": "b73e9601ecd9e3eeaee477d7f8fccc37eb05664fde9dca5dee050a94dea6ba3d"
+    },
+    "ui.auto.49a0b2e8a04a": {
+      "text": "Mask in use: shown once Neural Rendering has run with the controls on",
+      "source_hash": "012eab04ab64386acb6d5fecb4d698a67fa6bde94095a2fdd5bddd4dc92642ae"
+    },
+    "ui.auto.e655efb5e4ce": {
+      "text": "Model mask reader: %s",
+      "source_hash": "b58e17898f7f2cce3185893955713b3fe124165956609accca97b48c5a4b63c5"
+    },
+    "ui.auto.8979c78a0956": {
+      "text": "Mask stability",
+      "source_hash": "ac4b29d56a7e57375767dd1207af01301af845b82424f973014d88c359e83c2d"
+    },
+    "ui.auto.5a92f189b393": {
+      "text": "Reset##maskstability",
+      "source_hash": "820446136f2742134b0b8083b7a0c9b92cb8f8981569389fe14c65cd675fbf2e"
+    },
+    "ui.auto.6f18e0cfeb1e": {
+      "text": "How steady the model's skin mask is on a still picture. The model's skin score wobbles a little from frame to frame, and the mask flickers where it hovers near its threshold. Higher: more stable on a still picture, slightly slower to follow slow changes (a moving or quickly changing area follows at once). Default {:.1f}. Near 1.0, slow-moving areas (1 to 4 pixels per frame) ghost more. 0 = off. Only the model's mask is steadied.",
+      "source_hash": "c669412314bf7b0b28ec981a9ed60c80db1584d98195c9931ef4247cdd4b64f4"
+    },
+    "ui.auto.79440ff988e8": {
+      "text": "Preview mask##skinpreview",
+      "source_hash": "34b4678334820cffa6372c1c23c3945f1bc8c31f44bd8560f059b36a7b8c87aa"
+    },
+    "ui.auto.d3b421daa0a5": {
+      "text": "Paints the mask the controls use: white is skin. The line below names the mask in use.",
+      "source_hash": "1b73c45ac122635c9bea1cb3f8d2e7f0b10288ee2c6f108817a3fe8aef924d7a"
+    },
+    "ui.auto.821bb9b7892e": {
+      "text": "Preview shows: %s",
+      "source_hash": "31061beb2fd790b29ace1cf1025e05ab8a80208d1b3557edbdab6f09b2d714ef"
+    },
+    "ui.auto.bfe8a7cdfa74": {
+      "text": "the colour-based mask",
+      "source_hash": "780b0ad3faa0cb54684e22f5ac0068d468f0b3adf8fb2454423cda2b982a21f6"
+    },
+    "ui.auto.cff3a9dc2f1b": {
+      "text": "the model's mask",
+      "source_hash": "cce9f169f46a907b9b82e6777c362b407f75bfa392cb9281c5d1ba33a93f7a44"
+    },
+    "ui.auto.6c198470b405": {
+      "text": "Tone and structure per region",
+      "source_hash": "67992f8f04494e721465f52c5d30eb9bf63b3e9a38de1add6806f5e328d87939"
+    },
+    "ui.auto.a4ab30868cf2": {
+      "text": "Skin and the rest get their own values.",
+      "source_hash": "5c19c89c7e16fa90f28d73bc605c0ec06e600b98add15f67559452dc6bdd2e34"
+    },
+    "ui.auto.d5c616813c3c": {
+      "text": "Off: the %s engine set runs a pass chosen in Apply on. Pick a pass on Preset B.",
+      "source_hash": "19e7914a5ef5eda497abb6db361b59eb8cf9a946d915ec0c514c720c274c8536"
+    },
+    "ui.auto.0b5b47763a10": {
+      "text": "Not available while the %s engine set runs Preset A on pass 1.",
+      "source_hash": "daf067c0d7fc8c4634950f4ebd2c18cbcaf145c84b35ef377d06e9981e43f7a0"
+    },
+    "ui.auto.78535b3ff374": {
+      "text": "Needs \"Read skin from the model\" in the Skin mask card: turn it on, press Save Settings and restart.",
+      "source_hash": "5d2732738fe1dbe4b17837ce2e45d4ee3c9c7088bc39a834d936b3e05ae426a0"
+    },
+    "ui.auto.f28a5ec0c4b9": {
+      "text": "Separate tone / structure for skin",
+      "source_hash": "40dd235b1e9e18f181786436e2bf5ae3317a65583e0dbedc74273ac6cce276a4"
+    },
+    "ui.auto.b989d6201c5a": {
+      "text": "Skin and the rest get their own Local tone and Local structure, inside the model.\nThe sliders below multiply your Local values per region (0 to 3, product capped at 3).\nDirect3D 12. With several passes, Apply on below says which pass follows the regions.\nThe model runs in its second mode: the Skin structure control no longer applies on the pass(es) that follow, and the picture differs slightly even at equal values.\nSkin edges follow the previous frame, so they lag on fast movement. Without a model mask, everything takes the non-skin values.\nValues above 2 are untested.\nWorks inside the model. The strength sliders further down scale its output.",
+      "source_hash": "dbe97f176fbf8c32860d1ccfd511db79641f2a0328843ea4898ec03678b7349b"
+    },
+    "ui.auto.54ffb99d08cb": {
+      "text": "Pass ",
+      "source_hash": "e18f1f28147352682e150f7286e6d2ef7b1591681b2385228a9b4a4c2c87fa7c"
+    },
+    "ui.auto.7e32547b3cb1": {
+      "text": "Last pass (pass ",
+      "source_hash": "5be11588c247fec88ca459d9b56e7a1443d5dbc861ce923aa0043443b81f6249"
+    },
+    "ui.auto.aca4759c8e80": {
+      "text": "Every pass",
+      "source_hash": "a12aebcfd90deced71fa1ce665ccd67839166652c092f87190b3bc105f9349d2"
+    },
+    "ui.auto.90d2cbdef54d": {
+      "text": "Apply on##regionpass",
+      "source_hash": "5abdba3f15b3dbfd8e23456d23f0b7dd7b95219f3564c236c04698288cf571c7"
+    },
+    "ui.auto.dfd89598af49": {
+      "text": "Reset##regionpass",
+      "source_hash": "6c883e5442102f54319215211087af2837de34d5565cfdc4ad1641f742d9e77e"
+    },
+    "ui.auto.0a9c99275a09": {
+      "text": "Which model pass gets separate skin values. Last pass: nothing after it changes them. Every pass: structure differences add up. Skin structure does not apply on the pass(es) that follow. Each pass uses its own Local tone and Local structure times the multipliers below. Changing this rebuilds the model. More than 4 passes with different tone / structure turn the look off: pick one pass.",
+      "source_hash": "5e38f5a28a33343e0b6dc1b5c563700e43f85031f7aded67fa8434b34f4ae9d1"
+    },
+    "ui.auto.f464fc5e8315": {
+      "text": "%s %s Local tone 0: the tone sliders do nothing there",
+      "source_hash": "dbaee57dbea9e09e8f0e4118c58117a258da770ac288450965034bbc8eb7ad37"
+    },
+    "ui.auto.83b69b4be490": {
+      "text": "Passes ",
+      "source_hash": "9848828a57724947d7ab4b2be276daaf96b04aa6aff12083a46cccef0d6e6169"
+    },
+    "ui.auto.f6f39fbf678d": {
+      "text": "has",
+      "source_hash": "9150c74c5f92d51a92857f4b9678105ba5a676d308339a353b20bd38cd669ce7"
+    },
+    "ui.auto.ff87cea4a48b": {
+      "text": "have",
+      "source_hash": "193c45b5281908d2d9c814ba73be696dd3f252052c230f925d797f373f318d03"
+    },
+    "ui.auto.04c4a7daff44": {
+      "text": "Pass %u is not built yet: no separate values until it is",
+      "source_hash": "96c1668c30459b845aa6cbb4ec73abe3ce863a3444c580453f7d233ee9458270"
+    },
+    "ui.auto.c0c4dc0253e2": {
+      "text": "Pass %u could not be built: no separate values on it",
+      "source_hash": "e273f300e335eec63dc27ae0374bc05ff33ad850435fdcc1fbfaa88e17aa8aed"
+    },
+    "ui.auto.f3aee657ff91": {
+      "text": "Reset##region",
+      "source_hash": "1c42c206cc061599dd3d67ea6847c22eca05bc299e612f0b8aa35225e2e5ef78"
+    },
+    "ui.auto.164683123924": {
+      "text": "above 2: untested",
+      "source_hash": "3c12a74dfaefac826a55c0a0fa237277af08a393a5a60d57f4afcd21f98680df"
+    },
+    "ui.auto.21c9283d38b7": {
+      "text": "Tone on skin (x Local tone)",
+      "source_hash": "8ded972e9c77aee58a13d3ef0ad45135d13cfb760e7df86283eb7beb0b0c7386"
+    },
+    "ui.auto.727db589920c": {
+      "text": "toneskin",
+      "source_hash": "f72ade83888089e1b2bffaf192395dac6480f1170127bc3b31a7e4d07b9b6cb5"
+    },
+    "ui.auto.a1d3e15b1053": {
+      "text": "Structure on skin (x Local structure)",
+      "source_hash": "a509e0449a06ae217f42e784ce64d99d376d22db76dfdc1c6b4fe66791ae6b9c"
+    },
+    "ui.auto.5b972aa2817f": {
+      "text": "structureskin",
+      "source_hash": "e1b55e50b1256f0dc4bebfef882063ecb17bcc64a61ae13b328f6016a10dbc9d"
+    },
+    "ui.auto.30ee0478bfe1": {
+      "text": "Tone elsewhere (x Local tone)",
+      "source_hash": "393216b80f7061ad23c51c0d4b52e87ceaf94757751e3baaaae7f344d6bb7f46"
+    },
+    "ui.auto.6e05efda1a24": {
+      "text": "tonerest",
+      "source_hash": "3e939d6c5154da6138eafb935ee71b9e553afa32f14bc2641637e13fb4600fea"
+    },
+    "ui.auto.fc6ce80a8ecf": {
+      "text": "Structure elsewhere (x Local structure)",
+      "source_hash": "b78d9fde36ff03fffc4b75430184061d0b7185074f7ef69b82250c2edda291ed"
+    },
+    "ui.auto.fa14ae65dfed": {
+      "text": "structurerest",
+      "source_hash": "ebc96494d76e535d033d798e29c1a8cdca7987795ad257592365c1410fc5a553"
+    },
+    "ui.auto.251d99e2ec21": {
+      "text": "Max skin / non-skin gap",
+      "source_hash": "b94d23a4c30ec911a478dd6ad8fe72c00c49a26cb431af9674eed3d8b633bbc7"
+    },
+    "ui.auto.ebb5f4099f58": {
+      "text": "Reset##regiongap",
+      "source_hash": "33d3445d5f1501ecda00007dafffa3239df8ad740aee9d0810f24267429029a4"
+    },
+    "ui.auto.82e74bebb9bf": {
+      "text": "Limits how far the skin value may sit from the non-skin value, so mask mistakes stay hard to see; 0 forces them equal. Tone and structure are limited separately, in model values 0 to 3 after the multipliers; when the gap is too wide both values move towards each other around their midpoint.",
+      "source_hash": "3d2aaa4b9cdc748fc9f3f5a8ace03135682412530d351e6a1c187e7f97dd27a9"
+    },
+    "ui.auto.196352cb1778": {
+      "text": "Model gets",
+      "source_hash": "eafb82cfe7873f57d11f38ecd87f956ebba2ce3f9f01acc8ab4ffaaa086df508"
+    },
+    "ui.auto.17c2e9056756": {
+      "text": "Model gets (pass %u of %u)",
+      "source_hash": "e0c8c4335d9c8afa69d6f226f9bdf10a58b5e96093e8b64f2a0e690735c0ffba"
+    },
+    "ui.auto.9c5ba57e86ad": {
+      "text": "Per-region look: waiting for pass %u",
+      "source_hash": "735b4233c0087a392acfaa8b56043fb98c72f78943695b9733dc13117cb10e49"
+    },
+    "ui.auto.77f5e6ecc46c": {
+      "text": "%s: waiting for the first frame",
+      "source_hash": "04dd9385010d3a76df77c01f0bf163c572d3b1d05dca4ba867a2f46441555a78"
+    },
+    "ui.auto.a9278c858e46": {
+      "text": "No model mask now: %s. Everything gets the non-skin values.",
+      "source_hash": "1b99cd86d6f1c5257017545dbc427cf29eb3b04673be14c6a43c6d09ffa15273"
+    },
+    "ui.auto.674ee83222d4": {
+      "text": "%s: tone %.2f, structure %.2f%s",
+      "source_hash": "aaf3b3f73cee97430ed3c352329617397c8e5e5fa1212b8a33cfa45145d03107"
+    },
+    "ui.auto.2b2b260d6d3b": {
+      "text": " (limited by the gap)",
+      "source_hash": "5795ce035e140b7e8d6edfa27957bb3c66602d33e12eee0b6699646739fc9928"
+    },
+    "ui.auto.cc0db2bf9df1": {
+      "text": "%s: tone skin %.2f / rest %.2f, structure skin %.2f / rest %.2f%s",
+      "source_hash": "096687cc4fe93b9d8ee1cd27af1c276522c26dfcccddd34b228815ab8d752dc6"
+    },
+    "ui.auto.cdcb027fb23d": {
+      "text": "%s: waiting for the look to run",
+      "source_hash": "929ba546bf72127247fa1c70cbdd39a541cc1d38ffc2f45fb670745d088e7e79"
+    },
+    "ui.auto.c647ce3cf89b": {
+      "text": "Per-region look: %s",
+      "source_hash": "5fa8e597558918472ed60cd3a47d715a0440402ab8891560e5a92c5b5348952f"
+    },
+    "ui.auto.6826e1295020": {
+      "text": "Skin and non-skin strength (final edit)",
+      "source_hash": "6272944dd2bb271f32d5cf199a8da29c8542e60bca694cd5e03d9d2d99160d57"
+    },
+    "ui.auto.dc38354737ac": {
+      "text": "Adjust the final NR effect separately on skin and on everything else, split by the mask above. Check the preview: no mask is perfect.",
+      "source_hash": "735156b18dc0a60d1adb066fcda9110714f4a7a5adab179d3792dfdaf645cff6"
+    },
+    "ui.auto.13aa8b8eb9cf": {
+      "text": "Separate skin / non-skin controls",
+      "source_hash": "cf7bdda75274ded5b164db01eaf689bcfb3d4b05f4b9d570dbfe8ba518cc147a"
+    },
+    "ui.auto.1c77db2173ea": {
+      "text": "Turn on Separate skin / non-skin controls to use these",
+      "source_hash": "ccf4a326ceb943448bc5971f8db8cb9df77c8fbce0b548e5ff135840e3a11177"
+    },
+    "ui.auto.0b87e3b05ea4": {
+      "text": "NR strength in this region. Higher: more effect. 0: none. Default: 1 (full). Above 1 pushes the model's own change further, up to 2 (detail above about 1.5 tends to overshoot). Detail / lighting is what shows; colour above 1 adds little, because the model changes colour little (it fades out in dark areas). Works on the model's output; per-region tone and structure above change what the model does.",
+      "source_hash": "ad8280872e3f8a574aaf82a99e9f63c68f7dd1905f59fe1742f8403fb62e09ee"
+    },
+    "ui.auto.d810a9e0917f": {
+      "text": "Allow NR colour changes on skin. Turn off to preserve its colour; detail can still change.",
+      "source_hash": "ec173c764b3cc93437fad75c15df3f7cb9ddb62d84c1030bc968d4d9d90265e2"
+    },
+    "ui.auto.6618dedc12fd": {
+      "text": "Skin colour is off while Allow skin tone / colour changes is off",
+      "source_hash": "1bedd5cfeeabdb10566c27ad2a77f471711a809260d1e3bcdc4376b78f7cc9c1"
+    },
+    "ui.auto.182f6a9fce33": {
+      "text": "Non-skin detail / lighting",
+      "source_hash": "8d7c9710c8173cb44c34686287e206a3ae97d029ea2a9b257dfce564c43cc45f"
+    },
+    "ui.auto.d1003cbf6f66": {
+      "text": "Non-skin colour",
+      "source_hash": "2af06fb21d63b6ae4087efb1a92a409060fb6ce06fb68f1234427458754ecf40"
+    },
+    "ui.auto.c10856b28f3a": {
+      "text": "Skin softening##scatter",
+      "source_hash": "d0a0a2913a8ba99804aa04e330cc6126aae4009c3b1cb09eb7c54d7ce0cb6bd9"
+    },
+    "ui.auto.7b2a8627090d": {
+      "text": "Softens the skin the model's mask marks, like light scattering under skin: a wide soft blur that is wider for red than for blue, and stops at edges (eyes, lips, hairline, jersey borders stay sharp). Runs on the finished picture, after the strength edit and before the post-NR grade.\nNeeds the model's skin mask (Skin mask card above); with the colour test as the mask it stays off, because that test also marks warm scenery.\nDirect3D 12 only. With it on, keep Skin detail at 1 (both reduce skin detail).",
+      "source_hash": "5ad52b0ef1965d47084709991ceda3f749d8448973e00c6ba0ba943f0e5ad2c2"
+    },
+    "ui.auto.3e62a655dbbd": {
+      "text": "Skin softening: Direct3D 12 only, not available on this API",
+      "source_hash": "bb31487253f7c22386f2cebd5d30af3070e14aeac1713ce0487b3f4370a07362"
+    },
+    "ui.auto.1b8a7b1f6a0b": {
+      "text": "Skin softening: ",
+      "source_hash": "82450d78867eda98bd75fcf0d491d8806b807748fb7617de26e6058d1604edf3"
+    },
+    "ui.auto.9224d92258c7": {
+      "text": "needs \"Read skin from the model\" in the Skin mask card: turn it on, press Save Settings and restart.",
+      "source_hash": "9016f50204f7aa128dd74a3c71e3909fb0865a4257616b54e697dcb4bec83104"
+    },
+    "ui.auto.ee42e1710927": {
+      "text": "Skin softening: waiting for the first frame",
+      "source_hash": "51291335ce76a62fed0886f6bbba8fce163558be1482ebe9b25ab438ecbb7783"
+    },
+    "ui.auto.593da091451f": {
+      "text": "Skin softening: %s",
+      "source_hash": "103d8c24062f7cf3a53e8401dcbbd127104fa1b96164e5620064ae02e007c11e"
+    },
+    "ui.auto.5cffc971744a": {
+      "text": "Skin softening: %s (the mask now: %s)",
+      "source_hash": "4d6dade49f7d99c93349d194ba57d911de5feae181ba1edaaa6c0f6a570fb58a"
+    },
+    "ui.auto.4faf63c83613": {
+      "text": "Skin detail is below 1: with Skin softening on both reduce skin detail",
+      "source_hash": "aaf841e3766e52d7b4b62cf8d26803d9858e3e2d493989cd67f7aef020a58920"
+    },
+    "ui.auto.c128253b286f": {
+      "text": "Strength##scatter",
+      "source_hash": "a70a765277bd3184ef232d431cd80d3c277adec5ffd2dfd1ce821910dab4d3f5"
+    },
+    "ui.auto.2ac2328f3441": {
+      "text": "How much of the softened picture replaces the original on skin. 0: none. Default: 0.5.",
+      "source_hash": "b2b34e21ed9d16dde02352e9c1130c717f2d4499321eaeb56d9bed4322ece3da"
+    },
+    "ui.auto.352ea795574c": {
+      "text": "Radius##scatter",
+      "source_hash": "5bb7f62c692a841f7a6fc6d0a1330c3e737d19fd501567b7477ff64b14c0b788"
+    },
+    "ui.auto.e13079ebd0ec": {
+      "text": "%.2f px",
+      "source_hash": "cb298d12396576220320da41028ab49400d5d4f78ed6bc48a53f4fd7c3c92444"
+    },
+    "ui.auto.7cf7af3dacd8": {
+      "text": "How far the softening reaches, in pixels at 1152 output lines (scaled with the output height). Larger: smoother, but fine features such as far faces soften too. Default: 11.",
+      "source_hash": "7f992c076d38eba2a7b92a79bf3dc6a874f4a6a63447c6589e7cf7fc186a7128"
+    },
+    "ui.auto.724a5c4a8082": {
+      "text": "Detail kept##scatter",
+      "source_hash": "c1ccf8e09c31350f8a136e1538bee5dbdd56014d000efc316cdcc60441214b22"
+    },
+    "ui.auto.52c9624c9201": {
+      "text": "How much of the fine skin texture (pores, grain) stays on top of the softened skin. 1: all of it (only the broad shading softens). 0: none (smoothest). Default: 0.6.",
+      "source_hash": "831d57b59af32d6e02e8ca8e9afcd930bbcbb4469aa434ad02f048a8176e8411"
+    },
+    "ui.auto.ee82646fef82": {
+      "text": "Red spread##scatter",
+      "source_hash": "a9f9fac93316f728be52e2094dd7065c6a830107ea30c41f0bec7de30c65a8ab"
+    },
+    "ui.auto.72f94882a98d": {
+      "text": "How much wider red scatters than blue, as in real skin (a warm glow at shadow edges). 0: all colours scatter alike. Default: 1.",
+      "source_hash": "752b42003c477b3ec88213b08f3a1e5cab60ce5e3fe8eec162b13cc8c020caea"
+    },
+    "ui.auto.bd35581b31f6": {
+      "text": "R10G10B10A2",
+      "source_hash": "b57453639677b04f3c3b12eb809f8638d852f9b29d1a796dc8bfaaf6b02f7b04"
+    },
+    "ui.auto.9c8dc4ff9838": {
+      "text": "R11G11B10F",
+      "source_hash": "8ccfbab7681e14ff1faecdd94a726bb2b11ea3a426cca7c8e30d5dfbfce4c51b"
+    },
+    "ui.auto.9b3ffafc9ad3": {
+      "text": "RGBA16F",
+      "source_hash": "85af98016ef93527366ca087c7af3a95f89ee5e354d92820e9d47d26ddb68670"
+    },
+    "ui.auto.caae9c03e261": {
+      "text": "could not be opened",
+      "source_hash": "e3f87673004510c3d8f89098ce8a524e81262c061c7c033975f390d83649fef1"
+    },
+    "ui.auto.455c8aeb0cd6": {
+      "text": "could not be read",
+      "source_hash": "37b79a14d79b9751f6b3cf35bac7fa587f31e22c66b171d2e8ab34dea6999323"
+    },
+    "ui.auto.3a53dc13a9b2": {
+      "text": "could not be loaded, not enough memory",
+      "source_hash": "f8ba29b44aa305808e91f6a77246d5cd51c68a1bb6c6f975f0d683e6413d70b3"
+    },
+    "ui.auto.4896b1ce1241": {
+      "text": "; checked before, not read again",
+      "source_hash": "b12d3804de488897162c2ff62a3528449f03a74dc474e739267678c186e32615"
+    },
+    "ui.auto.cea68dfa9458": {
+      "text": " is missing",
+      "source_hash": "1c06f6130760db2f2040bc30b0d0e7a80bf1da38c8be6226a21ef8a0ebdcf6ae"
+    },
+    "ui.auto.ba65ed1c3d60": {
+      "text": " has the wrong size",
+      "source_hash": "4b1eac45d71fd849a34b37f0953e622f42ae16e4bc6d16d3566fa9fc68905472"
+    },
+    "ui.auto.5f49d8c74b87": {
+      "text": " could not be read",
+      "source_hash": "03ec37247ed78244f36fd41f8b85cd46bcb3c6e030348e30d749b376eee5db3f"
+    },
+    "ui.auto.5fcce4fb4363": {
+      "text": " is damaged (CRC32 does not match its manifest)",
+      "source_hash": "3c5d0a036eca135ff2cc808d4b394b9c29402510fce5c276e01d5978bf6e8ef7"
+    },
+    "ui.auto.9ddd4a728f70": {
+      "text": " is for other weights than set.txt names",
+      "source_hash": "2c2de3de5d4c3ecaa67788c76a09a6789003f4856e39d4372e30680b110e59c6"
+    },
+    "ui.auto.791cd7234cf2": {
+      "text": "the CUDA driver cannot tell this GPU's architecture",
+      "source_hash": "89e8472d58f0a6b58b928af984d53f97cd92a1d4198d19f2b8247f5cb6c6d0bd"
+    },
+    "ui.auto.bddd3f6ba65a": {
+      "text": "this adapter is not a CUDA device",
+      "source_hash": "dd0ffd7c0624f4e063c55af2408f03b8b140438aaedaa5a8e6ca38832cf714f9"
+    },
+    "ui.auto.b2423ec865e2": {
+      "text": " is not what the map was made from",
+      "source_hash": "d7f72d06626566b863929fefbb9694b06ca32a8408bf4a1a5a2e2d62e5bce46f"
+    },
+    "ui.auto.91adf7ad32c8": {
+      "text": "the model DLL's ",
+      "source_hash": "3b4fa31f5cb46744e1fb543041c83b2c8815462d5d5f32aa319082186bae8e8a"
+    },
+    "ui.auto.d0403dd488b9": {
+      "text": " is not what it should be (damaged map)",
+      "source_hash": "922b1faccf364a4906a9323a30aeb1692ec45b86bf0671a4211948dc1fb9a1a9"
+    },
+    "ui.auto.cbd0294c8852": {
+      "text": "the converted ",
+      "source_hash": "b3850e3636b7436d8ae62c96dc971ecb5f70ea2eba86d2afc976b83d19967cac"
+    },
+    "ui.auto.7e34ba92b512": {
+      "text": "set.txt is not a usable manifest (no check of the model DLL's kernels)",
+      "source_hash": "844d59ae378ab8b250db5710cd6ad6a7ed2ca7ce66d67f6a9e2bcc33d4ed88de"
+    },
+    "ui.auto.388e0b277efb": {
+      "text": "this set was made for another model DLL build",
+      "source_hash": "40cf30c6831af2319e489f5d3f4861336dda5cd22635970f68cd93fbf1281557"
+    },
+    "ui.auto.eeafb0cbc81e": {
+      "text": "set.txt is not a usable manifest",
+      "source_hash": "16b2bd74d1ee08d0dd353df4053face1b2c07c2e434e6c616a7dc4eefabe8986"
+    },
+    "ui.auto.056d1847212e": {
+      "text": "module ",
+      "source_hash": "0d80aaf2098d35d452eade2fbb1f8250b9640b02125fa98dc8816f6d3ab32dc4"
+    },
+    "ui.auto.2e606c694ccf": {
+      "text": " of the loaded model DLL is not a kernel container (another model DLL build)",
+      "source_hash": "e7698143c3c9409483a1174842eb594568e6169897bae48dd2cb31a6ffb34ea1"
+    },
+    "ui.auto.09f114267aa9": {
+      "text": " of the loaded model DLL is not what the pack was made from (another model DLL build)",
+      "source_hash": "ccd83285c1fae4bb5ff20858df69f1b9f93adfd9e6d44d43b9a9c4ced41e3de7"
+    },
+    "ui.auto.4a0e454bda51": {
+      "text": "no set.txt in ",
+      "source_hash": "9b632c0e1b027cd5298af2b38be368154e1b9b4521ba5ed4e485bd7292c4216c"
+    },
+    "ui.auto.061759f69e25": {
+      "text": "the set it is based on is itself a custom set",
+      "source_hash": "23908dc3e1da10e5b740fc3dfef52b6e06d7e9af136766e35c25609bad935210"
+    },
+    "ui.auto.f9adf3fa1ef4": {
+      "text": "set.txt names a path outside the pack",
+      "source_hash": "3b6d456391de53d0052a00c6ecc68d63ff26b1b5edd0a37de20307a84b517ee7"
+    },
+    "ui.auto.48e5d6c307f0": {
+      "text": " entry is not usable",
+      "source_hash": "d9b499ceea116d294f159d5cc5dfe21deb5a97b4f7636abca1fe6ddee934403f"
+    },
+    "ui.auto.3fac0e597249": {
+      "text": "set.txt: module ",
+      "source_hash": "e8c2a677483e3e2a52a01feeaf25b04b737165683974a497598a4187f1947f2a"
+    },
+    "ui.auto.73f2d750ce40": {
+      "text": " is not a kernel container",
+      "source_hash": "02cc3b25c1e1aaf2996efcc12dceafa4bd22bbf2d33921a27f7fbb1c3c2f8dfb"
+    },
+    "ui.auto.c303d8d99692": {
+      "text": "no free memory within 2 GB of the model DLL",
+      "source_hash": "32fdfa6f03ddb9eef7cde74b29edcd7786d65551b278c619c081c4b868d5115f"
+    },
+    "ui.auto.12b4d725b65b": {
+      "text": "the set's memory is out of reach of the model's code",
+      "source_hash": "6692c73ed8e9018cb1ba3b09bc1250ba8c55ed71bde4bbcbc8cc4f5b54fdb22b"
+    },
+    "ui.auto.a2ff9499cb80": {
+      "text": "no model module",
+      "source_hash": "7447553d3da38ecfb61621f77ded47c0ec41eb15e389ec0d851f11a5c0cd2859"
+    },
+    "ui.auto.4324f45517d3": {
+      "text": "the weights hook could not be put on the model DLL (SizeofResource)",
+      "source_hash": "df312ff4a94303fa4f8276b7121efab92cc6991d23695f9c96c438a0492e9209"
+    },
+    "ui.auto.ecc365e49f78": {
+      "text": "the loaded model DLL is not the known base",
+      "source_hash": "276d72529c4480164f41d5bd54a0405951340b313c7fbb94d2206ff7493c7ac8"
+    },
+    "ui.auto.5fdb01bb5ea1": {
+      "text": " has no code for this GPU (sm_",
+      "source_hash": "bedd5db1849cc96f53b8dc30909d1b25ebc89db46ea2a6cbfee529d03fe97f49"
+    },
+    "ui.auto.ea4ea4e44be2": {
+      "text": "; it has ",
+      "source_hash": "4c38100088ef315f43a64b99eda4cc8ba8c27c47d1df8e00d96ea1252322e569"
+    },
+    "ui.auto.523c25840fad": {
+      "text": "set ",
+      "source_hash": "0f995773a67f4edd0d8ac3c3584a17dd32f6ff2513efdf4152c4d47a9125e2ad"
+    },
+    "ui.auto.e13e9729262c": {
+      "text": ": the model DLL is not the known base",
+      "source_hash": "84a010f3470cea95b04139aea41115ef0da5c28a9e1e985c066ced1f4cc0668e"
+    },
+    "ui.auto.8006fdad42b6": {
+      "text": "unexpected bytes at RVA ",
+      "source_hash": "c738e60bbc75000b18503c056afec8a7b3de02ae06fd1e7783fa08cad79f814b"
+    },
+    "ui.auto.011f3e8fe4f4": {
+      "text": "could not make the model DLL's code writable",
+      "source_hash": "b4a21f3ad4ee6b7b6669e22582ba57e31dc812084cb4573a48a1e478ab1e68ec"
+    },
+    "ui.auto.9efc29eea949": {
+      "text": "an earlier kernel set could not be taken off the model DLL; restart the game",
+      "source_hash": "55d3313a4437dfa5b4c0f7caab372bdd891ff70fca8280adbcdf2b77ef50d057"
+    },
+    "ui.auto.40605a116367": {
+      "text": "Flip Meter output isn't supported\nby this GPU or its driver",
+      "source_hash": "1e38427aa4a9a80d83e799ecfc6bb0cfb73a87879fc1503b81c5183aa1518cda"
+    },
+    "ui.auto.9276946e16b2": {
+      "text": "Can't init Flip Meter Output\nNo usable FG Nvngx Replacement selected",
+      "source_hash": "0bbc2e88337fa56fcb38ee2bf7cd3b359f21d739b4dbcac0e3fefe002c202d94"
+    },
+    "ui.auto.d5617d27c9e2": {
+      "text": "Kernels",
+      "source_hash": "ed1c8fa21bac695f57c85ed52786d68304efd9336b6ad6a0de8689e8ed996618"
+    },
+    "ui.auto.b120d0d1c8ea": {
+      "text": " (not in use: ",
+      "source_hash": "6869fab518ea1f9554d0819d0300177abbf7782f7c53cc35e27a9125bf4034ff"
+    },
+    "ui.auto.03bd2cf30fd8": {
+      "text": "MacType detected",
+      "source_hash": "f39670d89bc5092728553545ccda332a51b076a263c022987b8efa2f58a0d3dc"
+    },
+    "ui.auto.dd9626f74eff": {
+      "text": "MacType is known to cause performance issues,\nespecially with high polling rate mice.\nPlease disable it while playing.",
+      "source_hash": "f41c7117e52a287435df6c23a05d80197c329bab719fc05485fce807ff0b1e78"
+    },
+    "ui.auto.e23b8cbb6283": {
+      "text": " (Flip Meter off)",
+      "source_hash": "7194e1a15ae229f475109a441f64e732936d6d14010fc69055bde34addbad555"
+    },
+    "ui.auto.5fec5d817e6d": {
+      "text": "%.0f MHz",
+      "source_hash": "5418db7f9b0387828f0e902b060fcc446b6fc1cb4c256eee1b633beeae86374c"
+    },
+    "ui.auto.40a5749cd8bb": {
+      "text": "GPU Clock: %s",
+      "source_hash": "0434238374f2634b4ea60d3ec276d201e7b789a3d2787e2256b56df2ae0837bb"
+    },
+    "ui.auto.4fbadd2cf0ba": {
+      "text": "CPU Clock: %s",
+      "source_hash": "cd47b7cb314cf616297c6105eab03e935daa3e57b5ad4cea762aa53bd5499fab"
+    },
+    "ui.auto.0081a9005f81": {
+      "text": "%H:%M",
+      "source_hash": "69ac0bdaa0a011e2b55ec3ed39443e8485ea8a3417edb77275540c1df7d0d3d0"
+    },
+    "ui.auto.23160d48cce4": {
+      "text": "%I:%M %p",
+      "source_hash": "7908e1a34c4f5f1bafbd64043102040476fd027270bcbd2a04d72495a42cb8c0"
+    },
+    "ui.auto.bd751c54216a": {
+      "text": "Time: %s",
+      "source_hash": "8fcfbad50a673dd0e79ef2e671c115fd07a9eedc736011552b6a2c37aa848174"
+    },
+    "ui.auto.8b219cb5db91": {
+      "text": "Flip Meter (WIP)",
+      "source_hash": "4c898de1e75c8d893951f021b599594d4a017fbeb8cb7e8bb054875bac0d92b0"
+    },
+    "ui.auto.794b4ce81a77": {
+      "text": "Frames of a FG Nvngx Replacement, paced by AMD's driver flip metering\n\n- AMD only, needs driver support\n- Only generates in exclusive or borderless fullscreen\n- Works with Anti-Lag 2",
+      "source_hash": "1a601bdea7793343c72b0c7d90574fe258001fc85c94f91aa8a0be81a4949c08"
+    },
+    "ui.auto.b81c00493257": {
+      "text": "Flip metering isn't supported by the driver",
+      "source_hash": "f302c01239f003fec2ba667ffbbd06b47ed1a84b2b13c0dee39277ffefdb87a4"
+    },
+    "ui.auto.9e1515354d93": {
+      "text": "What backend generates the frames",
+      "source_hash": "e8c46e0c51bdc36df17f939a0f7b8504e82729493731de336ee2037c305266c5"
+    },
+    "ui.auto.ce069c758663": {
+      "text": "Flip Meter",
+      "source_hash": "c48fd0191b771d27e21f023319755c5de67d1d9b0d5007cd523855fd2b969378"
+    },
+    "ui.auto.04aa54a33882": {
+      "text": "Frame Generation (Flip Meter)",
+      "source_hash": "bef276ded606310ac05c2b44c474422c2aab096fa1371d07aaee1a9a8a95899d"
+    },
+    "ui.auto.2c979a0d23b2": {
+      "text": "Active##flipmeter",
+      "source_hash": "cfb716bcf83c7389907046f292d8792d8f7d02a416e189ebe6a3f12fad803a9d"
+    },
+    "ui.auto.00f075192fa0": {
+      "text": "Multiplier##flipmeter",
+      "source_hash": "2e512fb831d3c4d6c4f2722612c983c97ee067e2f082b50caab37fd37f963c8f"
+    },
+    "ui.auto.3528c91bb0d9": {
+      "text": "Frames shown per game frame (ini: [FlipMeter] InterpolationCount).\nAt most what the driver paces and the replacement makes.",
+      "source_hash": "dc21cfa6be5ce3fcbb6d761b6deec049036402e4522d198e8001d1d898b92eb3"
+    },
+    "ui.auto.c6ad55b3c271": {
+      "text": "Driver pacing: the driver doesn't pace the flips (%08X, status %u)",
+      "source_hash": "331b631bc3d6de4f03da7b7a744b80687e2fe0f619d9fa96df9ca055c7566609"
+    },
+    "ui.auto.0239fa6eee7a": {
+      "text": "The driver doesn't see the game as a fullscreen app flipped straight to the display. Try exclusive fullscreen and closing overlays (Discord, Steam, Game Bar, RTSS) and windows on top of the game.",
+      "source_hash": "00346696a6717d15af0bf0dd15fdd30525b2a6c43ce7780ae6b23f5f9afce1c9"
+    },
+    "ui.auto.128e5548add0": {
+      "text": "Status 7: the driver's window manager doesn't report the swapchain's window\nin its fullscreen state, the window is likely composed by DWM\nor shown on an overlay plane",
+      "source_hash": "01b52d6cf6b8c29bc3f93a564ccf44f0caabe038d5788035d7b10a24d69799aa"
+    },
+    "ui.auto.7e2d2cfc5ee2": {
+      "text": "The driver got flips without usable pacing info.",
+      "source_hash": "0b889cf35a373effb06441fc64631a57159df75aa84dd01ef3842424473f06c0"
+    },
+    "ui.auto.f9b371fd10f3": {
+      "text": "Status 8: a flip came without a flip meter Present, with a target time of 0\nor with more generated frames than configured",
+      "source_hash": "6299eaf7100a7c9afbdc9d6d54a3988692dc98ba3b3fc339324288952d69b35e"
+    },
+    "ui.auto.78cf90c403af": {
+      "text": "The driver has no pacing config for the swapchain.",
+      "source_hash": "2f764589cebce9d563142dff0fb5be3a7317db56294143f801dc8f01d277408c"
+    },
+    "ui.auto.371f363fe1ab": {
+      "text": "The driver hasn't reported on the flips yet.",
+      "source_hash": "61d0d466d3201145577e21471edb3ee74e6c74e0d3214644c08701ced3bf5ee8"
+    },
+    "ui.auto.2f3445538abe": {
+      "text": "Driver pacing: %s, %uX",
+      "source_hash": "4174e87493dafed4abb89ba8f0ca1f0bbb6c5b3f021f7bd2a41a1613f25f9154"
+    },
+    "ui.auto.447bcef3f080": {
+      "text": "adaptive mode",
+      "source_hash": "e4d99bc5cebf59e43bb6dcc336a1c38b905e2def18305abffedef0641d29ad28"
+    },
+    "ui.auto.c9ea8d112e54": {
+      "text": "frame index mode",
+      "source_hash": "c608a7c0d7f4a68650de744643390154f0c2f6dc9baafe97714b6f98c548c847"
+    },
+    "ui.auto.91d73eeec9f0": {
+      "text": "AMD driver flip metering holds the flips of the generated frames\nAdaptive mode is FSR's and paces one generated frame,\nframe index mode paces more",
+      "source_hash": "8729835f4d81e1c9e0fd8243b1ecc76e3edc2c729495b8cb584f17c91afc0b81"
+    },
+    "ui.auto.93f0add8ed20": {
+      "text": "Driver pacing: off while no frames are generated",
+      "source_hash": "1b58e42bd7de0b8b3c3cf4a0ecedfd3a88167cef4e9dc0da4266c0caa297673b"
+    },
+    "ui.auto.92e29566c571": {
+      "text": "Frame generation is off, or the game doesn't send\nits inputs, like in menus and loading screens",
+      "source_hash": "32389c3544855027cc14727db667f68b3b43373f68126e35aab053a5a14ef5b9"
+    },
+    "ui.auto.c9fc5e865df4": {
+      "text": "Driver pacing: off, only the game's frames are shown",
+      "source_hash": "4bd1531c1995362ac174a0762ab77527515df5be2bdef151794fd606947c52c2"
+    },
+    "ui.auto.328c5cff63c3": {
+      "text": "Needs exclusive fullscreen or a window covering the whole display",
+      "source_hash": "9a693c37e6c2e6ed662b0b932b00b9cfb909e28bdf96cac55a714c434974ec17"
+    },
+    "ui.auto.2bbf1965c0be": {
+      "text": "The driver rejected the config: %08X, status %u",
+      "source_hash": "55412eb3a67eb23365642be075b79282ed2bdae9d131d61970cc32a84c09bccb"
+    },
+    "ui.auto.97dd2d3b73e8": {
+      "text": "The driver allows up to %dX, the FG replacement %dX",
+      "source_hash": "0325eb9922b8a46373b123c7f3643eea6f9245ed6e6de9fcfa580212e588fe49"
+    },
+    "ui.auto.c4387e776a7e": {
+      "text": "AMD's driver only paces 2X by default. More needs a registry setting.\nButton below creates a .reg file next to the game's exe.\nRun it and restart your computer.",
+      "source_hash": "14fc1e3dc3e052a5d40cf8acc4d1b5fc9d9bc33cfc8364b3ee798f16fd0a3b60"
+    },
+    "ui.auto.c0104c2d9bbe": {
+      "text": "Create .reg file##flipmeter",
+      "source_hash": "d08ce08fcd0400ac7193f17dd681b1e1ffd2e5ffb9145acc5d9be688656c79a3"
+    },
+    "ui.auto.f3e6ebef191d": {
+      "text": "Sets the DWORD Gmx_DriverFramePacingMaxGenFrames to {} ({}X) in the GPU's\ndriver key under HKLM\\SYSTEM\\CurrentControlSet\\Control\\Class\\\n{{4d36e968-e325-11ce-bfc1-08002be10318}}",
+      "source_hash": "67bb041b06664107789bd6df81bc64c6560b515343ee89167194354fc556e04d"
+    },
+    "ui.auto.b593e52038a2": {
+      "text": "Saved %s",
+      "source_hash": "a1feb3dcb35010a7fb607d23f74714c7a772b5e058e64ca202a08ed8bbd2c001"
+    },
+    "ui.auto.aa3c49f07b84": {
+      "text": "Double-click it and allow the change (needs admin), then restart Windows. The file says how to undo it.",
+      "source_hash": "a70c222eecb58c4cd026931ad2b1758a846805ed390fd28d385d45838ea48bdb"
+    },
+    "ui.auto.70d5aa858afa": {
+      "text": "Couldn't create it: %s",
+      "source_hash": "14110a1bcc42ca650a2d3c06deae67fe977f9d3fe67385bfd796498e83e65d7b"
+    },
+    "ui.auto.42a18699b45f": {
+      "text": "Flip HUDless",
+      "source_hash": "d97ca11348d89bc6accacef41a4fe0d5e255c72a3f68d05c977f961069990bee"
+    },
+    "ui.auto.ff643b6b25cb": {
+      "text": "Flip the HUDless texture\nGames can also request it with the Opti.Hudless.Flip parameter",
+      "source_hash": "c4252653cd27dc8bd14fb3958b425428713fba027ae574e9846bdfcdc213b575"
+    },
+    "ui.auto.81e4887f9a34": {
+      "text": "Rebuild the HUDless by removing the UI texture from the frame\nFSR-FG gets the UI only this way, DLSSG takes the UI texture directly",
+      "source_hash": "11a947b975942ed2056b8c9874b92afe9722d188c5f0a5b334f1a10e0d921715"
+    },
+    "ui.auto.26a0ee53a4ac": {
+      "text": "GB Ver: %d.%d",
+      "source_hash": "eb7add426bbe8c34ae4dfde4f352a334697253b6e629b8f26429a6d4f8b8f573"
+    },
+    "ui.auto.e4905a6c2558": {
+      "text": "Fake HDR",
+      "source_hash": "795922f953efd974927449f9dba3981251d6059e3c332b6fcdb393bc068c2dd5"
+    },
+    "ui.auto.232efef7524d": {
+      "text": "Enabled##fakehdr",
+      "source_hash": "de25d0a8fa8b9fafebd439e6933f36c50c78a1cbf44eb73cecc511331853d56a"
+    },
+    "ui.auto.491db7e2958f": {
+      "text": "A look for SDR screens: a soft contrast curve plus a small local bloom,\nfrom the classic FakeHDR ReShade shader.\n\nWith a w/ Dx12 upscaler in a D3D11 or Vulkan game it runs last,\nafter F5LUT and Neural Rendering. Elsewhere: after sharpening, before F5LUT.\nAlso works when the game renders in linear HDR: the look is applied\nin display space and highlights above white are preserved.\n\nOn the native path an HDR10 (PQ) picture is skipped: the look expects\nlinear or display values, not PQ.\n\nOn Vulkan, skipped when the output needs a storage-write feature\nthe game did not enable.",
+      "source_hash": "0cb73b0adada82c92fdb551b1917023d70091783ef54ca38226fd4742627cf4b"
+    },
+    "ui.auto.7548ab52c3d1": {
+      "text": "Power",
+      "source_hash": "848e96567d6b48d54c0b53017bd6123cefa97d6e0fab0f14c621ec3fd92178f4"
+    },
+    "ui.auto.d3a5ab25f3b5": {
+      "text": "Reset##fakehdrpower",
+      "source_hash": "7cfb1e8621bcc4e075bcaa1fa06592749f873a28820f0506ce597495f0918b8b"
+    },
+    "ui.auto.88708bb444da": {
+      "text": "Strength of the contrast curve. 1.3 is the shader's default;\nhigher values make the look much more obvious.",
+      "source_hash": "cd15c20747a454942862f89b9be752176bde31bd9310a44bd61e55d1a5389e9c"
+    },
+    "ui.auto.74b4549ce9f3": {
+      "text": "Radius 1",
+      "source_hash": "745d22a5bb00becef46f9382145b7b946b2915a1bbb74fc0c5aa730ef9db9a5c"
+    },
+    "ui.auto.b0381e2d468f": {
+      "text": "Reset##fakehdrradius1",
+      "source_hash": "80357d01ac2db450f3f8a7d4ee9cc5c4051b7648ec12484bb81574b73dc4dd49"
+    },
+    "ui.auto.bef5147a6448": {
+      "text": "Radius 2",
+      "source_hash": "84977278ccf73dc48f9b921b347e485fb90a3d0659b0e2b24f5707df4e833652"
+    },
+    "ui.auto.9a44b517d732": {
+      "text": "Reset##fakehdrradius2",
+      "source_hash": "eded6944666f73e9ac61aaa701487ee4651410ad4bcb0b27c3beba49b23222ba"
+    },
+    "ui.auto.179f46dc4791": {
+      "text": "Radii of the two bloom rings, in pixels. Defaults are 0.79 and 0.87.\nThe look uses the difference between the rings, so separate them\nto make the bloom more visible.",
+      "source_hash": "030a9c433a043dc3fd92a94bc3cc0d019836d8f8a5473b7480245b7aeae150f9"
+    },
+    "ui.auto.11e7a7424479": {
+      "text": "Neural (BaBa)",
+      "source_hash": "98a75b2e59142dab9a659a15bd0cf3184369545140b738c247a0efde1c79aeb9"
+    },
+    "ui.auto.123ca6f06f5b": {
+      "text": "Sharpening by a small neural network\n(Barbatos Neural Sharpening)\n\nSharpens brightness only, leaves colours,\njagged edges and bright specks alone\n\nSharpness 0.5 is the ReShade shader's default",
+      "source_hash": "45b029a160c2fe65efc5ae561b75d6e82ed83667c6618f0f634988cb0f85c208"
+    },
+    "ui.auto.74572a1ed988": {
+      "text": "OptiSharpen",
+      "source_hash": "4d02a5e239cf97315c2f2a5d4c9ed6dab5871d5049a0b80bb8a6408a2e60f3c4"
+    },
+    "ui.auto.c5d74f4737d4": {
+      "text": "A small neural network trained for OptiScaler\nSharpens brightness only and works the same in SDR and HDR",
+      "source_hash": "80315d0e0b502f4ecd3abb31934ed518d84c89f0d9917abb6f12f4d104dc23cd"
+    },
+    "ui.auto.7df3c9ca542e": {
+      "text": "Sharpen after Neural Rendering",
+      "source_hash": "b70292f07d45f60fd1459eb41d52c2f733f64ae5b8efad8f14ff77ac2470b62d"
+    },
+    "ui.auto.3cd45ccbcc84": {
+      "text": "On: sharpens Neural Rendering's result,\nafter the post Neural Rendering LUT and\nthe magnifier too\nOff (default): sharpens the upscaler's picture\nbefore Neural Rendering, which may soften the\nsharpening or make its halos stronger\n\nD3D12 games and Optical F5Low only; D3D11 and\nVulkan games keep sharpening before it.\nDoes nothing with Finished Picture or Deferred\nDLSS, where Neural Rendering does not run at\nthe upscaler, or with Run before Super Resolution",
+      "source_hash": "dd10ca38664cd0c0a139b68b71dabbeba94733ccc6471281cb17af3ccf027f90"
+    },
+    "ui.auto.5e0ead80cce7": {
+      "text": "D3D12 only: this game does not run D3D12",
+      "source_hash": "1b795378c5925c20957a98f4a6cae753e15b6c1d36675071edfe6693d2d8cf67"
+    },
+    "ui.auto.cf57861fa88a": {
+      "text": "OptiSharpen debug view is on",
+      "source_hash": "6d204bf105d6867c22bbc42f5e15d893959aa833de625c085c38e7d749b6c570"
+    },
+    "ui.auto.4218becdf9b0": {
+      "text": "OptiSharpen Parameters",
+      "source_hash": "a2071746b57f06625093463e0e1126baf4bc392443eaf98ffbb1f8885379b538"
+    },
+    "ui.auto.81dc2f1ae003": {
+      "text": "Crisp (fp32)",
+      "source_hash": "3a66c680f2e7b0b0578e50819ca91e57e4769f9940784783620b64b99514ac2f"
+    },
+    "ui.auto.d594a9a304ae": {
+      "text": "Natural (fp16 packed)",
+      "source_hash": "70300b792f80b6c4327e32f0998483aa40a25010f16456a27462076d6a631c36"
+    },
+    "ui.auto.b4c678a17f8d": {
+      "text": "Natural (fp32)",
+      "source_hash": "162442b2dce0725b44cb8f0e6cc9f5872855157f69c813a1dacb9c1280214bc1"
+    },
+    "ui.auto.6bad0532843c": {
+      "text": "Crisp (fp16 packed)",
+      "source_hash": "3b100b934618581cc0463c00a2b78b0f03c01db666a04d171fbc4e31ad5eb802"
+    },
+    "ui.auto.68c2cc7f0cea": {
+      "text": "Model",
+      "source_hash": "5e2c614c23f02239bc03c6c04fcb681950f9e72bf8fdff6be79c79841cbb10c0"
+    },
+    "ui.auto.c2823425c409": {
+      "text": "Natural: balanced detail\nCrisp: stronger fine detail\n\nfp16 packed: the same preset in half precision, faster on DX12 and Vulkan\nDX11 always runs fp32",
+      "source_hash": "aaa30241dda0595dc7002fead46f8a6c57d9719873e43b697a47e451c9b4acd4"
+    },
+    "ui.auto.8198c098dbc9": {
+      "text": "Change magnitude",
+      "source_hash": "9945395cf54244812daf57a21b1bdb93856ff0a3df9317e8b838acd780d30c7f"
+    },
+    "ui.auto.45e118d0563e": {
+      "text": "Normal",
+      "source_hash": "a7248eeb45eb1ce247f81693283e22e8b39e8a50890cecd22d02e75025547d90"
+    },
+    "ui.auto.13ebd096499a": {
+      "text": "Sharpening map",
+      "source_hash": "f9231aa4968c59a89f7c96f6c5e6596a2efa5c590d4d3e05e6bc9223ee04fe42"
+    },
+    "ui.auto.ccf6758ac014": {
+      "text": "Debug View",
+      "source_hash": "d7f53509d68344b381c8067dade4c1824e5387b8a9ec2cbaf0650573fc28fe7e"
+    },
+    "ui.auto.6a158bc43efa": {
+      "text": "Normal: the sharpened picture\nSharpening map: relative luma change around 0.5 grey\nChange magnitude: |relative luma change| x 4",
+      "source_hash": "b53ae8f0749db60fb38fcd489140dc091e5eac282fb95d131993f6ab35160745"
+    },
+    "ui.auto.407c72147117": {
+      "text": "On: clamps the final image to the [0, 1] range\nOff (default): preserves HDR / wide-gamut values",
+      "source_hash": "0dced07c6792f639459ce561d0142eb1a81006b7f82423faaa407c77fc06b608"
+    },
+    "ui.auto.2ab7a1b57d86": {
+      "text": "Reset OptiSharpen Values",
+      "source_hash": "29f890502184bd64038ae3c172e2a5f88c6fd2b574afa4ed978f64e49985dee4"
+    },
+    "ui.auto.cbb219fbc4f5": {
+      "text": "Neural (BaBa) debug view is on",
+      "source_hash": "5fd7ae9a3c6e6eaaf445d3a194f5b8d1c5051d7abb9060ab7fe10d559d6aec31"
+    },
+    "ui.auto.859fc708ca4e": {
+      "text": "Neural (BaBa) Parameters",
+      "source_hash": "7d1632e3ae21274f5b24daf4757801c956f3a9dcb76ef253a5fd340c821f54bb"
+    },
+    "ui.auto.ab06d6f2412f": {
+      "text": "Model A (standard)",
+      "source_hash": "89ee73c23e27896bde1e80dee30f93eb3306f2cf9c852aa69effa80d0a0a74f2"
+    },
+    "ui.auto.40a32fa391ab": {
+      "text": "Model B (edge-enhanced)",
+      "source_hash": "9e986b058a81fb8f22b0d68273894cf7f4a6df35959e14da496ecd055a83506b"
+    },
+    "ui.auto.5ac09d4c7144": {
+      "text": "Model A: standard sharpening\nModel B: brings out edges more",
+      "source_hash": "96c9cf8d216e002682715a52abe99f7ca7f7e96c4361f99c7e25b3173419799e"
+    },
+    "ui.auto.51c4a1ef7eba": {
+      "text": "Edge Response",
+      "source_hash": "307663180d650327174bbdba4d3fc4bbc4b5d498f53a5e07e1598f39b24154ec"
+    },
+    "ui.auto.fe22bb541d2c": {
+      "text": "How edges are treated\n\nBelow 0 softens the sharpening on edges\nAbove 0 sharpens edges more\n0 treats everything the same",
+      "source_hash": "c1ac065e003b4286bcaa077500f2ec6eb917c130a6f47b8eaeb0c772bde3791e"
+    },
+    "ui.auto.a16ce3d52e6e": {
+      "text": "Network map",
+      "source_hash": "5f3c8a86c5ec805cb2b398cb7828b30890fe3d4a98102d0f9bbe466a545cca97"
+    },
+    "ui.auto.8746900e9bb3": {
+      "text": "Normal: the sharpened picture\nSharpening map: what gets added, plain grey is no change\nNetwork map: where the network wants to sharpen",
+      "source_hash": "3af547d24cdc3e9d1eb7a9b0c04873d03a4f7140af48abada6bd6e93086a0031"
+    },
+    "ui.auto.bb30ffe26e00": {
+      "text": "On: clamps the final image to the [0, 1] range\nOff (default when not set): games that report SDR\ncan still send colour above 1, which would be cut",
+      "source_hash": "c8e244516ed4df3a15d07dfc78df9756e6619304bd298e83e7565da1b92d2a3c"
+    },
+    "ui.auto.8f46241bbdc5": {
+      "text": "Reset Neural Values",
+      "source_hash": "e68993a3b5eb96ea44cc715dcf8d96e9294482d5b6ba18c919878f33796008fe"
+    },
+    "ui.auto.139610e4b491": {
+      "text": "On: clamps the final image to the [0, 1] range.\n\nPrevents overshoot artifacts such as bright halos or negative colors.\nRecommended for LDR pipelines; optional for HDR depending on tone-mapping.\n\nWhen not set OptiScaler controls it via upscalers HDR flag\n(on for SDR, off for HDR)",
+      "source_hash": "5cc1fcee6bfee3a10ec332a83b7e9ad54719d514ec5e156a11d73ee228de5a73"
+    },
+    "ui.auto.0f300238308a": {
+      "text": "Mitchell-Netravali cubic (B=C=1/3).\nFour samples per axis; can alias at 2x and above.",
+      "source_hash": "52c66bb0e20acbd215c90083ac3bd144923c6a42bd98577d1b8efc11ac4ac89a"
+    },
+    "ui.auto.7d57e50aee93": {
+      "text": "Robidoux cubic, made for EWA (radial).\nNewer and a bit blurry, with a wider footprint ",
+      "source_hash": "72c313a9e7028232f8c51592b61608c41c8ae676c3498710fea08673a119ad6d"
+    },
+    "ui.auto.80738b1adeb4": {
+      "text": "Robidoux cubic, made for EWA (radial).\nNewer and a bit blurry, with a wider footprint that costs more at higher downscale ratios.",
+      "source_hash": "fb31cec3be28dca4df57c69694ac6eca8aec3909ab25510a90f5ae11d4453486"
+    },
+    "ui.auto.d7beedd6726b": {
+      "text": "that costs more at higher downscale ratios.",
+      "source_hash": "c440c58c5ead71a23102086d7360a64281e09a38d9a5c053e57fd451463f7ea1"
+    },
+    "ui.auto.c1dea7a3ab4a": {
+      "text": "GPU: the driver (temp, hotspot, power, clock), Windows' engine counters (usage). CPU temperature: HWiNFO, MSI Afterburner, Core Temp or an AMD APU's driver. CPU usage: Windows' CPU times. CPU clock: Windows' PDH frequency counters, /proc/cpuinfo under Proton.",
+      "source_hash": "270d0a3f1e8cb372df84eb682886815e2322d5937f3a9dd3e6e539758d163846"
+    },
+    "ui.auto.11aaea5c12ee": {
+      "text": "FpsOverlayHardware",
+      "source_hash": "b872b1859e6167bef253dfaac1961ed16922a24d8ca7d1cfb734179a11215650"
+    },
+    "ui.auto.4012b6cb63a2": {
+      "text": "GPU Clock",
+      "source_hash": "dbfbfc18bd6e8d25be6b7751c32787eecd63012f1a36fe7f99d3e28aa03c31e2"
+    },
+    "ui.auto.7a5fc73a3155": {
+      "text": "The graphics core's current clock, as the driver reports it (NVML / NVAPI, ADL or amdgpu hwmon under Proton); appended to the GPU row when enabled",
+      "source_hash": "9dc2b66958a7212614cc41b08ae93a261c3b577abb909cce44a30df651f40fcb"
+    },
+    "ui.auto.02f21000f74f": {
+      "text": "CPU Clock",
+      "source_hash": "d65304ac8c1015cb8e39c5043f0aaa45aec2faaae7e2bb6a166863a2f82a041b"
+    },
+    "ui.auto.cffc3e983be5": {
+      "text": "The whole CPU's effective clock, boost included: Windows' PDH counters (every Intel and AMD CPU), else HWiNFO, MSI Afterburner, Core Temp or an AMD APU's driver; /proc/cpuinfo under Proton. Appended to the CPU row when enabled",
+      "source_hash": "3a600ef578905cf83431de07a04122a815124438db9c5f2518c25f6bac88a3ee"
+    },
+    "ui.auto.e0576ab8b008": {
+      "text": "12-Hour Clock",
+      "source_hash": "d05ce7a3ec186f9be5ad31f8a368f401742ead40d7a6de983c8a3b32132a2cbb"
+    },
+    "ui.auto.d181a734f541": {
+      "text": "24-Hour Clock",
+      "source_hash": "e63f281fd78f218152633f6e35ab4752ba88b7be90f1f5b995ceed5a4a78d7cd"
+    },
+    "ui.auto.f4f4473df8cb": {
+      "text": "Disabled",
+      "source_hash": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+    },
+    "ui.auto.04f6b3ea183e": {
+      "text": "Clock",
+      "source_hash": "93ff9273de4b131b4cc3187f9d59229bf3e2c50626cbc733f6e44e3cd7b47d25"
+    },
+    "ui.auto.2303018805cc": {
+      "text": "Shows the local computer time on a centered line at the bottom of the overlay. Needs Simple or above.",
+      "source_hash": "d8fb0fd49a942412c8e64ac5049776f9db39c1565525b9b78b2d8d21b5d216b0"
+    },
+    "ui.auto.0ef2decebdb3": {
+      "text": "Game's",
+      "source_hash": "318ba508b7b84e7cc181b970fdccda5639fe38020f66d25fd9aeb9455b8913de"
+    },
+    "ui.auto.ea2adb72e65f": {
+      "text": "Present Mode",
+      "source_hash": "c79882ffeb02fbd9ececb7c659e0725f0e92935ef279b81217c42c74c17e848f"
+    },
+    "ui.auto.aa461fdf33ae": {
+      "text": "Overrides the game's Vulkan present mode; the game makes its swapchain again to apply it.\n\nImmediate: no V-Sync, tears.\nMailbox: no tearing, the newest frame replaces the waiting one.\nFIFO: V-Sync.\nFIFO Relaxed: V-Sync, tears when below the refresh rate.\nFIFO Latest Ready: V-Sync, shows the newest ready frame at each refresh.\n\nMailbox and FIFO Latest Ready can drop generated frames above the refresh rate.\nWhile it is set, F5Low keeps this mode (its V-Sync Off tearing rule stands aside).\nOnly modes the display supports are listed. Not used on the Vulkan bridge: there\nthe D3D12 V-Sync settings apply.",
+      "source_hash": "d8e505db2451836d3f82c1bf51f3958fb47a2886090b119e89569d2871b91aca"
+    },
+    "ui.auto.3c27e842bb19": {
+      "text": "Game's present mode: %s",
+      "source_hash": "580f9fc9a1fdae91f6ba59056c46ee330fa52d9e395cfb226ec4e7a7dc3d3816"
+    },
+    "ui.auto.bfa53181eec1": {
+      "text": "FakeHDR",
+      "source_hash": "de4ca96eb782ca6026192b45bbf9bbbf37fdae643c933b8ec961ea5c560ec405"
+    },
+    "ui.auto.e0e73aaa8679": {
+      "text": "F5Low: Fake HDR",
+      "source_hash": "a5183b4b40a971cbd6cd82b3332f272a56d00ac5369597856541e6424d88f21b"
+    },
+    "ui.auto.26bd9f62108f": {
+      "text": "with the game's depth ({}x{}, subrect {}x{} at {},{})",
+      "source_hash": "bb3a9ba213ea6d83f217ece368e98f7c77c732559fdb9d5adb0085c4414bf940"
+    },
+    "ui.auto.0231e272668d": {
+      "text": "without depth (the game's call gave none)",
+      "source_hash": "2d708cc00950e1ed7318f23de6741331c278ff4159c819fbf0ac72cd21a8168e"
+    },
+    "ui.auto.e55b4fa5e472": {
+      "text": "Fill motion that cannot be matched##motionfill",
+      "source_hash": "fbba5c5eacad1303984fe96bbfca4ad75f282887be210f79682fa41c28efaf68"
+    },
+    "ui.auto.00e0ede5b88e": {
+      "text": "What just came into view takes the camera's motion. In games without depth, motion ",
+      "source_hash": "300ce9e71e693462bf166506f508a6d0dd473e0e11a5c007de8d2e2b8c1f8f1f"
+    },
+    "ui.auto.1050d12f3915": {
+      "text": "What just came into view takes the camera's motion. In games without depth, motion that fails a two-way check is also replaced (about 0.2 ms).",
+      "source_hash": "58ea817b19b221a601244788cf9836e555f5db5eeedd4d0c13efed6434ea0ee0"
+    },
+    "ui.auto.0fafe61c30b5": {
+      "text": "that fails a two-way check is also replaced (about 0.2 ms).",
+      "source_hash": "c5d1abae5a51ae9f66ea6f1e8a2adac943e1a3ee6dd06751c89284c0a02b077e"
+    },
+    "ui.auto.ba3d08afc67c": {
+      "text": "\nThe camera part needs the camera model, which is off with these Flow ",
+      "source_hash": "bcfc2280413a2934410c0d2dcb81d0025a1d4eea84dc7b9766183c2c82d4785f"
+    },
+    "ui.auto.6a82ddf9db2a": {
+      "text": "\nThe camera part needs the camera model, which is off with these Flow tuning settings: not running now.",
+      "source_hash": "292449d234e04300ff2d430492fa012b57f67677a634cc2712e6505d525c0cf3"
+    },
+    "ui.auto.545fff816bcc": {
+      "text": "tuning settings: not running now.",
+      "source_hash": "7563cca18ec739527cbb35b626622f0ea1c944f72d1a4d2aace2223c8f3de4b2"
+    },
+    "ui.auto.779f4a9b5153": {
+      "text": "Switching NR Pass at: Finished Picture starts in a moment.",
+      "source_hash": "836e090e7673ce4d012a8e6c98916619b576088865250d84723fb3caea45db50"
+    },
+    "ui.auto.1e63489d1a40": {
+      "text": "Optical F5Low motion for Neural Rendering waits for the game's DLSS (with Finished Picture on).",
+      "source_hash": "f9e408700c8de370b68c373d7638e6ecbea1c5d016a96e1ae573139ecd689c44"
+    },
+    "ui.auto.174dd9f9c6d0": {
+      "text": "Finished Picture does not run through this swap chain bridge.",
+      "source_hash": "3da72c60579cf7f26f319c88f2d4f88d7bc616ae6920b22e888e79fe557d5679"
+    },
+    "ui.auto.a58ab175c35c": {
+      "text": "Applying NR to the finished picture (Optical F5Low motion).",
+      "source_hash": "272807a8140db6d60c71958b9b26ef4bfc3a14a735d797840629e6246881a360"
     }
   }
 }
