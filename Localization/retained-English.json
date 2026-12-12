@@ -1,5 +1,5 @@
 {
-  "upstream_commit": "fadc3bf67f6c8548e94914baec3f2e551ba8d8a4",
+  "upstream_commit": "6a873cca03d57f9887f6ecee9111d338a9d950b6",
   "note": "Retained entries include technical catalog noise; this is not a count of untranslated prose.",
   "entries": [
     {
@@ -9,211 +9,625 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 285,
+          "line": 332,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 339,
+          "line": 386,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 479,
+          "line": 526,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 480,
+          "line": 527,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 481,
+          "line": 528,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 482,
+          "line": 529,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1156,
+          "line": 796,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1263,
+          "line": 980,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1309,
+          "line": 984,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1081,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1463,
-          "callee": "ImGui::TextWrapped",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1634,
-          "callee": "ImGui::SetTooltip",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2575,
+          "line": 1121,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2687,
+          "line": 1186,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1200,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1202,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1210,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1214,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1216,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1258,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3439,
+          "line": 1295,
+          "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1486,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3445,
+          "line": 2148,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 2302,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 2348,
+          "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 2399,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 2546,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 2706,
+          "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 2709,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 2836,
+          "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 3175,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 3336,
+          "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 3485,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 4301,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 4430,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 4439,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 4579,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5095,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5109,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5838,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5845,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5897,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5903,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6968,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7177,
+          "callee": "ImGui::Text",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7179,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7182,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7184,
+          "callee": "ImGui::Text",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7187,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7250,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7281,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/NotificationsPage.cpp",
+          "line": 114,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/NotificationsPage.cpp",
+          "line": 123,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/PluginsPage.cpp",
+          "line": 38,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/PluginsPage.cpp",
+          "line": 41,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/PluginsPage.cpp",
+          "line": 44,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/PluginsPage.cpp",
+          "line": 47,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 110,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 117,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 121,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 123,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 130,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 132,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 926,
+          "line": 1195,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2296,
-          "callee": "StrFmt",
+          "line": 2881,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4870,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4873,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4876,
+          "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5444,
+          "line": 4884,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5749,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5767,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5775,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5965,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5967,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6854,
+          "line": 6848,
+          "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 7612,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 7639,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 8623,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 10077,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/misc/XeModuleInfo.cpp",
+          "line": 323,
+          "callee": ".setContent",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/FlowDiagnosticUi.h",
+          "line": 64,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/FlowDiagnosticUi.h",
+          "line": 70,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/FlowDiagnosticUi.h",
+          "line": 193,
           "callee": "ImGui::TextWrapped",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 277,
+          "line": 813,
           "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 322,
+          "line": 873,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 356,
+          "line": 913,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 361,
+          "line": 996,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 367,
+          "line": 1001,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 372,
+          "line": 1007,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 378,
+          "line": 1012,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 389,
+          "line": 1018,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 393,
+          "line": 1029,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 401,
+          "line": 1033,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 406,
+          "line": 1041,
           "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 1046,
+          "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriverDx11.cpp",
+          "line": 336,
+          "callee": "ImGui::TextDisabled",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriverVk.cpp",
-          "line": 239,
+          "line": 580,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriverVk.cpp",
+          "line": 605,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/native/NativeDriverVk.cpp",
+          "line": 621,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/plugins/PluginApi.cpp",
+          "line": 110,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/plugins/PluginApi.cpp",
+          "line": 271,
+          "callee": "ImGui::TextWrapped",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/plugins/PluginApi.cpp",
+          "line": 662,
           "callee": "ImGui::TextColored",
           "arg": 1
         },
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Dx11.cpp",
-          "line": 707,
+          "line": 708,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Dx12.cpp",
-          "line": 1495,
+          "line": 1497,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Dx12.cpp",
-          "line": 1512,
+          "line": 1514,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         },
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 837,
+          "line": 860,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         }
@@ -226,7 +640,31 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1703,
+          "line": 1079,
+          "callee": "ImGui::TextDisabled",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 3278,
+          "callee": "ImGui::SetTooltip",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6143,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/NotificationsPage.cpp",
+          "line": 119,
+          "callee": "ImGui::TextColored",
+          "arg": 1
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 891,
           "callee": "ImGui::SetTooltip",
           "arg": 0
         }
@@ -239,7 +677,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2111,
+          "line": 3817,
           "callee": "ImGui::TextColored:vararg",
           "arg": 5
         }
@@ -252,51 +690,62 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNrNative.cpp",
-          "line": 190,
+          "line": 232,
           "callee": "f5:status-assignment",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNrNative.cpp",
-          "line": 214,
+          "line": 256,
           "callee": "f5:status-assignment",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNrNative.cpp",
-          "line": 225,
+          "line": 267,
+          "callee": "f5:status-assignment",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_FinishedVk.cpp",
+          "line": 900,
+          "callee": "f5:status-assignment",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_FinishedVk.cpp",
+          "line": 902,
           "callee": "f5:status-assignment",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2519,
+          "line": 4245,
           "callee": "ImGui::SmallButton",
           "arg": 0
         },
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 692,
+          "line": 721,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 693,
+          "line": 722,
           "callee": "f5:display-data",
           "arg": 0
-        }
-      ]
-    },
-    {
-      "key": "ui.auto.80cf900e44c2",
-      "source": "LUT",
-      "reason": "品牌、API、算法、模型或行业技术名称；保持可识别性和与上游文档的对应。",
-      "occurrences": [
+        },
         {
-          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2897,
-          "callee": "ImGui::BeginCombo",
+          "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
+          "line": 811,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
+          "line": 813,
+          "callee": "f5:display-data",
           "arg": 0
         }
       ]
@@ -308,7 +757,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2252,
+          "line": 2612,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -321,7 +770,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2265,
+          "line": 2631,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -334,7 +783,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2282,
+          "line": 2648,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -347,7 +796,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2298,
+          "line": 2676,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -360,13 +809,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2450,
+          "line": 2941,
           "callee": "ImGui::TextColored",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2539,
+          "line": 3031,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -379,7 +828,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2806,
+          "line": 3352,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -392,19 +841,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2806,
+          "line": 3352,
           "callee": "ImGui::Text:vararg",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2825,
+          "line": 3371,
           "callee": "ImGui::Text:vararg",
           "arg": 1
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2843,
+          "line": 3392,
           "callee": "ImGui::Text:vararg",
           "arg": 1
         }
@@ -416,20 +865,26 @@
       "reason": "Dx12 桥接技术缩写；保留用于与上游路由标识对应。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 214,
+          "callee": "f5:status-display",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2255,
+          "line": 2615,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2809,
+          "line": 3355,
           "callee": "ImGui::Text:vararg",
           "arg": 6
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2846,
+          "line": 3395,
           "callee": "ImGui::Text:vararg",
           "arg": 6
         }
@@ -442,7 +897,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2825,
+          "line": 3371,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -455,7 +910,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2843,
+          "line": 3392,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -468,7 +923,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2961,
+          "line": 3532,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -481,7 +936,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2961,
+          "line": 3532,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -494,31 +949,31 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3022,
+          "line": 3601,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4400,
+          "line": 5344,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4405,
+          "line": 5349,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5491,
+          "line": 6895,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5496,
+          "line": 6900,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -531,96 +986,8 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3027,
+          "line": 3606,
           "callee": "StrFmt",
-          "arg": 0
-        }
-      ]
-    },
-    {
-      "key": "ui.auto.af7293504996",
-      "source": "Retarget",
-      "reason": "内核重定向技术名称；存储 Auto/Retarget/Ptx 不改变。",
-      "occurrences": [
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3480,
-          "callee": "f5:display-data",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3484,
-          "callee": "c-string-array",
-          "arg": 0
-        }
-      ]
-    },
-    {
-      "key": "ui.auto.77251bbc9d5e",
-      "source": "Ptx",
-      "reason": "PTX 内核路径技术标识；存储 Auto/Retarget/Ptx 不改变。",
-      "occurrences": [
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3480,
-          "callee": "f5:display-data",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3484,
-          "callee": "c-string-array",
-          "arg": 0
-        }
-      ]
-    },
-    {
-      "key": "ui.auto.8b313c08bd90",
-      "source": "PTX",
-      "reason": "品牌、API、算法、模型或行业技术名称；保持可识别性和与上游文档的对应。",
-      "occurrences": [
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3728,
-          "callee": "c-string-array",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3730,
-          "callee": "f5:display-data",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3733,
-          "callee": "c-string-array",
-          "arg": 0
-        }
-      ]
-    },
-    {
-      "key": "ui.auto.66cdaa0c02e6",
-      "source": "Cubin",
-      "reason": "品牌、API、算法、模型或行业技术名称；保持可识别性和与上游文档的对应。",
-      "occurrences": [
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3728,
-          "callee": "c-string-array",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3730,
-          "callee": "f5:display-data",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3733,
-          "callee": "c-string-array",
           "arg": 0
         }
       ]
@@ -631,9 +998,15 @@
       "reason": "品牌、API、算法、模型或行业技术名称；保持可识别性和与上游文档的对应。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 235,
+          "callee": "f5:status-display",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3972,
-          "callee": "PopulateCombo",
+          "line": 4490,
+          "callee": "f5:display-data",
           "arg": 0
         }
       ]
@@ -645,7 +1018,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4268,
+          "line": 4718,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -657,14 +1030,20 @@
       "reason": "品牌、API、算法、模型或行业技术名称；保持可识别性和与上游文档的对应。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 273,
+          "callee": "f5:status-display",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4401,
+          "line": 5345,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5492,
+          "line": 6896,
           "callee": "ImGui::BeginCombo",
           "arg": 0
         }
@@ -677,7 +1056,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5127,
+          "line": 6459,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -690,13 +1069,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5785,
+          "line": 7194,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatencyRule.h",
-          "line": 690,
+          "line": 707,
           "callee": "f5:return:ActiveInputText",
           "arg": 0
         }
@@ -709,7 +1088,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6136,
+          "line": 7546,
           "callee": "ImGui::SeparatorText",
           "arg": 0
         }
@@ -722,7 +1101,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6144,
+          "line": 7554,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -735,7 +1114,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6233,
+          "line": 7812,
           "callee": "ImGui::RadioButton",
           "arg": 0
         }
@@ -748,13 +1127,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3255,
+          "line": 5609,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6537,
+          "line": 8287,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -767,13 +1146,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3255,
+          "line": 5609,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6541,
+          "line": 8291,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -786,13 +1165,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3255,
+          "line": 5609,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6543,
+          "line": 8293,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -805,13 +1184,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3256,
+          "line": 5609,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6545,
+          "line": 8295,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -824,13 +1203,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3256,
+          "line": 5610,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6547,
+          "line": 8297,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -843,13 +1222,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3256,
+          "line": 5610,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6549,
+          "line": 8299,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -862,13 +1241,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3256,
+          "line": 5610,
           "callee": "c-string-array",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6551,
+          "line": 8301,
           "callee": "container:std::vector<MenuOption",
           "arg": 0
         }
@@ -880,8 +1259,14 @@
       "reason": "品牌、API、算法、模型或行业技术名称；保持可识别性和与上游文档的对应。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 343,
+          "callee": "f5:status-display",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6690,
+          "line": 8445,
           "callee": "ImGui::Checkbox",
           "arg": 0
         }
@@ -894,37 +1279,37 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7646,
+          "line": 9587,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8260,
+          "line": 10245,
           "callee": "ImGui::Text",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 345,
+          "line": 985,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 347,
+          "line": 987,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 349,
+          "line": 989,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 374,
+          "line": 1014,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -937,7 +1322,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7974,
+          "line": 9917,
           "callee": "ImGui::BeginChild",
           "arg": 0
         }
@@ -950,7 +1335,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8058,
+          "line": 10010,
           "callee": "ImGui::BeginChild",
           "arg": 0
         }
@@ -963,7 +1348,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8139,
+          "line": 10124,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -976,19 +1361,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8173,
+          "line": 10158,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8197,
+          "line": 10182,
           "callee": "StrFmt",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8222,
+          "line": 10207,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -1001,7 +1386,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8211,
+          "line": 10196,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -1014,7 +1399,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8252,
+          "line": 10237,
           "callee": "ImGui::Text",
           "arg": 0
         }
@@ -1027,7 +1412,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8275,
+          "line": 10260,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -1040,7 +1425,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8733,
+          "line": 10721,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -1053,7 +1438,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8734,
+          "line": 10722,
           "callee": "StrFmt",
           "arg": 0
         }
@@ -1066,7 +1451,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8844,
+          "line": 10832,
           "callee": "ImGui::Begin",
           "arg": 0
         }
@@ -1079,7 +1464,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8863,
+          "line": 10851,
           "callee": "ImGui::TextColored",
           "arg": 1
         }
@@ -1287,7 +1672,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Dx12.cpp",
-          "line": 1246,
+          "line": 1248,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1300,7 +1685,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Dx12.cpp",
-          "line": 1251,
+          "line": 1253,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1313,7 +1698,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Dx12.cpp",
-          "line": 1277,
+          "line": 1279,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1326,7 +1711,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Dx12.cpp",
-          "line": 1287,
+          "line": 1289,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1339,7 +1724,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Dx12.cpp",
-          "line": 1356,
+          "line": 1358,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1352,7 +1737,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 434,
+          "line": 455,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1365,7 +1750,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 435,
+          "line": 456,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1378,7 +1763,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 436,
+          "line": 457,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1391,7 +1776,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 437,
+          "line": 458,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1404,7 +1789,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 438,
+          "line": 459,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1417,7 +1802,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 439,
+          "line": 460,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1430,7 +1815,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 441,
+          "line": 462,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1443,7 +1828,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 442,
+          "line": 463,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1456,7 +1841,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 443,
+          "line": 464,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1469,7 +1854,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/resource_tracking/GenericDepth_Vk.cpp",
-          "line": 445,
+          "line": 466,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1521,31 +1906,31 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5821,
+          "line": 7230,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 370,
+          "line": 378,
           "callee": "f5:return:PathText",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 376,
+          "line": 384,
           "callee": "f5:return:PathText",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 389,
+          "line": 397,
           "callee": "f5:return:PathText",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 393,
+          "line": 401,
           "callee": "f5:return:PathText",
           "arg": 0
         }
@@ -1558,19 +1943,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 373,
-          "callee": "f5:return:PathText",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/native/NativeLowLatency.cpp",
           "line": 381,
           "callee": "f5:return:PathText",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 387,
+          "line": 389,
+          "callee": "f5:return:PathText",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeLowLatency.cpp",
+          "line": 395,
           "callee": "f5:return:PathText",
           "arg": 0
         }
@@ -1583,19 +1968,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5823,
+          "line": 7232,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 373,
+          "line": 381,
           "callee": "f5:return:PathText",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 381,
+          "line": 389,
           "callee": "f5:return:PathText",
           "arg": 0
         }
@@ -1608,13 +1993,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5837,
+          "line": 7246,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 383,
+          "line": 391,
           "callee": "f5:return:PathText",
           "arg": 0
         }
@@ -1627,31 +2012,31 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5819,
+          "line": 7228,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5834,
+          "line": 7243,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 385,
+          "line": 393,
           "callee": "f5:return:PathText",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 411,
+          "line": 419,
           "callee": "f5:return:OutputText",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeLowLatency.cpp",
-          "line": 416,
+          "line": 424,
           "callee": "f5:return:OutputText",
           "arg": 0
         }
@@ -1664,25 +2049,31 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6309,
+          "line": 8058,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6331,
+          "line": 8080,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 381,
+          "line": 919,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 409,
+          "line": 1021,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 1049,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1695,91 +2086,109 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2756,
+          "line": 4624,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2771,
+          "line": 4641,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 246,
+          "callee": "StrFmt",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 3887,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3266,
+          "line": 3895,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3274,
+          "line": 3903,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3282,
+          "line": 3915,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3294,
+          "line": 8146,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6396,
+          "line": 8216,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6466,
+          "line": 8223,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6473,
+          "line": 8227,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6477,
+          "line": 8231,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6481,
+          "line": 8235,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6485,
+          "line": 8239,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6489,
-          "callee": "f5:display-data",
-          "arg": 0
-        },
-        {
-          "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6493,
+          "line": 8243,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/native/NativeDriver.cpp",
-          "line": 384,
+          "line": 953,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 958,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 1024,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1792,7 +2201,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 105,
+          "line": 152,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1805,7 +2214,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 126,
+          "line": 173,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1818,7 +2227,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 160,
+          "line": 207,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -1831,237 +2240,253 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 524,
+          "line": 574,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1802,
+          "line": 4613,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2745,
+          "line": 4618,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2750,
+          "line": 4770,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2927,
+          "line": 5006,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3291,
+          "line": 5649,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3489,
+          "line": 5996,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3503,
+          "line": 6041,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3513,
+          "line": 6080,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3576,
+          "line": 6090,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3577,
+          "line": 6215,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3578,
+          "line": 6276,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3579,
+          "line": 6278,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3595,
+          "line": 6279,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3596,
+          "line": 6280,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3597,
+          "line": 6311,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3598,
+          "line": 6314,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3616,
+          "line": 6315,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3617,
+          "line": 6317,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3618,
+          "line": 6391,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3619,
+          "line": 6554,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3646,
+          "line": 6625,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3732,
+          "line": 6726,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3741,
+          "line": 6735,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6739,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6797,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6806,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3255,
+          "line": 3876,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4306,
+          "line": 4756,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4589,
+          "line": 5563,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4596,
+          "line": 5570,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6369,
+          "line": 7718,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6405,
+          "line": 7729,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6413,
+          "line": 7737,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6600,
+          "line": 7980,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6741,
+          "line": 8118,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7517,
+          "line": 8155,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8522,
+          "line": 8163,
           "callee": "f5:display-data",
           "arg": 0
-        }
-      ]
-    },
-    {
-      "key": "ui.auto.65aafbc683a4",
-      "source": "pre",
-      "reason": "用于生成或区分控件的内部 ImGui ID，不属于显示文字。",
-      "occurrences": [
+        },
         {
-          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1830,
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 8355,
           "callee": "f5:display-data",
           "arg": 0
-        }
-      ]
-    },
-    {
-      "key": "ui.auto.9b466094ec99",
-      "source": "post",
-      "reason": "用于生成或区分控件的内部 ImGui ID，不属于显示文字。",
-      "occurrences": [
+        },
         {
-          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 1836,
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 8510,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 9400,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 10507,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2074,19 +2499,25 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2132,
+          "line": 3838,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2154,
+          "line": 3860,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2379,
+          "line": 4105,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6534,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2099,13 +2530,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2201,
+          "line": 3907,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2208,
+          "line": 3914,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2118,13 +2549,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2216,
+          "line": 3922,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2228,
+          "line": 3934,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2137,20 +2568,32 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2329,
+          "line": 4035,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2335,
+          "line": 4045,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2343,
+          "line": 4057,
           "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 2783,
+          "callee": "StrFmt",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 2822,
+          "callee": "StrFmt",
           "arg": 0
         }
       ]
@@ -2162,13 +2605,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2356,
+          "line": 4074,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2364,
+          "line": 4086,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2181,13 +2624,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2396,
+          "line": 4122,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3723,
+          "line": 6789,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2200,7 +2643,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2706,
+          "line": 4497,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -2213,7 +2656,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 2781,
+          "line": 4652,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2226,13 +2669,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3024,
+          "line": 5239,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3034,
+          "line": 5249,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2245,37 +2688,37 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3100,
+          "line": 5315,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3106,
+          "line": 5321,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3113,
+          "line": 5328,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3120,
+          "line": 5335,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6802,
+          "line": 8571,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6806,
+          "line": 8575,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2288,25 +2731,25 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3127,
+          "line": 5342,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3134,
+          "line": 5349,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3140,
+          "line": 5355,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3147,
+          "line": 5362,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2319,7 +2762,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3197,
+          "line": 5543,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2332,7 +2775,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3401,
+          "line": 5851,
           "callee": "c-string-array",
           "arg": 0
         }
@@ -2345,7 +2788,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
-          "line": 3419,
+          "line": 5870,
           "callee": "c-string-array",
           "arg": 0
         },
@@ -2364,7 +2807,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 618,
+          "line": 887,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2377,7 +2820,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 619,
+          "line": 888,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2390,7 +2833,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 620,
+          "line": 889,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2403,7 +2846,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 621,
+          "line": 890,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2416,7 +2859,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 622,
+          "line": 891,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2429,7 +2872,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 623,
+          "line": 892,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2442,7 +2885,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 624,
+          "line": 893,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2455,7 +2898,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 625,
+          "line": 894,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2468,7 +2911,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 626,
+          "line": 895,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2481,7 +2924,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 627,
+          "line": 896,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2494,7 +2937,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 628,
+          "line": 897,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2507,7 +2950,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 629,
+          "line": 898,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2520,7 +2963,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 630,
+          "line": 899,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2533,7 +2976,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 631,
+          "line": 900,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2546,7 +2989,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 632,
+          "line": 901,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2559,7 +3002,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 633,
+          "line": 902,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2572,7 +3015,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 634,
+          "line": 903,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2585,7 +3028,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 635,
+          "line": 904,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2598,7 +3041,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 638,
+          "line": 907,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2611,7 +3054,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 639,
+          "line": 908,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2624,7 +3067,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 640,
+          "line": 909,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2637,7 +3080,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 641,
+          "line": 910,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2650,7 +3093,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 642,
+          "line": 911,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2663,7 +3106,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 643,
+          "line": 912,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2676,7 +3119,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 1710,
+          "line": 2027,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2689,7 +3132,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 1711,
+          "line": 2028,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2702,7 +3145,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2142,
+          "line": 2487,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2715,7 +3158,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2148,
+          "line": 2493,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2728,13 +3171,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2155,
+          "line": 2500,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2174,
+          "line": 2519,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2747,13 +3190,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2159,
+          "line": 2504,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2178,
+          "line": 2523,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2765,14 +3208,20 @@
       "reason": "厂商技术、产品或模块名称，保留行业通用名称。",
       "occurrences": [
         {
+          "file": "OptiScaler/dlssnr/DlssNr_VulkanRoute.h",
+          "line": 172,
+          "callee": "f5:return:RunsOnText",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2166,
+          "line": 2511,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2182,
+          "line": 2527,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2785,7 +3234,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2216,
+          "line": 2563,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 2572,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2797,14 +3252,20 @@
       "reason": "厂商技术、产品或模块名称，保留行业通用名称。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 150,
+          "callee": "f5:return:FgNvngxName",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2222,
+          "line": 2578,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3904,
+          "line": 4364,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2816,8 +3277,14 @@
       "reason": "厂商技术、产品或模块名称，保留行业通用名称。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 148,
+          "callee": "f5:return:FgNvngxName",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2226,
+          "line": 2582,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2829,8 +3296,20 @@
       "reason": "厂商技术、产品或模块名称，保留行业通用名称。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 152,
+          "callee": "f5:return:FgNvngxName",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2230,
+          "line": 678,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 2586,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2843,7 +3322,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2961,
+          "line": 3532,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2856,7 +3335,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2961,
+          "line": 3532,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2869,7 +3348,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2961,
+          "line": 3532,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2882,7 +3361,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 2961,
+          "line": 3532,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2895,7 +3374,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3772,
+          "line": 4179,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2908,7 +3387,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3774,
+          "line": 4181,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2920,8 +3399,32 @@
       "reason": "厂商技术、产品或模块名称，保留行业通用名称。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 111,
+          "callee": "f5:return:FgInputName",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 128,
+          "callee": "f5:return:FgOutputName",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3831,
+          "line": 4242,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4828,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 686,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2934,7 +3437,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3903,
+          "line": 4363,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2947,7 +3450,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3903,
+          "line": 4363,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2960,7 +3463,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3904,
+          "line": 4364,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2973,7 +3476,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3905,
+          "line": 4365,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2986,7 +3489,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3906,
+          "line": 4366,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -2999,7 +3502,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 3959,
+          "line": 4477,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3012,37 +3515,61 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4041,
+          "line": 5022,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4055,
+          "line": 5036,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4740,
+          "line": 5809,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4748,
+          "line": 5817,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4914,
+          "line": 6003,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4922,
+          "line": 6007,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6058,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6062,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6237,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6245,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3055,19 +3582,25 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4102,
+          "line": 5085,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4952,
+          "line": 5246,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6074,
+          "line": 6275,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 7484,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3080,7 +3613,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 4571,
+          "line": 5546,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3093,43 +3626,49 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5241,
+          "line": 6573,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5700,
+          "line": 7109,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5707,
+          "line": 7116,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5719,
+          "line": 7128,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5724,
+          "line": 7133,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6319,
+          "line": 8068,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6341,
+          "line": 8090,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 928,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3142,7 +3681,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5419,
+          "line": 6823,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3155,7 +3694,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5772,
+          "line": 7181,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3168,7 +3707,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 5938,
+          "line": 7347,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3181,7 +3720,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6620,
+          "line": 8375,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3194,7 +3733,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6678,
+          "line": 8433,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3207,7 +3746,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6788,
+          "line": 8557,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3220,7 +3759,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 6900,
+          "line": 8663,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3233,13 +3772,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 7724,
+          "line": 9665,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8531,
+          "line": 10516,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3252,7 +3791,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8135,
+          "line": 10120,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3265,7 +3804,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8161,
+          "line": 10146,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3278,7 +3817,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8270,
+          "line": 10255,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3291,13 +3830,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8442,
+          "line": 10427,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8528,
+          "line": 10513,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3310,7 +3849,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8590,
+          "line": 10575,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3323,7 +3862,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8735,
+          "line": 10723,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3336,7 +3875,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/menu/menu_common.cpp",
-          "line": 8735,
+          "line": 10723,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3349,7 +3888,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
-          "line": 90,
+          "line": 367,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3362,7 +3901,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
-          "line": 93,
+          "line": 370,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3375,7 +3914,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
-          "line": 99,
+          "line": 407,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3388,7 +3927,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
-          "line": 117,
+          "line": 425,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3401,13 +3940,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
-          "line": 127,
+          "line": 435,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
-          "line": 136,
+          "line": 444,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3420,7 +3959,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
-          "line": 127,
+          "line": 435,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3432,9 +3971,33 @@
       "reason": "厂商技术、产品或模块名称，保留行业通用名称。",
       "occurrences": [
         {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 2686,
+          "callee": "c-string-array",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/menu/MenuPages.h",
-          "line": 45,
+          "line": 54,
           "callee": "f5:table:kPages",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 238,
+          "callee": "f5:status-display",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 390,
+          "callee": "f5:status-display",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 398,
+          "callee": "f5:status-display",
           "arg": 0
         }
       ]
@@ -3446,19 +4009,19 @@
       "occurrences": [
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 310,
+          "line": 319,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 623,
+          "line": 652,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
-          "line": 203,
+          "line": 399,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3471,13 +4034,13 @@
       "occurrences": [
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 311,
+          "line": 320,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
-          "line": 204,
+          "line": 400,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3490,25 +4053,25 @@
       "occurrences": [
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 309,
+          "line": 318,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 572,
+          "line": 597,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 577,
+          "line": 602,
           "callee": "f5:display-data",
           "arg": 0
         },
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
-          "line": 205,
+          "line": 401,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3521,7 +4084,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
-          "line": 695,
+          "line": 1222,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3533,8 +4096,26 @@
       "reason": "厂商技术、产品或模块名称，保留行业通用名称。",
       "occurrences": [
         {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 7620,
+          "callee": "c-string-array",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/output/SdrToHdr_Status.h",
+          "line": 119,
+          "callee": "f5:return:StatusLine",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/output/SdrToHdr_Status.h",
+          "line": 124,
+          "callee": "f5:return:StatusLine",
+          "arg": 0
+        },
+        {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
-          "line": 695,
+          "line": 1222,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3547,7 +4128,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
-          "line": 695,
+          "line": 1222,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3560,7 +4141,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 308,
+          "line": 317,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3573,7 +4154,7 @@
       "occurrences": [
         {
           "file": "OptiScaler/shaders/dlssnr/DlssNr_DeferredSr.inl",
-          "line": 482,
+          "line": 507,
           "callee": "f5:display-data",
           "arg": 0
         }
@@ -3586,8 +4167,1661 @@
       "occurrences": [
         {
           "file": "OptiScaler/dlssnr/DlssNrNative.cpp",
-          "line": 160,
+          "line": 202,
           "callee": "f5:return:VitCopyRecord",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.e9d6e810d493",
+      "source": "Superior Scaling",
+      "reason": "上游独立算法/模式专名，中文提示中解释含义；保持产品辨识。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5757,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.4f749c7efa36",
+      "source": "MLSR-WATERMARK",
+      "reason": "上游 FSR 网络水印技术标记。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 3812,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.c245d3529520",
+      "source": "MLFI-WATERMARK",
+      "reason": "上游帧插值水印技术标记。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5453,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 6962,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.6b4c14829fd8",
+      "source": "sRGB",
+      "reason": "标准色彩空间名称。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 7666,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.53dd142f9c4c",
+      "source": "R##5",
+      "reason": "上游重置按钮单字母标签及隐藏ID，保持紧凑控件约定。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 8490,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.e52eb68a6716",
+      "source": "imgui_impl_dx11",
+      "reason": "ImGui 后端实现标识，不是用户说明文案。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/native/NativeDriverDx11.cpp",
+          "line": 45,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriverDx11.cpp",
+          "line": 330,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriverDx11.cpp",
+          "line": 352,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.4bf9cc9d0086",
+      "source": "imgui_impl_vulkan",
+      "reason": "ImGui 后端实现标识，不是用户说明文案。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/native/NativeDriverVk.cpp",
+          "line": 53,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.fd704b19e138",
+      "source": "0x{:X}",
+      "reason": "十六进制错误码格式，不改数值和格式字段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/plugins/PluginsView.h",
+          "line": 79,
+          "callee": "f5:return:ErrorText",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.1105b307c005",
+      "source": " v",
+      "reason": "用户插件版本号前缀，保留空白与版本标识。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/plugins/PluginsView.h",
+          "line": 93,
+          "callee": "f5:return:AsiRow",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.155b89d560c4",
+      "source": "ini",
+      "reason": "HDR 峰值来源 INI 配置文件缩写；保留标准格式名称。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/output/SdrToHdr_Status.h",
+          "line": 105,
+          "callee": "f5:return:StatusLine",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.94adb85313bc",
+      "source": "INPUT GAMMA",
+      "reason": "LUT 文件头解析键，属于配置/文件格式标识，不作界面译文替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 308,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.e6dfe43cbd50",
+      "source": "INPUT COLOR SPACE",
+      "reason": "LUT 文件头解析键，属于配置/文件格式标识，不作界面译文替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 310,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.bd2d71f164cb",
+      "source": "INPUT COLOUR SPACE",
+      "reason": "LUT 文件头解析键，属于配置/文件格式标识，不作界面译文替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 310,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.204330d009ad",
+      "source": "OUTPUT GAMMA",
+      "reason": "LUT 文件头解析键，属于配置/文件格式标识，不作界面译文替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 312,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.8d8f2d044226",
+      "source": "OUTPUT COLOR SPACE",
+      "reason": "LUT 文件头解析键，属于配置/文件格式标识，不作界面译文替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 314,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.4dfa06c73635",
+      "source": "OUTPUT COLOUR SPACE",
+      "reason": "LUT 文件头解析键，属于配置/文件格式标识，不作界面译文替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 314,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.38bdd77cb590",
+      "source": "1D ",
+      "reason": "维度/倍数/版本格式或移除符号控件；保留占位符和隐藏 ID。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 324,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.30465b484dfc",
+      "source": "LUT_1D_INPUT_RANGE",
+      "reason": "LUT 文件头解析键，属于配置/文件格式标识，不作界面译文替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 384,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 393,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.af99e2802d3a",
+      "source": "LUT_3D_INPUT_RANGE",
+      "reason": "LUT 文件头解析键，属于配置/文件格式标识，不作界面译文替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutFile.h",
+          "line": 384,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.5cceef445808",
+      "source": "ARRI LogC3 AWG3",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 74,
+          "callee": "f5:return:LutSpaceName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.316aa81636a8",
+      "source": "ARRI LogC4 AWG4",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 76,
+          "callee": "f5:return:LutSpaceName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.370e9baabc29",
+      "source": "ACEScct AP1",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 78,
+          "callee": "f5:return:LutSpaceName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.8f238e3e0c90",
+      "source": "S-Log3 S-Gamut3.Cine",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 80,
+          "callee": "f5:return:LutSpaceName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.5cc400735967",
+      "source": "V-Log V-Gamut",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 82,
+          "callee": "f5:return:LutSpaceName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.0175d32a53aa",
+      "source": "DaVinci Intermediate DWG",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 84,
+          "callee": "f5:return:LutSpaceName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a2614197e1ae",
+      "source": "AWG3",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 97,
+          "callee": "f5:return:LutGamutName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.d2ec24e79dab",
+      "source": "AWG4",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 99,
+          "callee": "f5:return:LutGamutName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a75555334464",
+      "source": "AP1",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 101,
+          "callee": "f5:return:LutGamutName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.3fb1d3357e95",
+      "source": "S-Gamut3.Cine",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 103,
+          "callee": "f5:return:LutGamutName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.416db6fde83b",
+      "source": "V-Gamut",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 105,
+          "callee": "f5:return:LutGamutName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.2cc4531703da",
+      "source": "DaVinci Wide Gamut",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 107,
+          "callee": "f5:return:LutGamutName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.f754ee354153",
+      "source": "BT.709",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_LutSpaces.h",
+          "line": 109,
+          "callee": "f5:return:LutGamutName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.0d4374fda65b",
+      "source": "x##postlutremove",
+      "reason": "维度/倍数/版本格式或移除符号控件；保留占位符和隐藏 ID。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 4967,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 4973,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.8942ec590eac",
+      "source": "XeFG Tensor",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/framegen/f5low/F5LowRules.h",
+          "line": 99,
+          "callee": "f5:return:GeneratorLabel",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.23d5c574e9e3",
+      "source": "DLSS-G (NVIDIA)",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/framegen/f5low/F5LowRules.h",
+          "line": 101,
+          "callee": "f5:return:GeneratorLabel",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.da0195f805cc",
+      "source": "F5LUT",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/MenuPages.h",
+          "line": 53,
+          "callee": "f5:table:kPages",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.bc7aa67fcc79",
+      "source": "  (x{})",
+      "reason": "维度/倍数/版本格式或移除符号控件；保留占位符和隐藏 ID。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/NotificationsPage.cpp",
+          "line": 120,
+          "callee": "ImGui::TextColored:vararg",
+          "arg": 3
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.d733cdb2aa50",
+      "source": "F5Low",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 134,
+          "callee": "f5:return:FgOutputName",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 186,
+          "callee": "f5:return:ProtectMemoryText",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4245,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4822,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5626,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 692,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.714440aa4613",
+      "source": "fgHudUi",
+      "reason": "内部控件分组键或模块描述解析分隔符；保持原始程序标识。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4571,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.11a606c7a5ef",
+      "source": "xefgMain",
+      "reason": "内部控件分组键或模块描述解析分隔符；保持原始程序标识。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5694,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.0b70336f83fd",
+      "source": " from ",
+      "reason": "内部控件分组键或模块描述解析分隔符；保持原始程序标识。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 5955,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.9810fbcd63cb",
+      "source": "v{}.{}.{}.{}",
+      "reason": "维度/倍数/版本格式或移除符号控件；保留占位符和隐藏 ID。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/misc/XeModuleInfo.cpp",
+          "line": 84,
+          "callee": "f5:return:VersionOf",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.ba4b819c785b",
+      "source": "DLSS-G",
+      "reason": "品牌、后端名称或标准色彩空间/色域标识，保留行业名称便于准确选择。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 688,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.4fd2720b5073",
+      "source": "dlss_12",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1950,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.fe2acb6366e9",
+      "source": "ffx_12",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1952,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.27313767758c",
+      "source": "fsr21_12",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1954,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.b5ecb1c07a24",
+      "source": "dlss",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1956,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.ee8df39d79a3",
+      "source": "ffx",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1958,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a246b532322d",
+      "source": "fsr21",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 1960,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.68c170c0011c",
+      "source": "Transformer",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5796,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.fc166eb81361",
+      "source": "route",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7188,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.7c174ee15945",
+      "source": "nrpage",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7257,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a6a6318544c9",
+      "source": "GPU",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 189,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.6e50469e8eba",
+      "source": "ASI",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 196,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.d93d10ff0fbe",
+      "source": "API",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 205,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.bdba05d839dd",
+      "source": "%s %u.%u.%u%s",
+      "reason": "独立数值格式、版本参数或隐藏控件标识符，保持格式本身。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 213,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.558f578a3d87",
+      "source": "%dx%d",
+      "reason": "独立数值格式、版本参数或隐藏控件标识符，保持格式本身。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 217,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.aa0593277eae",
+      "source": "%dx%d (%.2fx)",
+      "reason": "独立数值格式、版本参数或隐藏控件标识符，保持格式本身。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 218,
+          "callee": "StrFmt",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 220,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.3acbb47959d9",
+      "source": "nvngx.dll",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 265,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.55dbd3cd2af9",
+      "source": "nvngx_dlss",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 266,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.7cc3a082ff2a",
+      "source": "nvngx_dlssd",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 267,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.cabf00125c1f",
+      "source": "libxess",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 269,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.2bcba76d422f",
+      "source": "FFX 3.1",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 271,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a3dde958dd14",
+      "source": "FFX SR",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 272,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a8aee33113a8",
+      "source": "FFX Vk",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 274,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.fdfc34616b42",
+      "source": "FFX Vk SR",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 275,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.0ba82cf159d7",
+      "source": "FFX Vk FG",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 276,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.382442cbdf93",
+      "source": "OptiPatcher",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 277,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.83ad8510bbd3",
+      "source": "Linux",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 278,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.54e99b0b0839",
+      "source": "  F5LUT",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPage.cpp",
+          "line": 393,
+          "callee": "f5:status-display",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.b9179f764884",
+      "source": "Nvngx FG",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 109,
+          "callee": "f5:return:FgInputName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a4b4b046e826",
+      "source": "FSR FG 3.0",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 113,
+          "callee": "f5:return:FgInputName",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.3119f17b3b50",
+      "source": "nd",
+      "reason": "上游格式片段；实际展示的动态句式经过单独翻译，切勿全局替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 278,
+          "callee": "f5:return:NrDetailReuseText",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.9f6194d012e3",
+      "source": "rd",
+      "reason": "上游格式片段；实际展示的动态句式经过单独翻译，切勿全局替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 278,
+          "callee": "f5:return:NrDetailReuseText",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.fa6af6e97d01",
+      "source": "th",
+      "reason": "上游格式片段；实际展示的动态句式经过单独翻译，切勿全局替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/StatusPageRules.h",
+          "line": 278,
+          "callee": "f5:return:NrDetailReuseText",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a87ebb66e929",
+      "source": "%s (%s)##custom%d",
+      "reason": "独立数值格式、版本参数或隐藏控件标识符，保持格式本身。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 682,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.a62203943568",
+      "source": "%s %u.%u.%u",
+      "reason": "独立数值格式、版本参数或隐藏控件标识符，保持格式本身。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 729,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.e23bfea26ef5",
+      "source": "DLSSD",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 751,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.4aa6737967fc",
+      "source": "%s##rr%s",
+      "reason": "独立数值格式、版本参数或隐藏控件标识符，保持格式本身。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 799,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.f941a0537642",
+      "source": "%s##rrRegular%d",
+      "reason": "独立数值格式、版本参数或隐藏控件标识符，保持格式本身。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 827,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.fe4aa7da620a",
+      "source": "\\dlssg",
+      "reason": "技术路径、INI 值或隐藏控件标识符，必须保持原样。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4387,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.6dcd4ce23d88",
+      "source": "A",
+      "reason": "官方模型预设字母。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4897,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.ae4f281df5a5",
+      "source": "B",
+      "reason": "官方模型预设字母。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4897,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.32096c2e0eff",
+      "source": "C",
+      "reason": "官方模型预设字母。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4897,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.aef3b3ef7d6d",
+      "source": "FG Lite",
+      "reason": "驱动/产品/模块名或技术缩写，保持原样便于对应日志与组件。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4928,
+          "callee": "ImGui::SetTooltip:vararg",
+          "arg": 2
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.f753940a7ced",
+      "source": "\" (A|B)",
+      "reason": "上游格式片段；实际展示的动态句式经过单独翻译，切勿全局替换。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/shaders/dlssnr/DlssNr_Late.inl",
+          "line": 1275,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.1d1e54d70e24",
+      "source": "%+.2f EV",
+      "reason": "保持原有数值占位符和单位。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7384,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.7c35b2582325",
+      "source": "%+.2f",
+      "reason": "保持原有数值占位符和单位。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7387,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7390,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7392,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7394,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7396,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7399,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 7402,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.f3ede5399db5",
+      "source": "%.0f W",
+      "reason": "保持原有数值占位符和单位。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 2781,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.b47d4a7f8fc0",
+      "source": "Global\\HWiNFO_SENS_SM2",
+      "reason": "保持共享内存对象技术标识。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/overlay_telemetry.cpp",
+          "line": 662,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.7624ece4ae1e",
+      "source": "HWiNFO_SENS_SM2",
+      "reason": "保持共享内存对象技术标识。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/overlay_telemetry.cpp",
+          "line": 662,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.ec1c557b0548",
+      "source": "MAHMSharedMemory",
+      "reason": "保持共享内存对象技术标识。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/overlay_telemetry.cpp",
+          "line": 701,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.ec6fd104d1de",
+      "source": "set.txt",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 855,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.aa2110da385d",
+      "source": "NVIDIA ",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 919,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.51d0eb0e18d4",
+      "source": "NVIDIA GeForce ",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 919,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.077fe9c54ed5",
+      "source": "Base",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 947,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.d2c66570e82b",
+      "source": "EWA Robidoux",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5610,
+          "callee": "c-string-array",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 8305,
+          "callee": "container:std::vector<MenuOption",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.78e9894a2c60",
+      "source": "Mitchell-Netravali",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 5610,
+          "callee": "c-string-array",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 8303,
+          "callee": "container:std::vector<MenuOption",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.94365a52e5aa",
+      "source": "%s%s.",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6134,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.54ffb99d08cb",
+      "source": "Pass ",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6468,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6519,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.f6f39fbf678d",
+      "source": "has",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6520,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.ff87cea4a48b",
+      "source": "have",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6520,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.727db589920c",
+      "source": "toneskin",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6546,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.5b972aa2817f",
+      "source": "structureskin",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6547,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.6e05efda1a24",
+      "source": "tonerest",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6548,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.fa14ae65dfed",
+      "source": "structurerest",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6549,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.e13079ebd0ec",
+      "source": "%.2f px",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+          "line": 6729,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.bd35581b31f6",
+      "source": "R10G10B10A2",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/engine_nvfp4/tests/life.cpp",
+          "line": 550,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.9c8dc4ff9838",
+      "source": "R11G11B10F",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/engine_nvfp4/tests/life.cpp",
+          "line": 550,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.9b3ffafc9ad3",
+      "source": "RGBA16F",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/dlssnr/engine_nvfp4/tests/life.cpp",
+          "line": 550,
+          "callee": "c-string-array",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.5fec5d817e6d",
+      "source": "%.0f MHz",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 2785,
+          "callee": "StrFmt",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 2824,
+          "callee": "StrFmt",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.0081a9005f81",
+      "source": "%H:%M",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 3072,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.23160d48cce4",
+      "source": "%I:%M %p",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 3072,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.ce069c758663",
+      "source": "Flip Meter",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 4834,
+          "callee": "f5:display-data",
+          "arg": 0
+        },
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 694,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.74572a1ed988",
+      "source": "OptiSharpen",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 7862,
+          "callee": "ImGui::RadioButton",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.11aaea5c12ee",
+      "source": "FpsOverlayHardware",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/menu/menu_common.cpp",
+          "line": 9272,
+          "callee": "f5:display-data",
+          "arg": 0
+        }
+      ]
+    },
+    {
+      "key": "ui.auto.bfa53181eec1",
+      "source": "FakeHDR",
+      "reason": "保留技术名称、程序标识、格式占位符或构句片段。",
+      "occurrences": [
+        {
+          "file": "OptiScaler/native/NativeDriver.cpp",
+          "line": 519,
+          "callee": "f5:display-data",
           "arg": 0
         }
       ]

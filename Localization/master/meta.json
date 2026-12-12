@@ -1,5 +1,5 @@
 {
   "channel": "master",
-  "upstream_ref": "v0.1.32",
-  "upstream_commit": "fadc3bf67f6c8548e94914baec3f2e551ba8d8a4"
+  "upstream_ref": "v0.1.42",
+  "upstream_commit": "6a873cca03d57f9887f6ecee9111d338a9d950b6"
 }

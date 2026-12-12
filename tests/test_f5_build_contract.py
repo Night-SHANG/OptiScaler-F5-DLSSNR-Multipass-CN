@@ -232,15 +232,37 @@ class BuildContractTests(unittest.TestCase):
 
     def test_packager_uses_fixed_downloader_only_upstream_contract(self):
         text = self.text('tools/package.ps1')
-        for token in ['package_release.ps1', 'get_hybrid_assets.ps1', 'HybridAssetsDirectory',
+        for token in ['package_release.ps1', 'tools/engine_package_checks.ps1', 'verify_engine_stage.ps1',
                       "'-SkipBuild'", 'nvngx.dll_dlssnr.dll', 'nvngx_dlssnr.dll',
-                      'asset-manifest.json', 'build-metadata.json', 'SHA256SUMS.txt',
-                      'Assert-SafeArchive', 'Assert-StagedDependencies', 'HybridSource',
-                      '3e735f825b85872d20c35c0d75404c1a28b7b6e11ca28ef06243a18225191037']:
+                      'nr_engine.dll', 'set.txt', 'build-metadata.json', 'SHA256SUMS.txt',
+                      'Assert-SafeArchive', 'Assert-StagedDependencies', 'OptiScaler/dlssnr/engine_sets/']:
             self.assertIn(token, text)
         for forbidden in ['IncludeDlssFrameGeneration', 'AcceptNvidiaLicenses', 'IncludeAmpereMfg',
-                          'AcceptAmpereMfgLicenses', 'EnableRtx40Mfg', 'patchedPackagerText']:
+                          'AcceptAmpereMfgLicenses', 'EnableRtx40Mfg', 'patchedPackagerText', 'HybridAssetsDirectory', 'get_hybrid_assets.ps1']:
             self.assertNotIn(forbidden, text)
+
+    def test_packager_includes_only_the_verified_upstream_f5low_kit(self):
+        text = self.text('tools/package.ps1')
+        self.assertNotIn("'-NoF5Low'", text)
+        self.assertIn("'-F5LowKit'", text)
+        self.assertIn("'-F5LowKitSha256'", text)
+        self.assertIn('f5low_kit.py', text)
+        self.assertIn('f5low_kit_included = $true', text)
+        self.assertIn('Assert-StagedDependencies $builtStage', text)
+        self.assertIn('Assert-StagedDependencies $stage -PackageStage', text)
+        self.assertIn('Assert-NoForbiddenPayload $stage -AllowPinnedF5Low', text)
+        self.assertNotIn('finish_release_zip.py', text)
+
+    def test_real_kit_probes_run_after_packaging_before_artifact_upload(self):
+        text = self.text('.github/workflows/build.yml')
+        package = text.index('& ./tools/package.ps1')
+        probes = text.index('F5LOW_KIT_ZIP')
+        upload = text.index('- name: Upload verified package')
+        self.assertLess(package, probes)
+        self.assertLess(probes, upload)
+        self.assertIn("-p 'test_f5low*'", text)
+        self.assertIn('verify_package_f5low', text)
+        self.assertIn('F5Low official-kit regression failed', text)
 
     def test_packager_reads_current_identity_before_upstream_execution(self):
         text = self.text('tools/package.ps1')
@@ -251,16 +273,15 @@ class BuildContractTests(unittest.TestCase):
         self.assertNotIn("$pin = '" + PIN + "'", text)
         self.assertNotIn("$version = 'v0.1.32'", text)
         self.assertLess(text.index('Assert-UpstreamConfig $cfg'),
-                        text.index('Invoke-PinnedPowerShellScript $hybridFetcher'))
-        for fingerprint in ('ceb7cf129a654591e70f897c0ba410039a94eb626c507fd252584969ff4a5a1c',
-                            '5fcd0c8018c1030e63e664d5df56e9a757bdafda77df688354cd4527e90172b1',
-                            '516fb296ea12deab12a2d35a1a96ea1a87955a3bfeb3e2bb1a033b0519c7d774'):
-            self.assertIn(fingerprint, text)
+                        text.index('Invoke-PinnedPowerShellScript $upstreamPackager'))
+        contract = json.loads(self.text('upstream-contract.json'))['protected_files']
+        for path in ('package_release.ps1', 'OptiScaler/OptiScaler.vcxproj', 'tools/engine_package_checks.ps1'):
+            self.assertIn(contract[path]['sha256'], text)
 
     def test_build_import_exception_is_not_used_for_public_stage(self):
         text = self.text('tools/package.ps1')
         self.assertIn('Assert-NoForbiddenPayload $builtStage -AllowForwarderBuildImports', text)
-        self.assertIn('Assert-NoForbiddenPayload $stage\n', text)
+        self.assertIn('Assert-NoForbiddenPayload $stage -AllowPinnedF5Low\n', text)
         self.assertNotIn('Assert-NoForbiddenPayload $stage -AllowForwarderBuildImports', text)
         self.assertEqual(text.count('-AllowForwarderBuildImports'), 1)
         self.assertIn("'nvngx.dll_dlssnr.lib'", text)
@@ -269,11 +290,19 @@ class BuildContractTests(unittest.TestCase):
     def test_upstream_scripts_run_in_isolated_powershell_with_exit_checks(self):
         text = self.text('tools/package.ps1')
         for token in ['Set-StrictMode -Version Latest', 'Invoke-PinnedPowerShellScript $upstreamPackager',
-                      'Invoke-PinnedPowerShellScript $hybridFetcher', '-NoProfile -NonInteractive -File',
-                      'if ($LASTEXITCODE -ne 0)', 'Assert-Hash $upstreamPackager', 'Assert-Hash $hybridFetcher']:
+                      '-NoProfile -NonInteractive -File',
+                      'if ($LASTEXITCODE -ne 0)', 'Assert-Hash $upstreamPackager']:
             self.assertIn(token, text)
         self.assertNotIn('Set-StrictMode -Off', text)
         self.assertNotIn('& $upstreamPackager @', text)
+        helper_hash = text.index('Assert-Hash $engineChecks')
+        helper_call = text.index("Invoke-PinnedPowerShellScript (Join-Path $PSScriptRoot 'verify_engine_stage.ps1')")
+        self.assertLess(helper_hash, helper_call)
+        helper = self.text('tools/verify_engine_stage.ps1')
+        self.assertIn("$ErrorActionPreference = 'Stop'", helper)
+        self.assertIn('. $Helper', helper)
+        self.assertIn('Assert-EngineStage -Stage $Stage -SetNames', helper)
+        self.assertNotIn('Set-StrictMode -Off', helper)
 
     def test_package_records_cn_upstream_and_binary_hashes(self):
         text = self.text('tools/package.ps1')
@@ -390,7 +419,7 @@ class PowerShellValidationTests(unittest.TestCase):
                       "catch { $rejected=$true }; if (-not $rejected) { throw 'Unsafe payload accepted' }")
             self.invoke(prefix + reject.replace('{flag}', ''))
             for name in ('other.lib', 'OptiScaler.pdb', 'nvngx_dlssnr.dll', 'sl.common.dll',
-                         'child/nvngx.dll_dlssnr.lib'):
+                         'child/nvngx.dll_dlssnr.lib', 'OptiScaler/plugins/f5low.dll'):
                 file = root / name; file.parent.mkdir(parents=True, exist_ok=True)
                 file.write_bytes(b'must never be accepted')
                 self.invoke(prefix + reject.replace('{flag}', '-AllowForwarderBuildImports'))

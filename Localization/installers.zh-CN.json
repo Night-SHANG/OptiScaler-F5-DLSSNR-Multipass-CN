@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "upstream_commit": "fadc3bf67f6c8548e94914baec3f2e551ba8d8a4",
+  "upstream_commit": "6a873cca03d57f9887f6ecee9111d338a9d950b6",
   "description": "固定上游安装脚本的显示文本适配；除代码页与 pause 显示支持外，不更改命令、控制流或协议同意要求。",
   "scripts": [
     {
       "path": "setup_windows.bat",
       "packaged": true,
-      "source_sha256": "c4575c6e45b28c77bbd25cd0002cc6811b8bd6b20d9d1e6d9e03fc37530598da",
-      "localized_sha256": "5e7c74ad829729752548c1e939a05047358aedaf3562b199973793918732d3cd",
+      "source_sha256": "6d320074e4652d52c10ce1446faffe1b1cd94b3e1c81249abaeafddbd528ac4f",
+      "localized_sha256": "2bfd450468b891e7708aca51251d8dcc9e9bbb1148c504dc0729485085160f86",
       "preserved_english_reason": "保留文件名、品牌、GPU 型号、哈希、Discord 频道/帖子原名及 INI 键；它们用于准确定位或输入。ASCII 图案、纯版本号和开发注释不翻译。生成卸载脚本的命令保持原样，其显示提示另行翻译。",
       "entries": [
         {
@@ -666,17 +666,22 @@
           "translation": "echo     echo 如存在 OptiPatcher，则将其删除"
         },
         {
-          "line": 556,
+          "line": 553,
+          "source": "echo     echo Removing the NVFP4, INT8 and FP8 set folders - only their set.txt and nr_engine.dll, your own files and the nvfp4 folder stay",
+          "translation": "echo     echo 正在移除 NVFP4、INT8 和 FP8 随附组的 set.txt 与 nr_engine.dll，保留自有文件和 nvfp4 文件夹"
+        },
+        {
+          "line": 565,
           "source": "echo     echo OptiScaler removed^^^^! Ignore the warnings about missing files.",
           "translation": "echo     echo OptiScaler 已移除^^^^! 可忽略文件不存在的警告。"
         },
         {
-          "line": 560,
+          "line": 569,
           "source": "echo     echo Operation cancelled.",
           "translation": "echo     echo 操作已取消。"
         },
         {
-          "line": 573,
+          "line": 582,
           "source": "echo Uninstaller created.",
           "translation": "echo 已创建卸载脚本。"
         }
@@ -1413,7 +1418,7 @@
   ],
   "redist": {
     "path": "redist/streamline/manifest.json",
-    "sha256": "f2eb5ee19f21b86ecfec62563ce5849e2a1d3c119a40e89317779471aef66b87",
+    "sha256": "ba6c31a2dcbf2ae1500b4db45bb3ac8dbf7d632982c40c6c747ef6839006ce8f",
     "policy": "元数据原样保留；URL、SHA-256、签名指纹、白名单和许可正文不翻译、不重新分发第三方运行库。"
   }
 }
